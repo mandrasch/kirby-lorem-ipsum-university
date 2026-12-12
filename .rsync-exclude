@@ -1,0 +1,43 @@
+# Version control and local tooling
+/.git/
+/.github/
+/.ddev/
+/.gitignore
+/.editorconfig
+/.env
+/.env.local
+/.env.local.example
+/.rsync-exclude
+/AGENTS.md
+/README.md
+/plans/
+/node_modules/
+/src/
+/package.json
+/package-lock.json
+/vite.config.js
+/tsconfig.json
+/svelte.config.js
+/.oxlintrc.json
+/.oxfmtrc.json
+/.dev
+/.vite
+
+# Server-owned content and runtime data — never overwrite
+
+# because it is a demo, we overwrite content (git-tracked):
+# /data/storage/content/
+
+/data/storage/accounts/
+/data/storage/.license
+/data/storage/.tm-licenses
+/data/storage/.seo-license
+/data/storage/backups/
+/site/config/retour.yml
+/data/runtime/logs/
+/data/runtime/sessions/
+/public/media/
+
+# data/runtime/cache is intentionally NOT excluded so rsync --delete
+# clears stale cache files during deployment. They are regenerated
+# on the next request.
