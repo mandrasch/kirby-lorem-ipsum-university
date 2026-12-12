@@ -10,6 +10,10 @@
 
 A fictional university site built to show what a content-heavy Kirby project can feel like: programs, faculty profiles, campus pages, news, admissions, and a contact form. All copy is lorem ipsum; all people and places are invented.
 
+<a href="https://kirby-lorem-ipsum-university.mandrasch.eu/">
+  <img src="docs/screenshots/frontend-demo.png" alt="Frontend demo of Lorem Ipsum University" width="640">
+</a>
+
 Frontend demo: https://kirby-lorem-ipsum-university.mandrasch.eu/
 
 ## The challenge
@@ -44,7 +48,7 @@ ddev npm run dev
 
 Kirby CLI is available as `ddev exec php vendor/bin/kirby`.
 
-## Screenshots
+## Panel screenshots
 
 A few glimpses of the Panel.
 
