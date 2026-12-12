@@ -17,12 +17,13 @@ $navigation = $site->navigation()->toPages();
       </span>
     </a>
 
-    <nav class="hidden items-center gap-7 lg:flex" aria-label="Main navigation">
+    <nav class="hidden items-center gap-7 lg:flex" data-main-nav aria-label="Main navigation">
       <?php foreach ($navigation as $item): ?>
         <a
           href="<?= $item->url() ?>"
           class="text-sm font-medium transition-colors hover:text-gold-ink <?= $item->isOpen() ? 'text-gold-ink' : 'text-ink/75' ?>"
-          <?= $item->isOpen() ? 'aria-current="page"' : '' ?>
+          data-main-nav-item
+          <?= $item->isOpen() ? 'data-main-nav-active aria-current="page"' : '' ?>
         >
           <?= $item->title() ?>
         </a>

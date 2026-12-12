@@ -38,14 +38,9 @@ $news = $site->find('news')?->children()->listed()->sortBy('date', 'desc')->limi
       <?php endif ?>
     </div>
 
-    <div class="relative">
-      <div class="absolute -left-4 -top-4 hidden h-full w-full rounded-2xl border border-gold/40 sm:block"></div>
-      <?php if ($cover): ?>
-        <div class="relative">
-          <?php snippet('image', ['image' => $cover, 'ratio' => '4/5', 'loading' => 'eager']) ?>
-        </div>
-      <?php endif ?>
-    </div>
+    <?php if ($cover): ?>
+      <?php snippet('image', ['image' => $cover, 'ratio' => '4/5', 'loading' => 'eager', 'frame' => true]) ?>
+    <?php endif ?>
   </div>
 </section>
 

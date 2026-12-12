@@ -1,8 +1,8 @@
 <?php snippet('head') ?>
-<?php snippet('breadcrumbs') ?>
 <?php if ($page->parent()?->is('campus')): ?>
   <?php snippet('section-nav') ?>
 <?php endif ?>
+<?php snippet('breadcrumbs') ?>
 <?php snippet('page-hero') ?>
 
 <section class="container-page py-14 lg:py-16">

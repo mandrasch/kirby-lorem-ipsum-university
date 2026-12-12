@@ -1,6 +1,6 @@
 <?php snippet('head') ?>
-<?php snippet('breadcrumbs') ?>
 <?php snippet('section-nav') ?>
+<?php snippet('breadcrumbs') ?>
 <?php snippet('page-hero', ['eyebrow' => 'Campus life']) ?>
 
 <section class="container-page py-14 lg:py-16">
