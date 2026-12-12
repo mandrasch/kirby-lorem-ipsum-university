@@ -56,7 +56,7 @@ $socials = $site->socials()->toStructure();
   <div class="border-t border-paper/10">
     <div class="container-page flex flex-col gap-3 py-6 text-xs text-paper/65 sm:flex-row sm:items-center sm:justify-between">
       <p>© <span data-year>2026</span> <?= $site->title() ?>. Demo content only.</p>
-      <p>Built with <a class="underline decoration-paper/20 underline-offset-4 hover:text-paper" href="https://getkirby.com" target="_blank" rel="noopener noreferrer">Kirby CMS</a></p>
+      <p>Built with <a class="underline decoration-paper/20 underline-offset-4 hover:text-paper" href="https://getkirby.com" target="_blank" rel="noopener noreferrer">Kirby CMS</a> • Source: <a href="https://github.com/mandrasch/kirby-lorem-ipsum-university" class="underline">mandrasch/kirby-lorem-ipsum-university</a></p>
     </div>
   </div>
 </footer>
