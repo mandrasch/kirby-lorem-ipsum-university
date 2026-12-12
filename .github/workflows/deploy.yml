@@ -1,11 +1,9 @@
 name: Deploy
-
-# The starter does not deploy itself. This workflow is a working example:
-# add the RSYNC_* secrets, then run it manually (Actions → Deploy → Run
-# workflow). Add a push trigger only when this repository owns a real
-# deployment.
 on:
-  workflow_dispatch:
+    push:
+        branches:
+            - main
+    workflow_dispatch:
 
 concurrency:
   group: production-deploy
