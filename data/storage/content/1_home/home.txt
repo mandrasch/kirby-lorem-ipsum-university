@@ -1,4 +1,4 @@
-Title: A university for curious minds
+Title: Come for the degree. Stay for the arguments.
 
 ----
 
@@ -6,7 +6,7 @@ Eyebrow: Est. 1968 · Vokalia
 
 ----
 
-Heading: Where curious minds learn to ask better questions.
+Heading: Come for the degree. Stay for the arguments.
 
 ----
 
@@ -47,11 +47,11 @@ Stats:
 
 ----
 
-Featuredheading: Study with us
+Featuredheading: Study something useful. Or at least interesting.
 
 ----
 
-Featuredintro: Four pathways, one conviction: the best learning happens in conversation.
+Featuredintro: Four programs, one shared belief: the best ideas start as arguments.
 
 ----
 
@@ -64,7 +64,67 @@ Featured:
 
 ----
 
-Blocks: [{"content":{"level":"h2","text":"A campus built around conversation","anchor":""},"id":"d3173305-4cdb-4f14-be25-da12d54ffc68","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"d5ca82b8-f623-452f-ba17-22805981008b","isHidden":false,"type":"text"},{"content":{"image":["file://6ujhu9px9djpbeq7"],"position":"right","title":"Small groups, real projects","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p><p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>","link":"/study"},"id":"3ec27584-79ec-4fdd-865b-40cd8fa631c5","isHidden":false,"type":"imageText"},{"content":{"items":[{"value":"94%","label":"of graduates are employed or in further study within six months"},{"value":"38","label":"student-led societies"},{"value":"12","label":"research centres"},{"value":"1,200","label":"students living on campus"}]},"id":"5c2fda32-7985-4e5d-a2ed-3d4e7afe03ba","isHidden":false,"type":"stats"},{"content":{"text":"The best seminars end with more questions than answers. That is how we know they worked.","citation":"Dr. Amara Okafor, Dean"},"id":"1e10a550-2726-4879-9fc2-d2e858de71e1","isHidden":false,"type":"quote"},{"content":{"level":"h2","text":"News from the university","anchor":""},"id":"6ddd08ca-e522-4545-b522-ecc08bcc4438","isHidden":false,"type":"heading"}]
+Blocks: [{"content":{"level":"h2","text":"A campus you can cross before your coffee gets cold","anchor":""},"id":"d3173305-4cdb-4f14-be25-da12d54ffc68","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"d5ca82b8-f623-452f-ba17-22805981008b","isHidden":false,"type":"text"},{"content":{"image":["file://6ujhu9px9djpbeq7"],"position":"right","title":"Here you are not just a placeholder","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p><p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>","link":"/study"},"id":"3ec27584-79ec-4fdd-865b-40cd8fa631c5","isHidden":false,"type":"imageText"},{"content":{"items":[{"value":"94%","label":"of graduates are employed or in further study within six months"},{"value":"38","label":"student-led societies"},{"value":"12","label":"research centres"},{"value":"1,200","label":"students living on campus"}]},"id":"5c2fda32-7985-4e5d-a2ed-3d4e7afe03ba","isHidden":false,"type":"stats"},{"content":{"text":"The best seminars end with more questions than answers. And at least one person questioning the reading list.","citation":"Dr. Amara Okafor, Dean"},"id":"1e10a550-2726-4879-9fc2-d2e858de71e1","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
 
 ----
 

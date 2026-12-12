@@ -77,7 +77,7 @@ $news = $site->find('news')?->children()->listed()->sortBy('date', 'desc')->limi
       <div class="flex flex-wrap items-end justify-between gap-6">
         <div>
           <p class="eyebrow">Newsroom</p>
-          <h2 class="mt-3 font-serif text-4xl font-semibold text-ink">Latest from campus</h2>
+          <h2 class="mt-3 font-serif text-4xl font-semibold text-ink">Things we definitely did not make up.</h2>
         </div>
         <a class="link-arrow text-sm font-semibold text-forest" href="<?= $site->find('news')?->url() ?>">All news</a>
       </div>
@@ -90,7 +90,13 @@ $news = $site->find('news')?->children()->listed()->sortBy('date', 'desc')->limi
   </section>
 <?php endif ?>
 
-<?php snippet('cta') ?>
+<?php snippet('cta', [
+  'eyebrow' => 'Admissions open',
+  'title' => 'Your future called. It wants a decision.',
+  'text' => 'Applications for the 2027 intake are open. The deadline is real; the lorem ipsum is not.',
+  'primaryLabel' => 'Start your application',
+  'secondaryLabel' => 'Ask us anything',
+]) ?>
 
 <?php snippet('footer') ?>
 <?= vite()->js('index.js') ?>

@@ -10,6 +10,8 @@
 
 A fictional university site built to show what a content-heavy Kirby project can feel like: programs, faculty profiles, campus pages, news, admissions, and a contact form. All copy is lorem ipsum; all people and places are invented.
 
+Frontend demo: https://kirby-lorem-ipsum-university.mandrasch.eu/
+
 ## The challenge
 
 Build a deeply nested university demo page with Kirby CMS v6.
@@ -17,26 +19,6 @@ Build a deeply nested university demo page with Kirby CMS v6.
 ### Why?
 
 The official Kirby demos – [getkirby/demokit](https://github.com/getkirby/demokit) and [getkirby/starterkit](https://github.com/getkirby/starterkit) – only come with a few content entries. That makes it hard to evaluate Kirby CMS for content-heavy use cases. A complex university is a nice case to check how the Panel UI and the editing experience could look like with many pages in a deep hierarchy.
-
-## Screenshots
-
-A few glimpses of the Panel, because that is where the real fun is.
-
-### A whole university, neatly filed under Pages
-
-![Site dashboard with page, faculty, study program, and news lists](docs/screenshots/panel-dashboard.png)
-
-### Three columns walk into a newsroom
-
-![News page with draft, review, and published columns](docs/screenshots/panel-news.png)
-
-### Here you are not just a placeholder
-
-![Faculty People list with draft, review, and published columns](docs/screenshots/panel-people.png)
-
-### 180 ECTS and a personality
-
-![Study program editor with content fields, facts, cover image, and teaching faculty](docs/screenshots/panel-program.png)
 
 ## Quick start
 
@@ -61,6 +43,26 @@ ddev npm run dev
 ```
 
 Kirby CLI is available as `ddev exec php vendor/bin/kirby`.
+
+## Screenshots
+
+A few glimpses of the Panel.
+
+### Site dashboard
+
+![Site dashboard with page, faculty, study program, and news lists](docs/screenshots/panel-dashboard.png)
+
+### News workflow
+
+![News page with draft, review, and published columns](docs/screenshots/panel-news.png)
+
+### Faculty workflow
+
+![Faculty People list with draft, review, and published columns](docs/screenshots/panel-people.png)
+
+### Study program editor
+
+![Study program editor with content fields, facts, cover image, and teaching faculty](docs/screenshots/panel-program.png)
 
 ## Plugins
 
@@ -121,6 +123,10 @@ ddev composer create-project getkirby/composerkit .
 ```
 
 `vlucas/phpdotenv` support was added, my first general reference was https://github.com/tobimori/kirby-baukasten.
+
+## Deployment
+
+This demo is deployed from GitHub Actions over rsync/SSH to a regular PHP webhosting package at [manitu.de](https://www.manitu.de/webhosting/). No containers or platform-specific runtime are required on the server.
 
 ## License
 
