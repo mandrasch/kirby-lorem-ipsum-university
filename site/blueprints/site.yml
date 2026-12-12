@@ -68,37 +68,25 @@ fields:
     blueprints:
       except:
         - forms
+    search: true
 
   faculty:
-    type: pagelist
+    extends: fields/people
     label: Faculty
     parent: page("faculty")
-    blueprints: person
     status: all
-    create: person
-    sortBy: num asc
-    limit: 10
 
   studyPrograms:
-    type: pagelist
+    extends: fields/programs
     label: Study Programs
     parent: page("study")
-    blueprints: program
     status: all
-    create: program
-    sortBy: num asc
-    limit: 10
 
   news:
-    type: pagelist
+    extends: fields/articles
     label: News
     parent: page("news")
-    blueprints: article
     status: all
-    create: article
-    sortBy: date desc
-    info: "{{ page.date.toDate('d M Y') }}"
-    limit: 10
 
 tabs:
   pages:

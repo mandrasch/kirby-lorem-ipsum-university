@@ -1,0 +1,7 @@
+type: pagelist
+label: Pages
+blueprints: default
+create: default
+sortBy: num asc
+search: true
+limit: 10

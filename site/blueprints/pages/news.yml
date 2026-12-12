@@ -12,18 +12,39 @@ fields:
   files:
     extends: fields/files
 
-  articles:
-    type: pagelist
-    label: Articles
-    blueprints: article
+  drafts:
+    extends: fields/articles
+    label: Drafts
+    status: draft
+  review:
+    extends: fields/articles
+    label: In Review
+    status: unlisted
+  published:
+    extends: fields/articles
+    label: Published
     status: listed
-    create: article
-    sortBy: date desc
-    info: "{{ page.date.toDate('d M Y') }}"
 
 tabs:
+  articles:
+    label: Articles
+    icon: edit-line
+    columns:
+      drafts:
+        width: 1/3
+        fields:
+          - drafts
+      review:
+        width: 1/3
+        fields:
+          - review
+      published:
+        width: 1/3
+        fields:
+          - published
   content:
     label: Content
+    icon: paragraph
     columns:
       main:
         width: 2/3
@@ -35,6 +56,5 @@ tabs:
       sidebar:
         width: 1/3
         fields:
-          - articles
           - files
   seo: seo

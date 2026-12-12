@@ -1,5 +1,16 @@
 title: Default Page
 
+status:
+  draft:
+    label: Draft
+    text: Only visible in the Panel.
+  unlisted:
+    label: In Review
+    text: Published by URL, but not listed in overviews.
+  listed:
+    label: Published
+    text: Published and listed in overviews.
+
 fields:
   subtitle:
     extends: fields/subtitle
@@ -22,6 +33,7 @@ fields:
     blueprints: default
     status: all
     create: default
+    search: true
     empty: No subpages yet
 
 tabs:

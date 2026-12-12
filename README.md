@@ -18,17 +18,43 @@ Build a deeply nested university demo page with Kirby CMS v6.
 
 The official Kirby demos – [getkirby/demokit](https://github.com/getkirby/demokit) and [getkirby/starterkit](https://github.com/getkirby/starterkit) – only come with a few content entries. That makes it hard to evaluate Kirby CMS for content-heavy use cases. A complex university is a nice case to check how the Panel UI and the editing experience could look like with many pages in a deep hierarchy.
 
+## Screenshots
+
+A few glimpses of the Panel, because that is where the real fun is.
+
+### A whole university, neatly filed under Pages
+
+![Site dashboard with page, faculty, study program, and news lists](docs/screenshots/panel-dashboard.png)
+
+### Three columns walk into a newsroom
+
+![News page with draft, review, and published columns](docs/screenshots/panel-news.png)
+
+### Here you are not just a placeholder
+
+![Faculty People list with draft, review, and published columns](docs/screenshots/panel-people.png)
+
+### 180 ECTS and a personality
+
+![Study program editor with content fields, facts, cover image, and teaching faculty](docs/screenshots/panel-program.png)
+
 ## Quick start
 
 ```bash
-ddev start
-ddev composer install
-ddev npm install
-ddev npm run build
+git clone https://github.com/mandrasch/kirby-lorem-ipsum-university.git && \
+cd kirby-lorem-ipsum-university/ && \
+ddev start && \
+ddev composer install && \
+ddev npm install && \
+ddev npm run build && \
 ddev launch
 ```
 
-The site runs at `https://kirby-lorem-ipsum-university.ddev.site`. Open `/panel` and create the first admin account. For frontend development with HMR:
+The site runs at `https://kirby-lorem-ipsum-university.ddev.site`.
+
+Open `/panel` and create the first admin account.
+
+For frontend development with HMR:
 
 ```bash
 ddev npm run dev
@@ -42,12 +68,12 @@ Installed via Composer, matching a typical Kirby v6 setup:
 
 - [Kirby CLI](https://github.com/getkirby/cli) — `ddev exec php vendor/bin/kirby`
 - [Kirby Vite](https://github.com/arnoson/kirby-vite) — frontend bundling
-- [Kirby SEO](https://github.com/tobimori/kirby-seo) — meta tags, sitemap, robots
+- [Kirby SEO](https://github.com/tobimori/kirby-seo) — meta tags, sitemap, robots ($)
 - [Retour for Kirby](https://github.com/distantnative/retour-for-kirby) — redirects
 - [Backups](https://github.com/sylvainjule/kirby-backups) — Panel backups
 - [Kirby Janitor](https://github.com/bnomei/kirby-janitor) — maintenance tools
 - [Staticache](https://github.com/getkirby/staticache) — static page cache in production
-- [DreamForm](https://github.com/tobimori/kirby-dreamform) — contact form
+- [DreamForm](https://github.com/tobimori/kirby-dreamform) — contact form ($)
 - [PHP Dotenv](https://github.com/vlucas/phpdotenv) — production environment values
 
 ## Structure
@@ -63,16 +89,39 @@ public/            Web root (Kirby's recommended public folder setup)
 
 ## Content in this repository
 
-Demo content and images are committed so the site works right after installation: `data/storage/content/` is deliberately **not** gitignored here (see `.gitignore`). It's a demo, so all lorem ipsum pages and images ship with the code and are deployed as-is – no content import needed.
+Demo content and images are committed so the site works right after installation: `data/storage/content/` is deliberately **not** gitignored here (see `.gitignore`) - in order to edit it easier.
 
-In a real project it's often the other way round: gitignore `content/`, deploy only code, and let content and images live solely on the production server – or use a plugin like [thathoff/kirby-git-content](https://github.com/thathoff/kirby-git-content) to commit Panel changes back to git. Multiple setups are possible.
+It's just a demo, so all lorem ipsum pages and images ship with the code and are deployed as-is – no content import needed.
+
+In a real project it's often the other way round:
+
+- gitignore `content/`, deploy only code, and let content and images live solely on the production server
+– or use a plugin like [thathoff/kirby-git-content](https://github.com/thathoff/kirby-git-content) to commit Panel changes back to git
+
+Multiple setups are possible.
+
+There are also plugins to sync between local, stage and prod. (e.g. https://plugins.getkirby.com/zephir/contentsync).
 
 Images are from [Unsplash](https://unsplash.com) and their photographers are credited below each image.
 
 ## AI assistance
 
-This demo was largely built with AI assistance: OpenCode Desktop running on an OpenCode Go subscription, using the DeepSeek V4 Flash 1017 model. Generated code and content were reviewed and adjusted by hand.
+This demo was largely built with AI assistance: OpenCode Desktop running on an OpenCode Go subscription, using the DeepSeek V4 Flash 1017 model.
+
+## Technical setup
+
+The site was installed via https://github.com/getkirby/composerkit:
+
+```bash
+mkdir my-new-kirby-project
+cd my-new-kirby-project/
+ddev config --php-version=8.4 --omit-containers=db --webserver-type=apache-fpm
+ddev start
+ddev composer create-project getkirby/composerkit .
+```
+
+`vlucas/phpdotenv` support was added, my first general reference was https://github.com/tobimori/kirby-baukasten.
 
 ## License
 
-The demo code is available under the MIT License. Kirby itself is commercial software; see the [Kirby license](https://getkirby.com/license) and buy a license for production use.
+The demo code is available without copyright protection. Kirby itself is commercial software; see the [Kirby license](https://getkirby.com/license) and buy a license for production use.

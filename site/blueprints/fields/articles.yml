@@ -1,0 +1,8 @@
+type: pagelist
+label: Articles
+blueprints: article
+create: article
+sortBy: date desc
+info: "{{ page.date.toDate('d M Y') }}"
+search: true
+limit: 10

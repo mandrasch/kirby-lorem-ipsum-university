@@ -1,0 +1,7 @@
+type: pagelist
+label: People
+blueprints: person
+create: person
+sortBy: num asc
+search: true
+limit: 10

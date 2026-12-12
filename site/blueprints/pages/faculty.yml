@@ -12,17 +12,39 @@ fields:
   files:
     extends: fields/files
 
-  people:
-    type: pagelist
-    label: People
-    blueprints: person
+  drafts:
+    extends: fields/people
+    label: Drafts
+    status: draft
+  review:
+    extends: fields/people
+    label: In Review
+    status: unlisted
+  published:
+    extends: fields/people
+    label: Published
     status: listed
-    create: person
-    sortBy: num asc
 
 tabs:
+  people:
+    label: People
+    icon: edit-line
+    columns:
+      drafts:
+        width: 1/3
+        fields:
+          - drafts
+      review:
+        width: 1/3
+        fields:
+          - review
+      published:
+        width: 1/3
+        fields:
+          - published
   content:
     label: Content
+    icon: paragraph
     columns:
       main:
         width: 2/3
@@ -34,6 +56,5 @@ tabs:
       sidebar:
         width: 1/3
         fields:
-          - people
           - files
   seo: seo

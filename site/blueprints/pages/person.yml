@@ -1,5 +1,16 @@
 title: Person
 
+status:
+  draft:
+    label: Draft
+    text: Only visible in the Panel.
+  unlisted:
+    label: In Review
+    text: Published by URL, but not listed in overviews.
+  listed:
+    label: Published
+    text: Published and listed in overviews.
+
 fields:
   role:
     type: text

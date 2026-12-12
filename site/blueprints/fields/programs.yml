@@ -1,0 +1,7 @@
+type: pagelist
+label: Programs
+blueprints: program
+create: program
+sortBy: num asc
+search: true
+limit: 10
