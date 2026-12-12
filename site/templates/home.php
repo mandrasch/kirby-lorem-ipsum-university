@@ -39,7 +39,7 @@ $news = $site->find('news')?->children()->listed()->sortBy('date', 'desc')->limi
     </div>
 
     <?php if ($cover): ?>
-      <?php snippet('image', ['image' => $cover, 'ratio' => '4/5', 'loading' => 'eager', 'frame' => true]) ?>
+      <?php snippet('image', ['image' => $cover, 'ratio' => '4/5', 'loading' => 'eager']) ?>
     <?php endif ?>
   </div>
 </section>

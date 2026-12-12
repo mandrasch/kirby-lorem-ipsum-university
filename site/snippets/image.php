@@ -8,7 +8,6 @@
  * @var string|null $class
  * @var string|null $loading
  * @var bool|null $showCredit
- * @var bool|null $frame
  */
 
 $image ??= null;
@@ -17,7 +16,6 @@ $caption ??= null;
 $class ??= '';
 $loading ??= 'lazy';
 $showCredit ??= true;
-$frame ??= false;
 
 if (!$image) {
   return;
@@ -29,19 +27,14 @@ $creditUrl = $image->creditUrl()->value();
 $imageCaption = $caption ?: $image->caption()->value();
 ?>
 <figure class="<?= esc($class) ?>">
-  <div class="<?= $frame ? 'relative' : '' ?>">
-    <?php if ($frame): ?>
-      <div class="absolute -inset-4 hidden rounded-2xl border border-gold/40 sm:block" aria-hidden="true"></div>
-    <?php endif ?>
-    <div class="relative overflow-hidden rounded-2xl bg-sand" style="aspect-ratio: <?= esc($ratio) ?>">
-      <img
-        src="<?= $image->url() ?>"
-        alt="<?= esc($alt) ?>"
-        loading="<?= esc($loading) ?>"
-        decoding="async"
-        class="h-full w-full object-cover"
-      >
-    </div>
+  <div class="overflow-hidden rounded-2xl bg-sand" style="aspect-ratio: <?= esc($ratio) ?>">
+    <img
+      src="<?= $image->url() ?>"
+      alt="<?= esc($alt) ?>"
+      loading="<?= esc($loading) ?>"
+      decoding="async"
+      class="h-full w-full object-cover"
+    >
   </div>
   <?php if ($imageCaption || ($showCredit && $credit)): ?>
     <figcaption class="mt-3 flex flex-wrap gap-x-2 gap-y-1 text-xs leading-5 text-ink/70">
