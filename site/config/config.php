@@ -23,22 +23,22 @@ $isProduction = $environment === 'production';
 
 $config = [
 	'debug' => !$isProduction,
-	// Full static cache in production (getkirby/staticache). The plugin
-	// writes rendered pages below the web root, mirroring the URL structure
-	// (public/__staticache/campus/index.html). The rewrite rules in
-	// public/.htaccess serve them directly from Apache before Kirby boots.
-	// The error page and the contact page (per-session form token) stay
-	// dynamic. Kirby flushes the cache when content changes in the Panel.
-	'cache' => [
-		'pages' => [
-			'active' => $isProduction,
-			'type'   => 'static',
-			'root'   => dirname(__DIR__, 2) . '/public/__staticache',
-			'prefix' => null,
-			'ignore' => fn ($page) => $page->isErrorPage() === true
-				|| $page->template()->name() === 'contact',
-		],
-	],
+	// Static page cache in production (getkirby/staticache). The plugin
+    // writes full pages to data/runtime/cache/pages; the loader at the top
+    // of public/index.php serves them before Kirby boots. Kirby flushes
+    // the cache automatically when content changes in the Panel.
+    // The fixed prefix keeps the cache path independent of the request
+    // host (this starter serves a single domain per environment).
+    // The error page stays dynamic so 404 responses keep their status.
+    'cache' => [
+        'pages' => [
+            'active'  => $isProduction,
+            'type'    => 'static',
+            'prefix'  => 'pages',
+            'headers' => true,
+            'ignore'  => fn ($page) => $page->isErrorPage() === true,
+        ],
+    ],
 	'tobimori.seo' => [
 		'default' => [
 			'ogType' => 'website',
@@ -56,6 +56,16 @@ $config = [
 if ($appUrl !== null) {
 	$config['url'] = $appUrl;
 	$config['tobimori.seo']['canonical'] = ['base' => $appUrl];
+}
+
+if ($isProduction) {
+	$config['cache'] = [
+		'pages' => [
+			'active' => true,
+			'type' => 'static',
+			'ignore' => static fn ($page) => in_array($page->template()->name(), ['contact'], true),
+		],
+	];
 }
 
 return $config;
