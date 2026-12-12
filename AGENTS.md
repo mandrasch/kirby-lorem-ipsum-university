@@ -14,6 +14,29 @@ not style suggestions.
 
 There is no root `kirby/` directory. Never add one.
 
+## Frontend tooling (npm / Vite)
+
+`node_modules/` is shared between the host and the DDEV web container via
+Mutagen. Vite 8 bundles with rolldown, which ships platform-specific native
+binaries, so dependencies MUST be installed for linux/arm64, not macOS.
+
+- Run npm only inside DDEV: `ddev npm install`, `ddev npm ci`,
+  `ddev npm run dev`, `ddev npm run build`.
+- Never run `npm install`, `npm run dev`, `npm run build` or `npm run preview`
+  on the host. It replaces the linux-arm64 native packages with darwin-arm64
+  ones and breaks the container with "Cannot find native binding".
+- Never install platform bindings on the host manually, e.g.
+  `npm install --no-save @rolldown/binding-darwin-arm64`. The committed
+  `package-lock.json` already lists every platform's optional dependency.
+- CI (`ubuntu-latest`) builds the assets for deployment. No local host build is
+  needed to deploy — push and let the workflow run.
+
+If the native binding error appears, restore the container packages:
+
+```bash
+ddev exec rm -rf node_modules && ddev npm ci
+```
+
 ## Blueprints — required
 
 All Panel configuration MUST use the Kirby 6 blueprint model described in
