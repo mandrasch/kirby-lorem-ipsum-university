@@ -1,0 +1,12 @@
+type: blocks
+label: Content blocks
+fieldsets:
+  - heading
+  - text
+  - image
+  - imageText
+  - quote
+  - gallery
+  - accordion
+  - callout
+  - stats

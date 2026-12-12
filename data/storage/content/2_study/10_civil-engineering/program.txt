@@ -1,0 +1,113 @@
+Title: Civil Engineering
+
+----
+
+Subtitle: A BA program in Civil Engineering.
+
+----
+
+Intro: Study Civil Engineering in small groups, with a final project shaped around your own questions.
+
+----
+
+Cover: - 'file://izrvxk2z9r72glpl'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Why this program","anchor":""},"id":"997183d8-71ca-46d3-8cdf-5caee738731e","isHidden":false,"type":"heading"},{"content":{"text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},"id":"ef5b5ec9-2cbf-4902-ba52-e04109dd293e","isHidden":false,"type":"text"},{"content":{"items":[{"title":"Year 1 · Foundations","text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},{"title":"Year 2 · Practice","text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},{"title":"Final year · Project","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"}]},"id":"7924a5d4-0e05-47e6-b688-47df97c67be8","isHidden":false,"type":"accordion"}]
+
+----
+
+Degree: BA
+
+----
+
+Duration: 6 semesters
+
+----
+
+Credits: 180 ECTS
+
+----
+
+Start: September
+
+----
+
+Mode: Full-time
+
+----
+
+Tuition: €1,450 per semester
+
+----
+
+Applylink: /admissions
+
+----
+
+Faculty: 
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: frklerbhbchg21ps

@@ -1,0 +1,27 @@
+name: Callout
+icon: megaphone
+
+fields:
+  title:
+    type: text
+    label: Title
+  text:
+    type: textarea
+    label: Text
+    size: small
+  tone:
+    type: select
+    label: Tone
+    options:
+      paper: Paper
+      forest: Forest
+      gold: Gold
+    default: paper
+    width: 1/3
+  link:
+    type: link
+    options:
+      - url
+      - custom
+    label: Link
+    width: 2/3

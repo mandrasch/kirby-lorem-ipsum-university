@@ -1,0 +1,113 @@
+Title: Media Studies
+
+----
+
+Subtitle: A BSc program in Media Studies.
+
+----
+
+Intro: Study Media Studies in small groups, with a final project shaped around your own questions.
+
+----
+
+Cover: - 'file://5d3fa7t3jcojbtct'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Why this program","anchor":""},"id":"ae87e38e-022f-4f44-b6d1-fbc81ef1d36d","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"c79d55fa-35c9-4ca6-ae09-cd9f53047b29","isHidden":false,"type":"text"},{"content":{"items":[{"title":"Year 1 · Foundations","text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},{"title":"Year 2 · Practice","text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},{"title":"Final year · Project","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"}]},"id":"7297c01c-f6e9-4825-8b76-8e8eb98ca69c","isHidden":false,"type":"accordion"}]
+
+----
+
+Degree: BSc
+
+----
+
+Duration: 6 semesters
+
+----
+
+Credits: 180 ECTS
+
+----
+
+Start: September
+
+----
+
+Mode: Full-time
+
+----
+
+Tuition: €1,450 per semester
+
+----
+
+Applylink: /admissions
+
+----
+
+Faculty: 
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: wvannnbfnogvc0vf

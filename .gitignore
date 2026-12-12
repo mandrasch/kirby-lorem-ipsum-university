@@ -1,0 +1,91 @@
+# System files
+# ------------
+
+Icon
+.DS_Store
+
+# Temporary files
+# ---------------
+
+/public/media/*
+!/public/media/.gitkeep
+
+# Lock files
+# ---------------
+
+.lock
+
+# Editors
+# (sensitive workspace files)
+# ---------------------------
+
+*.sublime-workspace
+/.vscode
+/.idea
+
+# Composer dependencies
+# ---------------------
+
+/vendor
+
+# Composer-installed plugins
+# (see composer.json, never edited or committed)
+# ---------------------------------------------------------
+
+/site/plugins/kirby-vite/
+/site/plugins/kirby-seo/
+/site/plugins/retour/
+/site/plugins/backups/
+/site/plugins/kirby-janitor/
+/site/plugins/staticache/
+/site/plugins/kirby-dreamform/
+
+# Kirby runtime
+# -------------
+
+/data/runtime/*
+!/data/runtime/cache/.gitkeep
+!/data/runtime/logs/.gitkeep
+!/data/runtime/sessions/.gitkeep
+
+/site/cache/
+/data/storage/backups/
+/site/config/retour.yml
+
+# Accounts
+# ---------------
+
+/data/storage/accounts/*
+!/data/storage/accounts/.gitkeep
+
+# License
+# ---------------
+
+/data/storage/.license
+/data/storage/.tm-licenses
+/data/storage/.seo-license
+
+# Environment
+# ---------------
+
+/.env
+/.env.local
+
+# Frontend
+# ---------------
+
+/node_modules/
+/public/dist/
+/.dev
+/.vite
+/site/config/vite.config.php
+
+# DreamForm submissions
+# -------------
+/data/storage/content/forms/*/*/
+
+# Content
+# -------------
+
+# /data/storage/content is intentionally NOT ignored in this demo repository
+# (all demo pages ship with the code, see README.md)

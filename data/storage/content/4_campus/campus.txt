@@ -1,0 +1,21 @@
+Title: Campus Life
+
+----
+
+Subtitle: A campus you can cross in ten minutes and never finish exploring.
+
+----
+
+Intro: The university sits in the middle of Vokalia, between the old botanical garden and the river. Everything is within walking distance: studios, labs, the library, and the coffee cart that opens at seven.
+
+----
+
+Cover: - 'file://5yrumeoyeocz5lqi'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"A day on campus","anchor":""},"id":"14599fd3-e110-46a7-80f6-4154d3f1d4e1","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>"},"id":"def0e708-241a-4743-8940-ddf5f718b085","isHidden":false,"type":"text"},{"content":{"images":["file://j9a0ah6cae7ql4fv","file://pkyd5tkleewnss5n","file://n4d3bjwvomvpsw3r","file://f25hnuwq88uinz9u"],"caption":"Places to study, make, and meet."},"id":"fd4b42a5-0845-4d7d-9759-a33c111c44cc","isHidden":false,"type":"gallery"},{"content":{"level":"h2","text":"What students say","anchor":""},"id":"fa579129-a285-4dd2-aa4d-d9fa914cc305","isHidden":false,"type":"heading"},{"content":{"text":"I came for the program and stayed for the people. My best ideas have all started in the corridor outside a seminar room.","citation":"Lina, Digital Media, third year"},"id":"aaaa0b31-94c6-4bfc-bb00-5fe3608e3fe8","isHidden":false,"type":"quote"},{"content":{"title":"Visit us","text":"<p>Campus tours run every Friday at 14:00 during term time. Group visits can be arranged for schools and colleges.</p>","tone":"forest","link":"/contact"},"id":"e9e2a179-a59e-443f-9e06-7bc837a928f6","isHidden":false,"type":"callout"}]
+
+----
+
+Uuid: h7zmf09ofya0gb36

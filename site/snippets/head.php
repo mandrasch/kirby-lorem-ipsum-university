@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="<?= url('favicon.svg') ?>" type="image/svg+xml">
+  <?php snippet('seo/head') ?>
+  <?= vite()->css('index.js') ?>
+</head>
+<body class="min-h-screen">
+  <?php snippet('header') ?>
+  <main id="main">

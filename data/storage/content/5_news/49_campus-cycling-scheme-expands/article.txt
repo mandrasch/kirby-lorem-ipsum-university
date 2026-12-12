@@ -1,0 +1,89 @@
+Title: Campus cycling scheme expands
+
+----
+
+Date: 2026-01-27
+
+----
+
+Category: Announcements
+
+----
+
+Author: Sofia Lindgren
+
+----
+
+Intro: A short update from Lorem Ipsum University: campus cycling scheme expands.
+
+----
+
+Cover: - 'file://m9mrnjqmnrmpbpjq'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"More about this story","anchor":""},"id":"8d4ae9a5-adaa-4dda-9f8d-ef39a59eb39b","isHidden":false,"type":"heading"},{"content":{"text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},"id":"48fd8bf2-8649-4449-ba8b-dd65e3e2e035","isHidden":false,"type":"text"},{"content":{"text":"The best stories from a university are the ones that show learning happening in public.","citation":"Communications Office"},"id":"9c9b6a28-0e8e-4766-b2cc-e5c7698b2ba1","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: wvc5zbwul0g1tvae

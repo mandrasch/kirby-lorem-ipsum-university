@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250">
+  <rect width="1000" height="1250" fill="#3e3a5b"/>
+  <circle cx="500" cy="470" r="255" fill="#c4b5e8" opacity="0.18"/>
+  <text x="500" y="540" text-anchor="middle" font-family="Georgia, serif" font-size="220" font-weight="700" fill="#f7f2e7">IA</text>
+  <text x="500" y="1010" text-anchor="middle" font-family="Georgia, serif" font-size="52" font-weight="700" fill="#f7f2e7">Ines Andersen</text>
+  <text x="500" y="1075" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" letter-spacing="2" fill="#c4b5e8">Professor of Design</text>
+</svg>

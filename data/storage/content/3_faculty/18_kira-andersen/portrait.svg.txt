@@ -1,0 +1,21 @@
+Alt: Portrait of Dr. Kira Andersen
+
+----
+
+Caption: Professor of Computer Science
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: 0rzhlzazd857k9p0
+
+----
+
+Template: image

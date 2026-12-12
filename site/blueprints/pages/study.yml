@@ -1,0 +1,39 @@
+title: Study Programs
+
+fields:
+  subtitle:
+    extends: fields/subtitle
+  intro:
+    extends: fields/intro
+  cover:
+    extends: fields/cover
+  blocks:
+    extends: fields/blocks
+  files:
+    extends: fields/files
+
+  programs:
+    type: pagelist
+    label: Programs
+    blueprints: program
+    status: listed
+    create: program
+    sortBy: num asc
+
+tabs:
+  content:
+    label: Content
+    columns:
+      main:
+        width: 2/3
+        fields:
+          - subtitle
+          - intro
+          - cover
+          - blocks
+      sidebar:
+        width: 1/3
+        fields:
+          - programs
+          - files
+  seo: seo

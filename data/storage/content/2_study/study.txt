@@ -1,0 +1,21 @@
+Title: Study Programs
+
+----
+
+Subtitle: Four ways in. One habit of mind.
+
+----
+
+Intro: Choose a program, or combine modules across departments. Every degree is built around small seminars, studio work, and a final project that you design.
+
+----
+
+Cover: - 'file://hgwmounuymna03nu'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"How we teach","anchor":""},"id":"1f09c24e-e25b-41f2-9a7f-dafaabd20b14","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>"},"id":"02c78210-eafe-48e8-9bbb-983233151359","isHidden":false,"type":"text"},{"content":{"title":"Applications for 2027 are open","text":"<p>The main deadline for undergraduate and graduate programs is 31 March 2027. Digital Media applicants also submit a portfolio.</p>","tone":"forest","link":"/admissions"},"id":"70300623-98f9-4efd-93d7-ef9e8374780d","isHidden":false,"type":"callout"}]
+
+----
+
+Uuid: 1mgfxntm0yprjycc

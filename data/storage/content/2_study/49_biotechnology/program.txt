@@ -1,0 +1,113 @@
+Title: Biotechnology
+
+----
+
+Subtitle: A BSc program in Biotechnology.
+
+----
+
+Intro: Study Biotechnology in small groups, with a final project shaped around your own questions.
+
+----
+
+Cover: - 'file://wuucj5iogyafujff'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Why this program","anchor":""},"id":"8b08f01b-d2f0-4419-a1e4-2b63e262539c","isHidden":false,"type":"heading"},{"content":{"text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},"id":"df5fa746-2000-40b8-aed6-0ef19d136a78","isHidden":false,"type":"text"},{"content":{"items":[{"title":"Year 1 · Foundations","text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},{"title":"Year 2 · Practice","text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},{"title":"Final year · Project","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"}]},"id":"0cdcd8b0-3b7a-48d4-a0e1-6365a1a46469","isHidden":false,"type":"accordion"}]
+
+----
+
+Degree: BSc
+
+----
+
+Duration: 6 semesters
+
+----
+
+Credits: 180 ECTS
+
+----
+
+Start: September
+
+----
+
+Mode: Full-time
+
+----
+
+Tuition: €1,450 per semester
+
+----
+
+Applylink: /admissions
+
+----
+
+Faculty: 
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: do2rn7jyazmdecdf

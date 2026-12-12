@@ -1,0 +1,89 @@
+Title: Biology field trip returns to the coast
+
+----
+
+Date: 2026-05-05
+
+----
+
+Category: Research
+
+----
+
+Author: Communications Office
+
+----
+
+Intro: A short update from Lorem Ipsum University: biology field trip returns to the coast.
+
+----
+
+Cover: - 'file://k1jxn4abo744exwb'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"More about this story","anchor":""},"id":"b556ace2-20d0-476f-a766-9c3df8cf8b38","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"54cfc8ab-99c9-47f5-bea0-e25cc3bcd470","isHidden":false,"type":"text"},{"content":{"text":"The best stories from a university are the ones that show learning happening in public.","citation":"Communications Office"},"id":"627e25d1-55e3-4488-b061-01ee4045eeff","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: 019xhgjt6kocmzcx

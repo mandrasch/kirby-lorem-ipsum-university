@@ -1,0 +1,113 @@
+Title: Visual Arts
+
+----
+
+Subtitle: A BSc program in Visual Arts.
+
+----
+
+Intro: Study Visual Arts in small groups, with a final project shaped around your own questions.
+
+----
+
+Cover: - 'file://i330mjtu2ev69b7m'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Why this program","anchor":""},"id":"318ef0f8-e0c3-4358-924b-c30d5c3a2120","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"09a22fe2-fc92-41ad-84ed-6dad0318d64a","isHidden":false,"type":"text"},{"content":{"items":[{"title":"Year 1 · Foundations","text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},{"title":"Year 2 · Practice","text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},{"title":"Final year · Project","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"}]},"id":"157e65d7-9b09-4903-9bd1-8ef6052084c0","isHidden":false,"type":"accordion"}]
+
+----
+
+Degree: BSc
+
+----
+
+Duration: 6 semesters
+
+----
+
+Credits: 180 ECTS
+
+----
+
+Start: September
+
+----
+
+Mode: Full-time
+
+----
+
+Tuition: €1,450 per semester
+
+----
+
+Applylink: /admissions
+
+----
+
+Faculty: 
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: 0e8sc8t8u24iw6bk

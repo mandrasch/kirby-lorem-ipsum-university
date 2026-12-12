@@ -1,0 +1,21 @@
+Alt: Business Administration program cover
+
+----
+
+Caption: Business Administration
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: aa3zwjvqvfkcbnoh
+
+----
+
+Template: image

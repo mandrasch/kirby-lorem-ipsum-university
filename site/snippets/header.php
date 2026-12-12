@@ -1,0 +1,61 @@
+<?php
+$navigation = $site->navigation()->toPages();
+?>
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-forest focus:px-5 focus:py-2 focus:text-cream">
+  Skip to content
+</a>
+
+<header class="sticky top-0 z-40 border-b border-line/70 bg-paper/95 backdrop-blur">
+  <div class="container-page flex h-20 items-center justify-between gap-6">
+    <a href="<?= $site->url() ?>" class="group flex items-center gap-3">
+      <span class="flex h-11 w-11 items-center justify-center rounded-full border border-forest/20 bg-forest font-serif text-sm font-bold tracking-tight text-cream transition-colors group-hover:bg-forest-deep">
+        <?= $site->shortTitle()->or('LIU') ?>
+      </span>
+      <span class="leading-tight">
+        <span class="block font-serif text-lg font-semibold text-ink"><?= $site->title() ?></span>
+        <span class="hidden text-xs uppercase tracking-[0.18em] text-moss sm:block">Est. <?= $site->founded() ?></span>
+      </span>
+    </a>
+
+    <nav class="hidden items-center gap-7 lg:flex" aria-label="Main navigation">
+      <?php foreach ($navigation as $item): ?>
+        <a
+          href="<?= $item->url() ?>"
+          class="text-sm font-medium transition-colors hover:text-gold-ink <?= $item->isOpen() ? 'text-gold-ink' : 'text-ink/75' ?>"
+          <?= $item->isOpen() ? 'aria-current="page"' : '' ?>
+        >
+          <?= $item->title() ?>
+        </a>
+      <?php endforeach ?>
+      <a class="btn-primary ml-2" href="<?= $site->find('admissions')?->url() ?? $site->url() ?>">Apply now</a>
+    </nav>
+
+    <button
+      type="button"
+      data-nav-toggle
+      aria-expanded="false"
+      aria-controls="mobile-navigation"
+      class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-line text-ink lg:hidden"
+    >
+      <span class="sr-only">Toggle navigation</span>
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+      </svg>
+    </button>
+  </div>
+
+  <div id="mobile-navigation" data-nav-panel class="hidden border-t border-line bg-paper lg:hidden">
+    <nav class="container-page flex flex-col gap-1 py-5" aria-label="Mobile navigation">
+      <?php foreach ($navigation as $item): ?>
+        <a
+          href="<?= $item->url() ?>"
+          class="rounded-xl px-4 py-3 text-base font-medium hover:bg-paper-deep <?= $item->isOpen() ? 'bg-paper-deep text-forest' : 'text-ink/80' ?>"
+          <?= $item->isOpen() ? 'aria-current="page"' : '' ?>
+        >
+          <?= $item->title() ?>
+        </a>
+      <?php endforeach ?>
+      <a class="btn-primary mt-3" href="<?= $site->find('admissions')?->url() ?? $site->url() ?>">Apply now</a>
+    </nav>
+  </div>
+</header>

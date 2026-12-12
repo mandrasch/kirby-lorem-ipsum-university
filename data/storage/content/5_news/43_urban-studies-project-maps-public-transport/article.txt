@@ -1,0 +1,89 @@
+Title: Urban studies project maps public transport
+
+----
+
+Date: 2026-03-10
+
+----
+
+Category: Student work
+
+----
+
+Author: Research Office
+
+----
+
+Intro: A short update from Lorem Ipsum University: urban studies project maps public transport.
+
+----
+
+Cover: - 'file://tea5t6fi35axdc6g'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"More about this story","anchor":""},"id":"c19af846-45fa-4591-907d-375172d13134","isHidden":false,"type":"heading"},{"content":{"text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},"id":"02823029-a296-4367-90e6-51819054097d","isHidden":false,"type":"text"},{"content":{"text":"The best stories from a university are the ones that show learning happening in public.","citation":"Communications Office"},"id":"b8dc6116-a918-45c5-9483-281ab55c2b64","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: v21aoakw5orywe04

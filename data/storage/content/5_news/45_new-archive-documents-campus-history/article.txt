@@ -1,0 +1,89 @@
+Title: New archive documents campus history
+
+----
+
+Date: 2026-02-24
+
+----
+
+Category: Research
+
+----
+
+Author: Communications Office
+
+----
+
+Intro: A short update from Lorem Ipsum University: new archive documents campus history.
+
+----
+
+Cover: - 'file://r6rd2ewxvyh6zvrk'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"More about this story","anchor":""},"id":"82d65529-7edc-438c-bbad-5098f2bfdf9d","isHidden":false,"type":"heading"},{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"},"id":"f8577d43-c7ad-4b7c-a80e-1c099257091f","isHidden":false,"type":"text"},{"content":{"text":"The best stories from a university are the ones that show learning happening in public.","citation":"Communications Office"},"id":"99502788-3196-4dd3-8c2f-122bb29391fb","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: wxv3ab2gk3vanyrh

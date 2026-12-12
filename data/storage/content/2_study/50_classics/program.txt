@@ -1,0 +1,113 @@
+Title: Classics
+
+----
+
+Subtitle: A BA program in Classics.
+
+----
+
+Intro: Study Classics in small groups, with a final project shaped around your own questions.
+
+----
+
+Cover: - 'file://l5utezm42fputbok'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Why this program","anchor":""},"id":"6f91f97e-8bbd-4dc2-acd8-e4ce1700b803","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"b37eaf1d-3437-4f7a-aa7f-c81a51e5c48e","isHidden":false,"type":"text"},{"content":{"items":[{"title":"Year 1 · Foundations","text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},{"title":"Year 2 · Practice","text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},{"title":"Final year · Project","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"}]},"id":"be07d4eb-a34a-49bc-97f9-7f3cb2b5de14","isHidden":false,"type":"accordion"}]
+
+----
+
+Degree: BA
+
+----
+
+Duration: 6 semesters
+
+----
+
+Credits: 180 ECTS
+
+----
+
+Start: September
+
+----
+
+Mode: Full-time
+
+----
+
+Tuition: €1,450 per semester
+
+----
+
+Applylink: /admissions
+
+----
+
+Faculty: 
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: lycuv2pyfqhhekvf

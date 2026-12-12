@@ -1,0 +1,89 @@
+Title: Study finds link between green space and wellbeing
+
+----
+
+Date: 2026-07-21
+
+----
+
+Category: Announcements
+
+----
+
+Author: Sofia Lindgren
+
+----
+
+Intro: A short update from Lorem Ipsum University: study finds link between green space and wellbeing.
+
+----
+
+Cover: - 'file://1fnjhrlgxzgo9mjn'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"More about this story","anchor":""},"id":"c6afb5b6-d7b3-4752-9851-9cfd965d02d7","isHidden":false,"type":"heading"},{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"},"id":"d06ed810-6c36-4606-b188-af144ce007c5","isHidden":false,"type":"text"},{"content":{"text":"The best stories from a university are the ones that show learning happening in public.","citation":"Communications Office"},"id":"8c07e1b6-7a3c-4d15-be12-0127eb151d81","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: vtbw8i2aieflhixj

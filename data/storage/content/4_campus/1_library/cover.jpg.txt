@@ -1,0 +1,21 @@
+Alt: The Library at Lorem Ipsum University
+
+----
+
+Caption: The Library
+
+----
+
+Credit: Drahomír Hugo Posteby-Mach
+
+----
+
+Crediturl: https://unsplash.com/photos/library-interior-with-bookshelves-and-tables-n4y3eiQSIoc
+
+----
+
+Uuid: ubzslwvenycwfird
+
+----
+
+Template: image

@@ -1,0 +1,25 @@
+Title: Labs & Studios
+
+----
+
+Subtitle: Places to make a mess and learn from it.
+
+----
+
+Intro: From wet labs to print studios and a small fabrication workshop, the campus has room for work that does not fit on a screen.
+
+----
+
+Cover: - 'file://asdawcxaqiunvmor'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Equipment and support","anchor":""},"id":"82a620a1-24b3-4e36-a308-067c5ce85399","isHidden":false,"type":"heading"},{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>"},"id":"f2f7d96f-ec49-4b88-a381-94e0a5505e4c","isHidden":false,"type":"text"},{"content":{"image":["file://1mabvarywglzt2pz"],"position":"right","title":"Microscopy suite","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>","link":""},"id":"28424bab-b9f7-42fc-88a0-226242a39edd","isHidden":false,"type":"imageText"},{"content":{"title":"Safety first","text":"<p>All students complete a short lab induction before booking equipment. Technicians are on site from 08:00 to 18:00.</p>","tone":"gold","link":""},"id":"12624c47-3198-45a1-80a8-5ceb69abac5e","isHidden":false,"type":"callout"}]
+
+----
+
+Lead: 
+
+----
+
+Uuid: jf67yqguzxybnymi

@@ -1,0 +1,25 @@
+Title: The Library
+
+----
+
+Subtitle: Quiet rooms, loud ideas.
+
+----
+
+Intro: A working library with long tables, deep chairs, and a collection that leans towards the strange and useful.
+
+----
+
+Cover: - 'file://ubzslwvenycwfird'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Opening hours","anchor":""},"id":"3bb6bc7a-5056-4812-8414-635cf0411e79","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"f8a02466-ec60-4eb7-b731-e8b21d998bce","isHidden":false,"type":"text"},{"content":{"image":["file://fnfp7khiufqfhqnc"],"position":"left","title":"The reading room","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>","link":""},"id":"e22f4e07-23de-40a5-afc8-2b3279020056","isHidden":false,"type":"imageText"},{"content":{"items":[{"title":"Can I book a study room?","text":"<p>Yes. Rooms can be booked up to seven days in advance through the student portal.</p>"},{"title":"Do you offer research support?","text":"<p>Subject librarians hold drop-in sessions every weekday afternoon.</p>"},{"title":"Is the library open to the public?","text":"<p>Visitors are welcome during staffed hours. Bring photo identification.</p>"}]},"id":"1ed6f444-9d57-40cd-aa63-0d72456b934d","isHidden":false,"type":"accordion"}]
+
+----
+
+Lead: 
+
+----
+
+Uuid: 6jkx9qq1itntqicp

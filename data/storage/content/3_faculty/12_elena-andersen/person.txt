@@ -1,0 +1,101 @@
+Title: Dr. Elena Andersen
+
+----
+
+Role: Professor of History
+
+----
+
+Department: School of Social Sciences
+
+----
+
+Email: elena.andersen@loremipsum.university
+
+----
+
+Phone: +49 30 1234 5704
+
+----
+
+Officehours: Fridays, 10:00–12:00
+
+----
+
+Bio:
+
+Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.
+
+Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.
+
+----
+
+Blocks: 
+
+----
+
+Portrait: - 'file://markgqp6yfoydjxp'
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: bcy9gmu0ax8xu8qr

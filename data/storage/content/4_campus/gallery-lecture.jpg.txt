@@ -1,0 +1,21 @@
+Alt: Empty university lecture hall with rows of desks
+
+----
+
+Caption: Lecture theatre 3
+
+----
+
+Credit: Changbok Ko
+
+----
+
+Crediturl: https://unsplash.com/photos/empty-university-lecture-hall-desks-F8t2VGnI47I
+
+----
+
+Uuid: pkyd5tkleewnss5n
+
+----
+
+Template: image

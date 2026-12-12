@@ -1,0 +1,21 @@
+Alt: Student Life in use
+
+----
+
+Caption: Student Life
+
+----
+
+Credit: Brooke Cagle
+
+----
+
+Crediturl: https://unsplash.com/photos/three-people-sitting-in-front-of-table-laughing-together-g1Kr4Ozfoac
+
+----
+
+Uuid: dbd9g39dej1yjugn
+
+----
+
+Template: image

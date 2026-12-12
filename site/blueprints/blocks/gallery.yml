@@ -1,0 +1,13 @@
+name: Gallery
+icon: images
+
+fields:
+  images:
+    type: filepicker
+    label: Images
+    multiple: true
+    layout: cards
+    size: small
+  caption:
+    type: text
+    label: Caption

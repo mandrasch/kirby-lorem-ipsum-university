@@ -1,0 +1,21 @@
+Alt: Portrait of Dr. Kira Bianchi
+
+----
+
+Caption: Professor of Data Science
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: vctpoqajeoqkhcy9
+
+----
+
+Template: image

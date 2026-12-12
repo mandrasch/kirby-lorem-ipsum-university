@@ -1,0 +1,21 @@
+Title: News
+
+----
+
+Subtitle: What is happening on and around campus.
+
+----
+
+Intro: Research findings, student work, and the small institutional news that makes a university feel alive.
+
+----
+
+Cover: - 'file://30ohwxi93ogyjr6j'
+
+----
+
+Blocks: [{"content":{"title":"Media enquiries","text":"<p>Journalists can reach the communications office at press@loremipsum.university.</p>","tone":"paper","link":""},"id":"d1dbebd7-4258-4ee5-91f2-14d9f9fb9006","isHidden":false,"type":"callout"}]
+
+----
+
+Uuid: 1hbjiymvs4ygof0f

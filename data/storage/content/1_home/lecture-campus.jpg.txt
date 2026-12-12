@@ -1,0 +1,21 @@
+Alt: A professor talking with students in a lecture hall
+
+----
+
+Caption: A first-year seminar
+
+----
+
+Credit: Vitaly Gariev
+
+----
+
+Crediturl: https://unsplash.com/photos/professor-teaching-students-in-a-lecture-hall-1oefhxwrgP4
+
+----
+
+Uuid: 6ujhu9px9djpbeq7
+
+----
+
+Template: image

@@ -1,0 +1,133 @@
+title: Site
+
+fields:
+  title:
+    type: text
+    label: Site title
+    default: Lorem Ipsum University
+  shortTitle:
+    type: text
+    label: Short title
+    default: LIU
+  founded:
+    type: text
+    label: Founded
+    default: "1968"
+  tagline:
+    type: textarea
+    label: Tagline
+    size: small
+  description:
+    type: textarea
+    label: Site description
+    size: medium
+    help: Used as the default meta description.
+
+  navigation:
+    type: pagepicker
+    store: id
+    label: Main navigation
+    max: 6
+    help: Select and sort the pages shown in the header.
+  footerNavigation:
+    type: pagepicker
+    store: id
+    label: Footer navigation
+    max: 6
+
+  footerText:
+    type: textarea
+    label: Footer intro
+    size: small
+  address:
+    extends: fields/address
+  email:
+    extends: fields/email
+  phone:
+    extends: fields/phone
+  socials:
+    type: structure
+    label: Social links
+    fields:
+      label:
+        type: text
+        label: Label
+        width: 1/3
+      url:
+        type: url
+        label: URL
+        width: 2/3
+
+  pages:
+    type: pagelist
+    label: Pages
+    parent: site
+    status: all
+    create:
+      - default
+    blueprints:
+      except:
+        - forms
+
+  faculty:
+    type: pagelist
+    label: Faculty
+    parent: page("faculty")
+    blueprints: person
+    status: all
+    create: person
+    sortBy: num asc
+    limit: 10
+
+  studyPrograms:
+    type: pagelist
+    label: Study Programs
+    parent: page("study")
+    blueprints: program
+    status: all
+    create: program
+    sortBy: num asc
+    limit: 10
+
+  news:
+    type: pagelist
+    label: News
+    parent: page("news")
+    blueprints: article
+    status: all
+    create: article
+    sortBy: date desc
+    info: "{{ page.date.toDate('d M Y') }}"
+    limit: 10
+
+tabs:
+  pages:
+    label: Pages
+    icon: layers
+    fields:
+      - pages
+      - faculty
+      - studyPrograms
+      - news
+  content:
+    label: Content
+    fields:
+      - title
+      - shortTitle
+      - founded
+      - tagline
+      - description
+  navigation:
+    label: Navigation
+    fields:
+      - navigation
+      - footerNavigation
+  footer:
+    label: Footer
+    fields:
+      - footerText
+      - address
+      - email
+      - phone
+      - socials
+  seo: seo

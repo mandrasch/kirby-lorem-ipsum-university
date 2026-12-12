@@ -1,0 +1,21 @@
+Alt: Stone arched walkway framing a green courtyard
+
+----
+
+Caption: The east courtyard
+
+----
+
+Credit: T
+
+----
+
+Crediturl: https://unsplash.com/photos/stone-arched-walkway-in-courtyard-lvRq0Mf5AbQ
+
+----
+
+Uuid: kvslmlog7e3y5swu
+
+----
+
+Template: image

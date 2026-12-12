@@ -1,0 +1,21 @@
+Alt: Consectetur Studies program cover image
+
+----
+
+Caption: Consectetur Studies
+
+----
+
+Credit: Sung Jin Cho
+
+----
+
+Crediturl: https://unsplash.com/photos/people-studying-in-a-large-ornate-library-with-bookshelves-4ajut4dkbk8
+
+----
+
+Uuid: nedidyvprwzkzs1e
+
+----
+
+Template: image

@@ -1,0 +1,89 @@
+Title: Philosophy department hosts annual debate
+
+----
+
+Date: 2026-06-30
+
+----
+
+Category: Campus
+
+----
+
+Author: Student Union
+
+----
+
+Intro: A short update from Lorem Ipsum University: philosophy department hosts annual debate.
+
+----
+
+Cover: - 'file://gzky7q4frs3z7b97'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"More about this story","anchor":""},"id":"1e36840b-cea2-49cf-878f-7e13ecca7d44","isHidden":false,"type":"heading"},{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"},"id":"5cb57623-42cd-4917-b20e-0ade80a7a5ae","isHidden":false,"type":"text"},{"content":{"text":"The best stories from a university are the ones that show learning happening in public.","citation":"Communications Office"},"id":"1eb5869e-794b-4016-ae15-f4898c2af7da","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: bzyagkqr99abhbuf

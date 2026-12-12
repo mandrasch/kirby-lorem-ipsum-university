@@ -1,0 +1,57 @@
+Title: Consectetur Studies
+
+----
+
+Subtitle: A research degree for interdisciplinary questions.
+
+----
+
+Intro: A small, fully funded doctoral program for projects that cross the boundaries between media, computation, and the humanities.
+
+----
+
+Cover: - 'file://nedidyvprwzkzs1e'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Why this program","anchor":""},"id":"518cc878-7471-4ae2-8d4a-2e819225713f","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"a3037c31-b0d0-4a0a-8782-436545575033","isHidden":false,"type":"text"},{"content":{"image":["file://85mku68e4icxva4a"],"position":"right","title":"Learn by making","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p><p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>","link":"/contact"},"id":"bed87063-8520-4aef-8726-d4d2f9b57053","isHidden":false,"type":"imageText"},{"content":{"level":"h2","text":"Curriculum","anchor":""},"id":"60501447-3d98-4718-831c-c6a73e616d76","isHidden":false,"type":"heading"},{"content":{"items":[{"title":"Year 1 · Research design","text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},{"title":"Year 2 · Fieldwork & publication","text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},{"title":"Year 3–4 · Dissertation","text":"<p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>"}]},"id":"a11c9291-9255-48d9-8e33-afd105415b94","isHidden":false,"type":"accordion"},{"content":{"text":"The most interesting questions rarely arrive with a department attached. Our job is to give them a home.","citation":"Dr. Clara Voss"},"id":"c791989e-377c-42e0-967f-f5c000e9508f","isHidden":false,"type":"quote"},{"content":{"title":"Ready to apply?","text":"<p>Applications are reviewed in the order they arrive. Early applications are considered for scholarships.</p>","tone":"gold","link":"/admissions"},"id":"813fe034-bf1e-49a1-874c-c9a4f37de152","isHidden":false,"type":"callout"}]
+
+----
+
+Degree: PhD
+
+----
+
+Duration: 3–4 years
+
+----
+
+Credits: —
+
+----
+
+Start: Rolling
+
+----
+
+Mode: Full-time
+
+----
+
+Tuition: Funded
+
+----
+
+Applylink: /admissions
+
+----
+
+Faculty:
+
+- faculty/clara-voss
+- faculty/jonas-feld
+- faculty/nadia-rahman
+
+----
+
+Uuid: cm0nvi7m7wq43pg8

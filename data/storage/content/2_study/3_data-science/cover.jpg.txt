@@ -1,0 +1,21 @@
+Alt: Data Science program cover image
+
+----
+
+Caption: Data Science
+
+----
+
+Credit: ThisisEngineering
+
+----
+
+Crediturl: https://unsplash.com/photos/scientist-using-laptop-in-laboratory-8yS04veb1TQ
+
+----
+
+Uuid: nnkxuoiy8duh9cqk
+
+----
+
+Template: image

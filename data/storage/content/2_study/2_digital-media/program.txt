@@ -1,0 +1,57 @@
+Title: Digital Media
+
+----
+
+Subtitle: Make things people want to spend time with.
+
+----
+
+Intro: Design, code, and storytelling for screens large and small. A studio-led degree for people who want to make digital work with a point of view.
+
+----
+
+Cover: - 'file://qk1v3ioit034bcrk'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Why this program","anchor":""},"id":"c4d65476-dfe9-4d60-8463-83c1807b0212","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"b8e2dee0-049c-42a0-82f7-c258e261959b","isHidden":false,"type":"text"},{"content":{"image":["file://elmehjc9ktphxrnv"],"position":"right","title":"Learn by making","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p><p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>","link":"/contact"},"id":"dfb28fa9-3b86-419a-bdcd-b9f3bbbf86c7","isHidden":false,"type":"imageText"},{"content":{"level":"h2","text":"Curriculum","anchor":""},"id":"1dd529be-3b99-4148-ac0f-1443c5f1e6ec","isHidden":false,"type":"heading"},{"content":{"items":[{"title":"Year 1 · Visual & interaction design","text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},{"title":"Year 2 · Code, motion & narrative","text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},{"title":"Year 3 · Studio thesis","text":"<p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>"}]},"id":"53f94e91-68ea-410d-801a-2af5eceb3227","isHidden":false,"type":"accordion"},{"content":{"text":"A good interface is an argument about what matters. We help students learn how to make that argument clearly.","citation":"Dr. Jonas Feld"},"id":"7c3ff9f3-2245-4e52-8c7c-2df49d8ee104","isHidden":false,"type":"quote"},{"content":{"title":"Ready to apply?","text":"<p>Applications are reviewed in the order they arrive. Early applications are considered for scholarships.</p>","tone":"gold","link":"/admissions"},"id":"16524cfe-7a6a-4865-b690-c0ac508a413d","isHidden":false,"type":"callout"}]
+
+----
+
+Degree: BA
+
+----
+
+Duration: 6 semesters
+
+----
+
+Credits: 180 ECTS
+
+----
+
+Start: September
+
+----
+
+Mode: Full-time
+
+----
+
+Tuition: €1,450 per semester
+
+----
+
+Applylink: /admissions
+
+----
+
+Faculty:
+
+- faculty/jonas-feld
+- faculty/tomas-ferreira
+- faculty/clara-voss
+
+----
+
+Uuid: xeg91heoxiz5tg2s

@@ -1,0 +1,21 @@
+name: Heading
+icon: title
+
+fields:
+  level:
+    type: select
+    label: Level
+    options:
+      h2: H2
+      h3: H3
+      h4: H4
+    default: h2
+    width: 1/4
+  text:
+    type: text
+    label: Heading
+    width: 3/4
+  anchor:
+    type: text
+    label: Anchor ID
+    help: Optional. Useful for linking to this section.

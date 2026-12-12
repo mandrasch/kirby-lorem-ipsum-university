@@ -1,0 +1,45 @@
+title: Admissions
+
+fields:
+  subtitle:
+    extends: fields/subtitle
+  intro:
+    extends: fields/intro
+  cover:
+    extends: fields/cover
+  blocks:
+    extends: fields/blocks
+  files:
+    extends: fields/files
+
+  deadlines:
+    type: structure
+    label: Deadlines
+    fields:
+      label:
+        type: text
+        label: Label
+      date:
+        type: date
+        label: Date
+      note:
+        type: text
+        label: Note
+
+tabs:
+  content:
+    label: Content
+    columns:
+      main:
+        width: 2/3
+        fields:
+          - subtitle
+          - intro
+          - cover
+          - deadlines
+          - blocks
+      sidebar:
+        width: 1/3
+        fields:
+          - files
+  seo: seo

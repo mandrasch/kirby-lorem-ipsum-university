@@ -1,0 +1,29 @@
+Title: University opens new materials laboratory
+
+----
+
+Date: 2026-11-18
+
+----
+
+Category: Research
+
+----
+
+Author: Communications Office
+
+----
+
+Intro: The new facility brings together chemistry, engineering, and design under one roof — and puts a very large microscope at the centre of the building.
+
+----
+
+Cover: - 'file://han0ow6y8yjnfiyw'
+
+----
+
+Blocks: [{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>"},"id":"022c6e5c-1c0c-49a7-840b-9e5c96d83d61","isHidden":false,"type":"text"},{"content":{"image":["lab-detail.jpg"],"ratio":"16/9","caption":"The microscopy suite"},"id":"e6e6a464-5b64-4cdf-8aaf-4c894957fdfb","isHidden":false,"type":"image"},{"content":{"level":"h2","text":"A shared resource","anchor":""},"id":"d99e6c81-f3be-49ea-9b70-5870c6ae157a","isHidden":false,"type":"heading"},{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>"},"id":"db128848-ed10-49ab-9c7a-5571eadb1438","isHidden":false,"type":"text"},{"content":{"text":"The most interesting materials questions do not belong to a single department. Now the building does not either.","citation":"Dr. Nadia Rahman"},"id":"10ea23ce-cf5e-41ac-b846-cea1def95ce7","isHidden":false,"type":"quote"}]
+
+----
+
+Uuid: mnjsqvqh6vshhbjv

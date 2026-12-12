@@ -1,0 +1,78 @@
+# Lorem Ipsum University
+
+> A content-heavy demo site for Kirby CMS, trying out the new version v6.
+
+[![Kirby 6](https://img.shields.io/badge/Kirby-6-1e3a31)](https://getkirby.com)
+[![PHP 8.4](https://img.shields.io/badge/PHP-8.4-777bb4)](https://www.php.net)
+[![DDEV](https://img.shields.io/badge/DDEV-ready-02a8e2)](https://ddev.com)
+[![Vite](https://img.shields.io/badge/Vite-8-646cff)](https://vite.dev)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38bdf8)](https://tailwindcss.com)
+
+A fictional university site built to show what a content-heavy Kirby project can feel like: programs, faculty profiles, campus pages, news, admissions, and a contact form. All copy is lorem ipsum; all people and places are invented.
+
+## The challenge
+
+Build a deeply nested university demo page with Kirby CMS v6.
+
+### Why?
+
+The official Kirby demos – [getkirby/demokit](https://github.com/getkirby/demokit) and [getkirby/starterkit](https://github.com/getkirby/starterkit) – only come with a few content entries. That makes it hard to evaluate Kirby CMS for content-heavy use cases. A complex university is a nice case to check how the Panel UI and the editing experience could look like with many pages in a deep hierarchy.
+
+## Quick start
+
+```bash
+ddev start
+ddev composer install
+ddev npm install
+ddev npm run build
+ddev launch
+```
+
+The site runs at `https://kirby-lorem-ipsum-university.ddev.site`. Open `/panel` and create the first admin account. For frontend development with HMR:
+
+```bash
+ddev npm run dev
+```
+
+Kirby CLI is available as `ddev exec php vendor/bin/kirby`.
+
+## Plugins
+
+Installed via Composer, matching a typical Kirby v6 setup:
+
+- [Kirby CLI](https://github.com/getkirby/cli) — `ddev exec php vendor/bin/kirby`
+- [Kirby Vite](https://github.com/arnoson/kirby-vite) — frontend bundling
+- [Kirby SEO](https://github.com/tobimori/kirby-seo) — meta tags, sitemap, robots
+- [Retour for Kirby](https://github.com/distantnative/retour-for-kirby) — redirects
+- [Backups](https://github.com/sylvainjule/kirby-backups) — Panel backups
+- [Kirby Janitor](https://github.com/bnomei/kirby-janitor) — maintenance tools
+- [Staticache](https://github.com/getkirby/staticache) — static page cache in production
+- [DreamForm](https://github.com/tobimori/kirby-dreamform) — contact form
+- [PHP Dotenv](https://github.com/vlucas/phpdotenv) — production environment values
+
+## Structure
+
+```text
+site/blueprints/   Page, block, file, and site blueprints
+site/templates/    Page templates
+site/snippets/     Shared markup and block renderers
+src/               Tailwind CSS and frontend JavaScript
+data/storage/      Kirby content, accounts, and media
+public/            Web root (Kirby's recommended public folder setup)
+```
+
+## Content in this repository
+
+Demo content and images are committed so the site works right after installation: `data/storage/content/` is deliberately **not** gitignored here (see `.gitignore`). It's a demo, so all lorem ipsum pages and images ship with the code and are deployed as-is – no content import needed.
+
+In a real project it's often the other way round: gitignore `content/`, deploy only code, and let content and images live solely on the production server – or use a plugin like [thathoff/kirby-git-content](https://github.com/thathoff/kirby-git-content) to commit Panel changes back to git. Multiple setups are possible.
+
+Images are from [Unsplash](https://unsplash.com) and their photographers are credited below each image.
+
+## AI assistance
+
+This demo was largely built with AI assistance: OpenCode Desktop running on an OpenCode Go subscription, using the DeepSeek V4 Flash 1017 model. Generated code and content were reviewed and adjusted by hand.
+
+## License
+
+The demo code is available under the MIT License. Kirby itself is commercial software; see the [Kirby license](https://getkirby.com/license) and buy a license for production use.

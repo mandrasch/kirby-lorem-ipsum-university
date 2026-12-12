@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#3f4b2f"/>
+  <circle cx="1080" cy="95" r="240" fill="#c9d68d" opacity="0.16"/>
+  <circle cx="120" cy="650" r="210" fill="#c9d68d" opacity="0.10"/>
+  <text x="80" y="86" font-family="Georgia, serif" font-size="22" letter-spacing="5" fill="#c9d68d">LOREM IPSUM UNIVERSITY</text>
+  <text x="600" y="335" text-anchor="middle" font-family="Georgia, serif" font-size="62" font-weight="700" fill="#f7f2e7"><tspan x="600" y="335">Linguistics</tspan></text>
+  <text x="80" y="610" font-family="Helvetica, Arial, sans-serif" font-size="22" letter-spacing="3" fill="#c9d68d">PhD · VOKALIA</text>
+</svg>

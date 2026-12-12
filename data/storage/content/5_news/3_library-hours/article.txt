@@ -1,0 +1,29 @@
+Title: Library extends opening hours for the autumn term
+
+----
+
+Date: 2026-09-14
+
+----
+
+Category: Campus
+
+----
+
+Author: Library Services
+
+----
+
+Intro: The reading room will stay open until midnight on weekdays, following a successful trial last spring.
+
+----
+
+Cover: - 'file://zxmlfj1j4dbz5hdl'
+
+----
+
+Blocks: [{"content":{"text":"<p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"4926fa93-3d30-4dae-a704-f745042fc510","isHidden":false,"type":"text"},{"content":{"image":["library-detail.jpg"],"ratio":"4/3","caption":"The upper gallery"},"id":"6c3474f0-70de-4973-9b4b-e33af6ef8c34","isHidden":false,"type":"image"},{"content":{"level":"h2","text":"What changes","anchor":""},"id":"4b529350-745a-4053-a12a-6e37815b020b","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>"},"id":"ca6f1964-796e-41cb-9267-23bf8a0cd146","isHidden":false,"type":"text"},{"content":{"items":[{"title":"Weekdays","text":"<p>08:00–24:00, with staffed support until 20:00.</p>"},{"title":"Weekends","text":"<p>10:00–20:00, self-service access with a student card.</p>"},{"title":"Exam period","text":"<p>24-hour access for registered students during the last two weeks of term.</p>"}]},"id":"5154865d-9338-496f-a86f-0c9094e6f6bc","isHidden":false,"type":"accordion"}]
+
+----
+
+Uuid: 2cldzgcjdmf3eosw

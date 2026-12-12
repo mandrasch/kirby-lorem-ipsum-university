@@ -1,0 +1,25 @@
+name: Image
+icon: image
+
+fields:
+  image:
+    type: filepicker
+    label: Image
+    max: 1
+    layout: cards
+    size: small
+  ratio:
+    type: select
+    label: Aspect ratio
+    options:
+      "16/9": Widescreen
+      "4/3": Classic
+      "1/1": Square
+      "3/4": Portrait
+      "21/9": Panorama
+    default: "16/9"
+    width: 1/2
+  caption:
+    type: text
+    label: Caption
+    width: 1/2

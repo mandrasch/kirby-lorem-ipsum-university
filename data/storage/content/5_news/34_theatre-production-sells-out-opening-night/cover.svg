@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#3f4b2f"/>
+  <circle cx="1100" cy="80" r="230" fill="#c9d68d" opacity="0.16"/>
+  <circle cx="70" cy="660" r="190" fill="#c9d68d" opacity="0.10"/>
+  <text x="80" y="86" font-family="Helvetica, Arial, sans-serif" font-size="22" letter-spacing="5" fill="#c9d68d">ANNOUNCEMENTS · LOREM IPSUM UNIVERSITY</text>
+  <text x="600" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="54" font-weight="700" fill="#f7f2e7"><tspan x="600" y="300">Theatre production sells</tspan><tspan x="600" y="368">out opening night</tspan></text>
+  <text x="80" y="610" font-family="Helvetica, Arial, sans-serif" font-size="22" letter-spacing="3" fill="#c9d68d">NEWSROOM</text>
+</svg>

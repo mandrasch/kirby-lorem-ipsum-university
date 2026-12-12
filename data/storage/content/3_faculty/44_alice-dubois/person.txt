@@ -1,0 +1,101 @@
+Title: Dr. Alice Dubois
+
+----
+
+Role: Professor of Physics
+
+----
+
+Department: School of Design
+
+----
+
+Email: alice.dubois@loremipsum.university
+
+----
+
+Phone: +49 30 1234 5736
+
+----
+
+Officehours: Tuesdays, 14:00–16:00
+
+----
+
+Bio:
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.
+
+Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.
+
+----
+
+Blocks: 
+
+----
+
+Portrait: - 'file://zvvs4led2okqpqno'
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: qpput8dvmgd3kwtf

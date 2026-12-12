@@ -1,0 +1,14 @@
+title: Error
+
+fields:
+  text:
+    type: textarea
+    label: Text
+    size: medium
+
+tabs:
+  content:
+    label: Content
+    fields:
+      - text
+  seo: seo

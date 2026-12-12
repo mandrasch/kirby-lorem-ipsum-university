@@ -1,0 +1,6 @@
+type: filepicker
+label: Cover image
+max: 1
+layout: cards
+size: small
+help: Add an image to this page first, then select it here.

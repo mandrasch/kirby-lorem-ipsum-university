@@ -1,0 +1,86 @@
+title: Home
+
+fields:
+  eyebrow:
+    type: text
+    label: Eyebrow
+    default: Lorem Ipsum University
+  heading:
+    type: textarea
+    label: Heading
+    size: medium
+  intro:
+    extends: fields/intro
+  cover:
+    extends: fields/cover
+    label: Hero image
+  ctaLabel:
+    type: text
+    label: Primary link label
+    default: Explore programs
+    width: 1/3
+  ctaLink:
+    type: link
+    label: Primary link
+    width: 2/3
+    options:
+      - url
+      - custom
+
+  stats:
+    type: structure
+    label: Key numbers
+    fields:
+      value:
+        type: text
+        label: Value
+        width: 1/3
+      label:
+        type: text
+        label: Label
+        width: 2/3
+  featuredHeading:
+    type: text
+    label: Featured heading
+    default: Study with us
+  featuredIntro:
+    type: textarea
+    label: Featured intro
+    size: small
+  featured:
+    type: pagepicker
+    store: id
+    label: Featured programs
+    max: 4
+
+  blocks:
+    extends: fields/blocks
+  files:
+    extends: fields/files
+
+tabs:
+  hero:
+    label: Hero
+    fields:
+      - eyebrow
+      - heading
+      - intro
+      - cover
+      - ctaLabel
+      - ctaLink
+  content:
+    label: Content
+    columns:
+      main:
+        width: 2/3
+        fields:
+          - stats
+          - featuredHeading
+          - featuredIntro
+          - featured
+          - blocks
+      sidebar:
+        width: 1/3
+        fields:
+          - files
+  seo: seo

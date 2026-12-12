@@ -1,0 +1,21 @@
+Alt: Digital Media program cover image
+
+----
+
+Caption: Digital Media
+
+----
+
+Credit: Brooke Cagle
+
+----
+
+Crediturl: https://unsplash.com/photos/three-people-sitting-in-front-of-table-laughing-together-g1Kr4Ozfoac
+
+----
+
+Uuid: qk1v3ioit034bcrk
+
+----
+
+Template: image

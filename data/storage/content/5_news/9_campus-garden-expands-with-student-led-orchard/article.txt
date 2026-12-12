@@ -1,0 +1,89 @@
+Title: Campus garden expands with student-led orchard
+
+----
+
+Date: 2026-11-03
+
+----
+
+Category: Announcements
+
+----
+
+Author: Sofia Lindgren
+
+----
+
+Intro: A short update from Lorem Ipsum University: campus garden expands with student-led orchard.
+
+----
+
+Cover: - 'file://xnoswvzn2oa80a3i'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"More about this story","anchor":""},"id":"cec62f9d-2560-4398-9516-38bcf32a9ecc","isHidden":false,"type":"heading"},{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"},"id":"f8c056b1-95e4-4312-96a7-52090699b7ff","isHidden":false,"type":"text"},{"content":{"text":"The best stories from a university are the ones that show learning happening in public.","citation":"Communications Office"},"id":"1ec35c1f-b36f-4745-b2c6-6fa915fabf7d","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: jku9hhuoc8yckodn

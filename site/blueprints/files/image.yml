@@ -1,0 +1,23 @@
+title: Image
+
+accept:
+  mime: image/*
+
+fields:
+  alt:
+    type: text
+    label: Alternative text
+    help: Describe the image for screen readers.
+  caption:
+    type: text
+    label: Caption
+  credit:
+    type: text
+    label: Photo credit
+    width: 1/2
+    help: Photographer or source name.
+  creditUrl:
+    type: url
+    label: Credit link
+    width: 1/2
+    help: Link to the original photo page on Unsplash.

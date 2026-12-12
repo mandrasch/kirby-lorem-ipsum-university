@@ -1,0 +1,29 @@
+Title: Contact form
+
+----
+
+Fields: [{"attrs":[],"columns":[{"blocks":[{"content":{"key":"name","label":"Name","placeholder":"Your name","required":true},"id":"246a1aaf-c5d7-4478-83cc-2da56c919d9e","isHidden":false,"type":"text"}],"id":"7e64d362-6e2b-47a4-9842-3deca5054fe5","width":"1/2"},{"blocks":[{"content":{"key":"email","label":"Email","placeholder":"you@example.com","required":true},"id":"94de7649-8ae8-43ba-9e6a-03dff9140003","isHidden":false,"type":"email"}],"id":"db98d28d-e7bd-40ee-b3a5-fc783f3c8849","width":"1/2"}],"id":"f631b192-ebe6-4fb7-8a29-8783958f5e82"},{"attrs":[],"columns":[{"blocks":[{"content":{"key":"subject","label":"Subject","placeholder":"What is this about?","required":true},"id":"cf9ab7aa-471a-4d30-8d51-dcf746fb7624","isHidden":false,"type":"text"}],"id":"11fd0e03-c7d1-4420-b598-5770903b5604","width":"1/1"}],"id":"8814f8dc-1193-4031-a15b-daf7087c6b52"},{"attrs":[],"columns":[{"blocks":[{"content":{"key":"message","label":"Message","placeholder":"Tell us a little about your question.","required":true},"id":"3ac31580-f901-44d6-8d63-e576713c896c","isHidden":false,"type":"textarea"}],"id":"5f52d645-a7c1-468e-b736-f23d167267a8","width":"1/1"}],"id":"19e963c5-ce4a-4de2-b42b-ae1095513feb"},{"attrs":[],"columns":[{"blocks":[{"content":{"label":"Send message"},"id":"6c0e1f19-592a-4016-84ad-6644e6cdced2","isHidden":false,"type":"button"}],"id":"dbf156be-0057-40c6-ade1-4017ae40d7b6","width":"1/1"}],"id":"d4325f7b-1229-4dd4-964f-748b68ebfcbf"}]
+
+----
+
+Actions: 
+
+----
+
+Successmessage: <p>Thank you — your message is on its way. We usually reply within two working days.</p>
+
+----
+
+Continueonerror: false
+
+----
+
+Runworkflowinqueue: true
+
+----
+
+Storesubmissions: true
+
+----
+
+Uuid: tokpbcakxiwetz9e

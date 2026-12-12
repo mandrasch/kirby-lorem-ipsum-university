@@ -1,0 +1,15 @@
+name: Accordion
+icon: list-bullet
+
+fields:
+  items:
+    type: structure
+    label: Items
+    fields:
+      title:
+        type: text
+        label: Title
+      text:
+        type: textarea
+        label: Text
+        size: small

@@ -1,0 +1,89 @@
+Title: Campus accessibility project completes first phase
+
+----
+
+Date: 2026-04-28
+
+----
+
+Category: Community
+
+----
+
+Author: Library Services
+
+----
+
+Intro: A short update from Lorem Ipsum University: campus accessibility project completes first phase.
+
+----
+
+Cover: - 'file://1wkymhsmrfhcrfqx'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"More about this story","anchor":""},"id":"177f77bd-e802-4366-9fe8-bb394691042b","isHidden":false,"type":"heading"},{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"},"id":"0f9e2780-02b5-4b68-9cfe-e2bf17f9bdb5","isHidden":false,"type":"text"},{"content":{"text":"The best stories from a university are the ones that show learning happening in public.","citation":"Communications Office"},"id":"039b3285-dfad-4580-b43b-bc108c19a261","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: iuvkuaphdb7zgrmk

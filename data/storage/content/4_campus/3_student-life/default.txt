@@ -1,0 +1,25 @@
+Title: Student Life
+
+----
+
+Subtitle: The part of the timetable that is not on the timetable.
+
+----
+
+Intro: Thirty-eight societies, a student-run radio station, and a very serious annual pancake competition. Life at LIU happens between seminars too.
+
+----
+
+Cover: - 'file://jx59apcokam9muoa'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Getting involved","anchor":""},"id":"dfb5f44e-91c3-4aa3-86e4-cc46eb0d0fec","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>"},"id":"eaf03943-8fc8-4dfd-b13b-84c487a56cf6","isHidden":false,"type":"text"},{"content":{"image":["file://dbd9g39dej1yjugn"],"position":"left","title":"Societies fair","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>","link":""},"id":"97931ffe-9209-46f5-b3cd-f6b831e32845","isHidden":false,"type":"imageText"},{"content":{"items":[{"title":"How do I join a society?","text":"<p>Come to the fair in the first week of term, or message any society directly through the student hub.</p>"},{"title":"Is there support for commuters?","text":"<p>Yes. Lockers, showers, and a commuter lounge are available in the east wing.</p>"},{"title":"Can I start my own society?","text":"<p>Absolutely. The students’ union approves new societies twice a semester.</p>"}]},"id":"9d34bdcc-39d4-4962-9099-afc23cf6c68f","isHidden":false,"type":"accordion"}]
+
+----
+
+Lead: 
+
+----
+
+Uuid: w34qc81ijvomdq8j
