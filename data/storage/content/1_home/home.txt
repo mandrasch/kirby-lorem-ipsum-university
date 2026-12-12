@@ -68,7 +68,7 @@ Blocks: [{"content":{"level":"h2","text":"A campus you can cross before your cof
 
 ----
 
-Metatitle: 
+Metatitle: Here, you are more than a placeholder.
 
 ----
 
@@ -76,7 +76,7 @@ Metatemplate:
 
 ----
 
-Usetitletemplate: true
+Usetitletemplate: false
 
 ----
 
@@ -96,7 +96,7 @@ Ogdescription:
 
 ----
 
-Ogimage: 
+Ogimage: - 'file://y3ybs9j3tnxgpko8'
 
 ----
 
