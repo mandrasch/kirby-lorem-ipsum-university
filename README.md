@@ -89,18 +89,23 @@ data/storage/      Kirby content, accounts, and media
 public/            Web root (Kirby's recommended public folder setup)
 ```
 
-## Content in this repository
+## Deployment
 
-Demo content and images are committed so the site works right after installation: `data/storage/content/` is deliberately **not** gitignored here (see `.gitignore`) - in order to edit it easier.
+This demo is deployed from GitHub Actions over rsync/SSH to a regular PHP webhosting package at [manitu.de](https://www.manitu.de/webhosting/). See `.github/workflows/deploy.yaml`. No containers or platform-specific runtime are required on the server.
 
-It's just a demo, so all lorem ipsum pages and images ship with the code and are deployed as-is – no content import needed.
+### Content folder is git-tracked for demo purposes
 
-In a real project it's often the other way round:
+The folder `data/storage/content/` is deliberately **not** gitignored here (see `.gitignore`) - in order to edit it easier locally. Content and Images are git versioned for this demo.
+
+In a real project, it's often the other way round:
 
 - gitignore `content/`, deploy only code, and let content and images live solely on the production server
 – or use a plugin like [thathoff/kirby-git-content](https://github.com/thathoff/kirby-git-content) to commit Panel changes back to git
 
 Multiple setups are possible.
+
+> The biggest decision in a Kirby deployment is whether content/ belongs in your Git repository.
+https://www.deployhq.com/guides/kirby#handling-the-content-directory
 
 There are also plugins to sync between local, stage and prod. (e.g. https://plugins.getkirby.com/zephir/contentsync).
 
@@ -123,10 +128,6 @@ ddev composer create-project getkirby/composerkit .
 ```
 
 `vlucas/phpdotenv` support was added, my first general reference was https://github.com/tobimori/kirby-baukasten.
-
-## Deployment
-
-This demo is deployed from GitHub Actions over rsync/SSH to a regular PHP webhosting package at [manitu.de](https://www.manitu.de/webhosting/). No containers or platform-specific runtime are required on the server.
 
 ## License
 
