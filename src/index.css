@@ -4,23 +4,23 @@
 @source "../site/**/*.yml";
 
 @theme {
-  --color-ink: #17231e;
-  --color-forest: #1e3a31;
-  --color-forest-deep: #142a23;
-  --color-moss: #546b5d;
-  --color-paper: #f7f2e7;
-  --color-paper-deep: #efe7d7;
-  --color-sand: #e3d7c2;
-  --color-line: #d8cbb5;
-  --color-gold: #a9853f;
-  --color-gold-ink: #846228;
-  --color-gold-soft: #d8bd7e;
-  --color-cream: #fffdf8;
+  --color-ink: #0c1e1c;
+  --color-forest: #0f766e;
+  --color-forest-deep: #115e59;
+  --color-moss: #5b6f6c;
+  --color-paper: #f7fbfa;
+  --color-paper-deep: #d8f2ea;
+  --color-sand: #c6e7dd;
+  --color-line: #cde7e0;
+  --color-gold: #c2410c;
+  --color-gold-ink: #9a3412;
+  --color-gold-soft: #ffedd5;
+  --color-cream: #ffffff;
 
   --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
   --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
 
-  --shadow-card: 0 1px 2px rgb(23 35 30 / 0.04), 0 12px 30px -18px rgb(23 35 30 / 0.25);
+  --shadow-card: 0 1px 2px rgb(12 30 28 / 0.04), 0 12px 30px -18px rgb(12 30 28 / 0.25);
 }
 
 @layer base {
@@ -68,7 +68,7 @@
   }
 
   .btn-gold {
-    @apply inline-flex items-center justify-center gap-2 rounded-full border border-transparent bg-gold px-5 py-2.5 text-sm font-semibold text-ink transition-colors hover:bg-gold-soft;
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-transparent bg-gold px-5 py-2.5 text-sm font-semibold text-cream transition-colors hover:bg-gold-ink;
   }
 
   .link-arrow::after {
@@ -145,7 +145,7 @@
   .pattern-paper {
     background-color: var(--color-paper);
     background-image:
-      radial-gradient(circle at 1px 1px, rgb(23 35 30 / 0.07) 1px, transparent 0);
+      radial-gradient(circle at 1px 1px, rgb(12 30 28 / 0.07) 1px, transparent 0);
     background-size: 22px 22px;
   }
 }
