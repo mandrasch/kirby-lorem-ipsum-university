@@ -22,6 +22,16 @@ RewriteEngine on
 #
 # RewriteBase /
 
+# serve Staticache pages (see site/config/config.php) before Kirby boots
+RewriteCond %{QUERY_STRING} ^$
+RewriteCond %{DOCUMENT_ROOT}/__staticache%{REQUEST_URI}/index.html -f
+RewriteRule ^ __staticache%{REQUEST_URI}/index.html [END]
+
+# serve cached content representations (json, xml, …)
+RewriteCond %{QUERY_STRING} ^$
+RewriteCond %{DOCUMENT_ROOT}/__staticache%{REQUEST_URI} -f
+RewriteRule ^ __staticache%{REQUEST_URI} [END]
+
 # block files and folders beginning with a dot, such as .git
 # except for the .well-known folder, which is used for Let's Encrypt and security.txt
 RewriteRule (^|/)\.(?!well-known\/) index.php [L]

@@ -115,6 +115,20 @@ There are also plugins to sync between local, stage and prod. (e.g. https://plug
 
 Images are from [Unsplash](https://unsplash.com) and their photographers are credited below each image.
 
+## Full static caching
+
+In production, [Staticache](https://github.com/getkirby/staticache) renders each page once and writes it below the web root, mirroring the URL structure:
+
+```text
+public/__staticache/campus/index.html
+```
+
+A rewrite rule in `public/.htaccess` serves these files directly from Apache before PHP and Kirby boot. See the [Staticache web server integration](https://github.com/getkirby/staticache#web-server-integration) docs for details.
+
+Cached responses end with `<!-- static YYYY-MM-DDTHH:MM:SS+00:00 -->`. If you see that comment in the page source, the response came from the static cache.
+
+Requests with a query string, the error page, and the contact page (its form uses a per-session CSRF token) are excluded. Panel edits flush the cache, and deployments clear `public/__staticache` via `rsync --delete`. When testing caching locally, remove `public/__staticache` afterwards — the rewrite does not check `KIRBY_ENVIRONMENT` and would otherwise serve stale files in development.
+
 ## AI assistance
 
 This demo was largely built with AI assistance: OpenCode Desktop running on an OpenCode Go subscription, using the DeepSeek V4 Flash 1017 model.
