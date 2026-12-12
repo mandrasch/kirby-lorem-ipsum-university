@@ -1,5 +1,13 @@
 # Roadmap
 
+## Challenges
+
+- [ ] Try out tricky things, like using content items in two or more places?
+
+## Features
+
+- [ ] Check out features added to https://github.com/mandrasch/kirby-ddev-vite-starter, see what we need to implement here (responsive images) size
+
 ## Navigation
 
 ### Two-level accessible mega menu
@@ -24,8 +32,9 @@ Reference: [uni-koeln.de/forschung/ueberblick/individuelle-foerderung/leibniz-pr
 
 ## Deployment
 
-- [ ] Set up deployment via GitHub Actions
+- [x] Set up deployment via GitHub Actions
 
 ## Quality
 
+- [ ] Run critical reviews for this repo, check for best practice
 - [ ] Accessibility check — keyboard navigation, focus states, color contrast, ARIA labels, and Lighthouse across all templates.
