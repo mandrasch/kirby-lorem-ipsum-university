@@ -23,7 +23,22 @@ $isProduction = $environment === 'production';
 
 $config = [
 	'debug' => !$isProduction,
-	'cache' => false,
+	// Static page cache in production (getkirby/staticache). The plugin
+    // writes full pages to data/runtime/cache/pages; the loader at the top
+    // of public/index.php serves them before Kirby boots. Kirby flushes
+    // the cache automatically when content changes in the Panel.
+    // The fixed prefix keeps the cache path independent of the request
+    // host (this starter serves a single domain per environment).
+    // The error page stays dynamic so 404 responses keep their status.
+    'cache' => [
+        'pages' => [
+            'active'  => $isProduction,
+            'type'    => 'static',
+            'prefix'  => 'pages',
+            'headers' => true,
+            'ignore'  => fn ($page) => $page->isErrorPage() === true,
+        ],
+    ],
 	'tobimori.seo' => [
 		'default' => [
 			'ogType' => 'website',
