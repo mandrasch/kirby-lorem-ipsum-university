@@ -4,23 +4,23 @@
 @source "../site/**/*.yml";
 
 @theme {
-  --color-ink: #17231e;
-  --color-forest: #1e3a31;
-  --color-forest-deep: #142a23;
-  --color-moss: #546b5d;
-  --color-paper: #f7f2e7;
-  --color-paper-deep: #efe7d7;
-  --color-sand: #e3d7c2;
-  --color-line: #d8cbb5;
-  --color-gold: #a9853f;
-  --color-gold-ink: #846228;
-  --color-gold-soft: #d8bd7e;
-  --color-cream: #fffdf8;
+  --color-ink: #17112e;
+  --color-forest: #5b21b6;
+  --color-forest-deep: #4c1d95;
+  --color-moss: #6b6484;
+  --color-paper: #faf9ff;
+  --color-paper-deep: #ece7fd;
+  --color-sand: #ded7fe;
+  --color-line: #ddd6fe;
+  --color-gold: #db2777;
+  --color-gold-ink: #be185d;
+  --color-gold-soft: #f9a8d4;
+  --color-cream: #ffffff;
 
   --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
   --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
 
-  --shadow-card: 0 1px 2px rgb(23 35 30 / 0.04), 0 12px 30px -18px rgb(23 35 30 / 0.25);
+  --shadow-card: 0 1px 2px rgb(23 17 46 / 0.04), 0 12px 30px -18px rgb(23 17 46 / 0.25);
 }
 
 @layer base {
@@ -145,7 +145,7 @@
   .pattern-paper {
     background-color: var(--color-paper);
     background-image:
-      radial-gradient(circle at 1px 1px, rgb(23 35 30 / 0.07) 1px, transparent 0);
+      radial-gradient(circle at 1px 1px, rgb(23 17 46 / 0.07) 1px, transparent 0);
     background-size: 22px 22px;
   }
 }
