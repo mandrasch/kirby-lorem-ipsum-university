@@ -76,6 +76,7 @@ Icon
 
 /node_modules/
 /public/dist/
+/public/__staticache/
 /.dev
 /.vite
 /site/config/vite.config.php

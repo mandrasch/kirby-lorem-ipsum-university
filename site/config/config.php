@@ -23,20 +23,25 @@ $isProduction = $environment === 'production';
 
 $config = [
 	'debug' => !$isProduction,
-	// Static page cache in production (getkirby/staticache).
+	// Full static cache in production (getkirby/staticache).
 	// Keep this as the single `cache.pages` definition: a second one
-	// would replace this array and silently drop the prefix and ignore
-	// rules. The fixed prefix keeps the cache path independent of the
-	// request host (this starter serves a single domain per environment).
+	// would replace this array and silently drop the root and ignore
+	// rules. Pages are written below the web root, mirroring the URL
+	// structure (public/__staticache/campus/index.html), so the rewrite
+	// rules in public/.htaccess can serve them before Kirby boots.
+	// `prefix => null` keeps the path host-independent (single domain).
+	// `compression` writes .gz copies that Apache serves directly.
 	// The error page stays dynamic so 404 responses keep their status and
 	// the contact page stays dynamic because its form uses a per-session
 	// CSRF token. Kirby flushes the cache when content changes in the Panel.
 	'cache' => [
 		'pages' => [
-			'active' => $isProduction,
-			'type'   => 'static',
-			'prefix' => 'pages',
-			'ignore' => static fn ($page) => $page->isErrorPage() === true
+			'active'      => $isProduction,
+			'type'        => 'static',
+			'root'        => dirname(__DIR__, 2) . '/public/__staticache',
+			'prefix'      => null,
+			'compression' => ['gzip' => 9],
+			'ignore'      => static fn ($page) => $page->isErrorPage() === true
 				|| $page->template()->name() === 'contact',
 		],
 	],

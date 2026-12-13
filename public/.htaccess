@@ -1,6 +1,12 @@
 # Kirby .htaccess
 # revision 2023-07-22
 
+# treat pre-compressed staticache files as content-encoding, not content-type,
+# so Apache keeps the inner MIME type (e.g. index.html.gz -> text/html)
+RemoveType .gz
+AddEncoding gzip .gz
+AddDefaultCharset UTF-8
+
 # rewrite rules
 <IfModule mod_rewrite.c>
 
@@ -21,6 +27,35 @@ RewriteEngine on
 # set the RewriteBase to:
 #
 # RewriteBase /
+
+# serve staticache pages (see site/config/config.php) before Kirby boots.
+# Files live in public/__staticache and mirror the URL structure.
+# Skip preview requests (_token) and non-GET/HEAD requests. Query strings
+# other than the preview token are allowed: the cached page is the same.
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteCond %{QUERY_STRING} !(^|&)_token= [NC]
+RewriteCond %{HTTP:Accept-Encoding} (^|,)\s*gzip(\s*;\s*q=[0-9.]+)?\s*(,|$) [NC]
+RewriteCond %{HTTP:Accept-Encoding} !(^|,)\s*gzip\s*;\s*q=0(?:\.0+)?\s*(,|$) [NC]
+RewriteCond %{DOCUMENT_ROOT}/__staticache%{REQUEST_URI}/index.html.gz -f
+RewriteRule ^ __staticache%{REQUEST_URI}/index.html.gz [END,E=no-gzip:1]
+
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteCond %{QUERY_STRING} !(^|&)_token= [NC]
+RewriteCond %{DOCUMENT_ROOT}/__staticache%{REQUEST_URI}/index.html -f
+RewriteRule ^ __staticache%{REQUEST_URI}/index.html [END]
+
+# serve cached content representations (json, xml, …)
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteCond %{QUERY_STRING} !(^|&)_token= [NC]
+RewriteCond %{HTTP:Accept-Encoding} (^|,)\s*gzip(\s*;\s*q=[0-9.]+)?\s*(,|$) [NC]
+RewriteCond %{HTTP:Accept-Encoding} !(^|,)\s*gzip\s*;\s*q=0(?:\.0+)?\s*(,|$) [NC]
+RewriteCond %{DOCUMENT_ROOT}/__staticache%{REQUEST_URI}.gz -f
+RewriteRule ^ __staticache%{REQUEST_URI}.gz [END,E=no-gzip:1]
+
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteCond %{QUERY_STRING} !(^|&)_token= [NC]
+RewriteCond %{DOCUMENT_ROOT}/__staticache%{REQUEST_URI} -f
+RewriteRule ^ __staticache%{REQUEST_URI} [END]
 
 # block files and folders beginning with a dot, such as .git
 # except for the .well-known folder, which is used for Let's Encrypt and security.txt
@@ -49,6 +84,9 @@ AddOutputFilterByType DEFLATE application/x-javascript
 
 # set security headers in all responses
 <IfModule mod_headers.c>
+
+# make proxies/browsers aware that gzip variants may differ
+Header merge Vary "Accept-Encoding"
 
 # serve files as plain text if the actual content type is not known
 # (hardens against attacks from malicious file uploads)
