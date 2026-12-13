@@ -3,6 +3,11 @@ on:
     push:
         branches:
             - main
+        # docs-only changes don't need a deploy
+        paths-ignore:
+            - ROADMAP.md
+            - AGENTS.md
+            - README.md
     workflow_dispatch:
 
 concurrency:
