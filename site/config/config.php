@@ -23,22 +23,23 @@ $isProduction = $environment === 'production';
 
 $config = [
 	'debug' => !$isProduction,
-	// Static page cache in production (getkirby/staticache). The plugin
-    // writes full pages to data/runtime/cache/pages; the loader at the top
-    // of public/index.php serves them before Kirby boots. Kirby flushes
-    // the cache automatically when content changes in the Panel.
-    // The fixed prefix keeps the cache path independent of the request
-    // host (this starter serves a single domain per environment).
-    // The error page stays dynamic so 404 responses keep their status.
-    'cache' => [
-        'pages' => [
-            'active'  => $isProduction,
-            'type'    => 'static',
-            'prefix'  => 'pages',
-            'headers' => true,
-            'ignore'  => fn ($page) => $page->isErrorPage() === true,
-        ],
-    ],
+	// Static page cache in production (getkirby/staticache).
+	// Keep this as the single `cache.pages` definition: a second one
+	// would replace this array and silently drop the prefix and ignore
+	// rules. The fixed prefix keeps the cache path independent of the
+	// request host (this starter serves a single domain per environment).
+	// The error page stays dynamic so 404 responses keep their status and
+	// the contact page stays dynamic because its form uses a per-session
+	// CSRF token. Kirby flushes the cache when content changes in the Panel.
+	'cache' => [
+		'pages' => [
+			'active' => $isProduction,
+			'type'   => 'static',
+			'prefix' => 'pages',
+			'ignore' => static fn ($page) => $page->isErrorPage() === true
+				|| $page->template()->name() === 'contact',
+		],
+	],
 	'tobimori.seo' => [
 		'default' => [
 			'ogType' => 'website',
@@ -56,16 +57,6 @@ $config = [
 if ($appUrl !== null) {
 	$config['url'] = $appUrl;
 	$config['tobimori.seo']['canonical'] = ['base' => $appUrl];
-}
-
-if ($isProduction) {
-	$config['cache'] = [
-		'pages' => [
-			'active' => true,
-			'type' => 'static',
-			'ignore' => static fn ($page) => in_array($page->template()->name(), ['contact'], true),
-		],
-	];
 }
 
 return $config;
