@@ -54,7 +54,10 @@ jobs:
           # Excluded paths (see .rsync-exclude) are protected from deletion
           # by rsync's default behavior — keep that file complete and correct,
           # or server-owned content (accounts, content, licenses) gets wiped.
-          switches: -avzr --delete --exclude-from=.rsync-exclude
+          # --chmod=Dg+w keeps directories (notably public/__staticache)
+          # writable for the PHP user, which differs from the SSH deploy user
+          # on this host. Cached pages are deleted by --delete on each deploy.
+          switches: -avzr --delete --chmod=Dg+w --exclude-from=.rsync-exclude
           path: ./
 
           # Using a secret here is also possible

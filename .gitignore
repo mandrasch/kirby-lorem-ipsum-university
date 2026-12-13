@@ -76,7 +76,10 @@ Icon
 
 /node_modules/
 /public/dist/
-/public/__staticache/
+# staticache output; only the placeholder that keeps the directory writable
+# for the PHP user (rsync --delete clears the cached pages on each deploy)
+/public/__staticache/*
+!/public/__staticache/.gitkeep
 /.dev
 /.vite
 /site/config/vite.config.php
