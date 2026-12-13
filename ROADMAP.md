@@ -44,10 +44,12 @@ Reference: [uni-koeln.de/forschung/ueberblick/individuelle-foerderung/leibniz-pr
 PageSpeed Insights (desktop) for <https://kirby-lorem-ipsum-university.mandrasch.eu/study/data-science>: [report](https://pagespeed.web.dev/analysis/https-kirby-lorem-ipsum-university-mandrasch-eu-study-data-science/dhldqwhnuvsxbsfjir9v0d?form_factor=desktop)
 
 - [x] Efficient cache lifetimes (est. 911 KiB): `Cache-Control: public, max-age=31536000, immutable` for the hashed `/dist/` and `/media/` URLs in `public/.htaccess`.
-- [x] Improve image delivery (est. 795 KiB): `site/snippets/img.php` renders `srcset`/`sizes` with Kirby thumbs, capped at the original width; used by the image snippet, cards and blocks. Hero images load at 800w instead of the full-size original. Follow-up: serve WebP/AVIF via `<picture>` (GD supports both locally; verify on the host).
+- [x] Improve image delivery (est. 795 KiB): `site/snippets/img.php` renders `srcset`/`sizes` with Kirby thumbs, capped at the original width; used by the image snippet, cards and blocks. Hero images load at 800w instead of the full-size original.
 - [x] LCP request discovery: eager images get `fetchpriority="high"` and stay in the initial HTML.
 - [x] Render-blocking requests (est. 70 ms): evaluated, no action — one hashed CSS file in the head, module JS is deferred; inlining critical CSS is not worth the measured gain.
 - [x] Network dependency tree: evaluated, no action — no web fonts or long request chains.
+- [ ] Serve WebP/AVIF via `<picture>`: add `thumbs.srcsets` presets per format and put `<source type="image/avif">` / `type="image/webp"` before the `<img>`, with the JPEG as fallback. See [Kirby cookbook: Responsive images](https://getkirby.com/docs/cookbook/performance/responsive-images). Check AVIF support on the host first (GD supports WebP/AVIF in DDEV).
+- [ ] Evaluate [timnarr/kirby-imagex](https://github.com/timnarr/kirby-imagex) out of curiosity: it renders `<picture>` with AVIF/WebP, any aspect ratio, art direction, preload links, width/height and focus points, and is built on Kirby's own thumbs. Decide whether we need it or stick close to core with `site/snippets/img.php`; the plugin adds a dependency and requires its head stacks (`imagex-preloads`, `imagex-styles`).
 - [ ] Re-run PageSpeed Insights after the next deploy to confirm the improvements.
 
 ## Quality
