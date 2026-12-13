@@ -7,6 +7,7 @@
 ## Features
 
 - [ ] Check out features added to https://github.com/mandrasch/kirby-ddev-vite-starter, see what we need to implement here (responsive images) size
+- [ ] Internationalization --> test more than two languages
 
 ## Navigation
 
@@ -33,6 +34,10 @@ Reference: [uni-koeln.de/forschung/ueberblick/individuelle-foerderung/leibniz-pr
 ## Deployment
 
 - [x] Set up deployment via GitHub Actions
+
+## Caching
+
+- [x] Exclude the contact page (<https://kirby-lorem-ipsum-university.mandrasch.eu/contact>) from the static page cache. Best practice: a `cache.pages.ignore` closure in `site/config/config.php` filtered by template (`contact`). Kirby's automatic session detection is not enough: the first anonymous request carries no session cookie, so the page (including that visitor's CSRF token) would still be written to the cache. After changing ignore rules, clear `public/__staticache` manually — deploys already do this via `rsync --delete`.
 
 ## Quality
 
