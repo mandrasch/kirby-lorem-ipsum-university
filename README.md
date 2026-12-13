@@ -117,7 +117,7 @@ Images are from [Unsplash](https://unsplash.com) and their photographers are cre
 
 ## AI assistance
 
-This demo was largely built with AI assistance: OpenCode Desktop running on an OpenCode Go subscription, using the DeepSeek V4 Flash 1017 model.
+This demo was largely built with AI assistance: OpenCode Desktop running on an OpenCode Go subscription, using the DeepSeek V4.1 Flash 1017 model.
 
 ## Technical setup
 

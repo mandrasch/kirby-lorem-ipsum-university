@@ -30,16 +30,13 @@ tabs:
     label: Articles
     icon: edit-line
     columns:
-      drafts:
+      sidebar:
         width: 1/3
         fields:
           - drafts
-      review:
-        width: 1/3
-        fields:
           - review
-      published:
-        width: 1/3
+      main:
+        width: 2/3
         fields:
           - published
   content:

@@ -69,3 +69,55 @@ Socials:
 -
   label: YouTube
   url: 'https://youtube.com'
+
+----
+
+Metatemplate: <span data-seo-template-variable="title">{{ title }}</span> - <span data-seo-template-variable="site.title">{{ site.title }}</span>
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Ogdescription: 
+
+----
+
+Ogsitename: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Socialmediaaccounts: 
