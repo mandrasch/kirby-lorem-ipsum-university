@@ -1,6 +1,15 @@
 title: Site
 
 fields:
+  settingsInfo:
+    type: info
+    text: |
+      These are site-wide settings, not page content. They are stored in
+      data/storage/content/site.txt and used across the whole frontend:
+      the site title, short title and founding year appear in the header,
+      the title and tagline in the footer, and the site description is used
+      as the fallback meta description for search engines. Changes here
+      affect every page.
   title:
     type: text
     label: Site title
@@ -23,6 +32,13 @@ fields:
     size: medium
     help: Used as the default meta description.
 
+  navigationInfo:
+    type: info
+    text: |
+      The selected pages are rendered automatically in the frontend menu,
+      in the order shown: the main navigation in the header and mobile menu,
+      the footer navigation in the footer. Subpages are not added to the
+      menu automatically.
   navigation:
     type: pagepicker
     store: id
@@ -63,6 +79,7 @@ fields:
     label: Pages
     parent: site
     status: all
+    info: "{{ model.children.listed.count > 0 ? '(' : '' }}{{ model.children.listed.count > 0 ? model.children.listed.count : '' }}{{ model.children.listed.count > 0 ? ')' : '' }}"
     create:
       - default
     blueprints:
@@ -92,14 +109,21 @@ tabs:
   pages:
     label: Pages
     icon: layers
+    columns:
+      main:
+        width: 2/3
+        fields:
+          - pages
+      sidebar:
+        width: 1/3
+        fields:
+          - faculty
+          - studyPrograms
+          - news
+  global-settings:
+    label: Global settings
     fields:
-      - pages
-      - faculty
-      - studyPrograms
-      - news
-  content:
-    label: Content
-    fields:
+      - settingsInfo
       - title
       - shortTitle
       - founded
@@ -108,6 +132,7 @@ tabs:
   navigation:
     label: Navigation
     fields:
+      - navigationInfo
       - navigation
       - footerNavigation
   footer:
@@ -118,4 +143,6 @@ tabs:
       - email
       - phone
       - socials
-  seo: seo
+  seo:
+    extends: seo/site
+    label: Global SEO & Metadata
