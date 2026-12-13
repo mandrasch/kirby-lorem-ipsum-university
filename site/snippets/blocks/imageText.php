@@ -9,7 +9,11 @@ $reverse = $position === 'right';
 <div class="grid gap-8 lg:grid-cols-2 lg:items-center lg:gap-12">
   <?php if ($image): ?>
     <div class="<?= $reverse ? 'lg:order-2' : '' ?>">
-      <?php snippet('image', ['image' => $image, 'ratio' => '4/3']) ?>
+      <?php snippet('image', [
+        'image' => $image,
+        'ratio' => '4/3',
+        'sizes' => '(min-width: 1024px) 448px, 100vw',
+      ]) ?>
     </div>
   <?php endif ?>
 

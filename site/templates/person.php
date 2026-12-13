@@ -6,7 +6,12 @@
   <div class="container-page grid gap-10 py-14 lg:grid-cols-[18rem_minmax(0,1fr)] lg:items-center lg:py-16">
     <div>
       <?php if ($portrait): ?>
-        <?php snippet('image', ['image' => $portrait, 'ratio' => '4/5', 'loading' => 'eager']) ?>
+        <?php snippet('image', [
+          'image' => $portrait,
+          'ratio' => '4/5',
+          'loading' => 'eager',
+          'sizes' => '(min-width: 1024px) 288px, 100vw',
+        ]) ?>
       <?php endif ?>
     </div>
     <div class="max-w-2xl">

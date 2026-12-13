@@ -5,7 +5,11 @@ $cover = $program->cover()->toFiles()->first();
 <a class="card group" href="<?= $program->url() ?>">
   <?php if ($cover): ?>
     <div class="aspect-[16/9] overflow-hidden bg-sand">
-      <img src="<?= $cover->url() ?>" alt="<?= esc($cover->alt()->or('')->value()) ?>" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]">
+      <?php snippet('img', [
+        'image' => $cover,
+        'sizes' => '(min-width: 1280px) 25vw, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw',
+        'class' => 'h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]',
+      ]) ?>
     </div>
   <?php else: ?>
     <div class="flex aspect-[16/9] items-center justify-center bg-forest/10 font-serif text-4xl text-forest/30">LIU</div>

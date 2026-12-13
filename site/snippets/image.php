@@ -7,6 +7,7 @@
  * @var string|null $caption
  * @var string|null $class
  * @var string|null $loading
+ * @var string|null $sizes
  * @var bool|null $showCredit
  */
 
@@ -15,6 +16,7 @@ $ratio ??= '16/9';
 $caption ??= null;
 $class ??= '';
 $loading ??= 'lazy';
+$sizes ??= '100vw';
 $showCredit ??= true;
 
 if (!$image) {
@@ -28,13 +30,7 @@ $imageCaption = $caption ?: $image->caption()->value();
 ?>
 <figure class="<?= esc($class) ?>">
   <div class="overflow-hidden rounded-2xl bg-sand" style="aspect-ratio: <?= esc($ratio) ?>">
-    <img
-      src="<?= $image->url() ?>"
-      alt="<?= esc($alt) ?>"
-      loading="<?= esc($loading) ?>"
-      decoding="async"
-      class="h-full w-full object-cover"
-    >
+    <?php snippet('img', ['image' => $image, 'sizes' => $sizes, 'loading' => $loading, 'alt' => $alt]) ?>
   </div>
   <?php if ($imageCaption || ($showCredit && $credit)): ?>
     <figcaption class="mt-3 flex flex-wrap gap-x-2 gap-y-1 text-xs leading-5 text-ink/70">

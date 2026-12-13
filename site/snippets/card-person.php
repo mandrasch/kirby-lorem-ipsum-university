@@ -5,7 +5,12 @@ $portrait = $person->portrait()->toFiles()->first() ?? $person->images()->first(
 <a class="card group" href="<?= $person->url() ?>">
   <?php if ($portrait): ?>
     <div class="aspect-[4/5] overflow-hidden bg-sand">
-      <img src="<?= $portrait->url() ?>" alt="<?= esc($portrait->alt()->or($person->title()->value())->value()) ?>" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]">
+      <?php snippet('img', [
+        'image' => $portrait,
+        'sizes' => '(min-width: 1280px) 25vw, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw',
+        'alt' => $portrait->alt()->or($person->title()->value())->value(),
+        'class' => 'h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]',
+      ]) ?>
     </div>
   <?php else: ?>
     <div class="flex aspect-[4/5] items-center justify-center bg-forest/10 font-serif text-5xl text-forest/30">

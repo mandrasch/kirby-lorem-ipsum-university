@@ -31,7 +31,12 @@
   <?php if ($cover = $page->cover()->toFiles()->first()): ?>
     <div class="container-page mt-10">
       <div class="mx-auto max-w-5xl">
-        <?php snippet('image', ['image' => $cover, 'ratio' => '21/9', 'loading' => 'eager']) ?>
+        <?php snippet('image', [
+          'image' => $cover,
+          'ratio' => '21/9',
+          'loading' => 'eager',
+          'sizes' => '(min-width: 1024px) 1024px, 100vw',
+        ]) ?>
       </div>
     </div>
   <?php endif ?>
