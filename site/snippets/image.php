@@ -39,13 +39,13 @@ $imageCaption = $caption ?: $image->caption()->value();
       <?php endif ?>
       <?php if ($showCredit && $credit): ?>
         <span>
-          Photo:
+          <?= esc(t('image.photo')) ?>
           <?php if ($creditUrl): ?>
             <a class="underline decoration-line underline-offset-2 transition-colors hover:text-forest" href="<?= esc($creditUrl) ?>" target="_blank" rel="noopener noreferrer"><?= esc($credit) ?></a>
           <?php else: ?>
             <?= esc($credit) ?>
           <?php endif ?>
-          on Unsplash
+          <?= esc(t('image.onUnsplash')) ?>
         </span>
       <?php endif ?>
     </figcaption>

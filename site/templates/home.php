@@ -21,9 +21,9 @@ $news = $site->find('news')?->children()->listed()->sortBy('date', 'desc')->limi
 
       <div class="mt-9 flex flex-wrap gap-3">
         <?php if ($page->ctaLabel()->isNotEmpty() && $page->ctaLink()->isNotEmpty()): ?>
-          <a class="btn-primary" href="<?= $page->ctaLink()->toUrl() ?>"><?= $page->ctaLabel() ?></a>
+          <a class="btn-primary" href="<?= $page->ctaLink()->toLocalizedUrl() ?>"><?= $page->ctaLabel() ?></a>
         <?php endif ?>
-        <a class="btn-secondary" href="<?= $site->find('campus')?->url() ?? $site->url() ?>">Visit the campus</a>
+        <a class="btn-secondary" href="<?= $site->find('campus')?->url() ?? $site->url() ?>"><?= t('home.visitCampus') ?></a>
       </div>
 
       <?php if ($stats->isNotEmpty()): ?>
@@ -53,13 +53,13 @@ $news = $site->find('news')?->children()->listed()->sortBy('date', 'desc')->limi
   <section class="container-page py-16 lg:py-20">
     <div class="flex flex-wrap items-end justify-between gap-6">
       <div class="max-w-2xl">
-        <p class="eyebrow">Programs</p>
-        <h2 class="mt-3 font-serif text-4xl font-semibold leading-tight text-ink"><?= $page->featuredHeading()->or('Study with us') ?></h2>
+        <p class="eyebrow"><?= t('home.programsEyebrow') ?></p>
+        <h2 class="mt-3 font-serif text-4xl font-semibold leading-tight text-ink"><?= $page->featuredHeading()->or(t('home.studyWithUs')) ?></h2>
         <?php if ($page->featuredIntro()->isNotEmpty()): ?>
           <div class="prose-uni mt-4"><?= $page->featuredIntro() ?></div>
         <?php endif ?>
       </div>
-      <a class="link-arrow text-sm font-semibold text-forest" href="<?= $site->find('study')?->url() ?? $site->url() ?>">All study programs</a>
+      <a class="link-arrow text-sm font-semibold text-forest" href="<?= $site->find('study')?->url() ?? $site->url() ?>"><?= t('home.allPrograms') ?></a>
     </div>
 
     <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -81,10 +81,10 @@ $news = $site->find('news')?->children()->listed()->sortBy('date', 'desc')->limi
     <div class="container-page py-16 lg:py-20">
       <div class="flex flex-wrap items-end justify-between gap-6">
         <div>
-          <p class="eyebrow">Newsroom</p>
-          <h2 class="mt-3 font-serif text-4xl font-semibold text-ink">Things we definitely did not make up.</h2>
+          <p class="eyebrow"><?= t('home.newsroom') ?></p>
+          <h2 class="mt-3 font-serif text-4xl font-semibold text-ink"><?= t('home.newsHeading') ?></h2>
         </div>
-        <a class="link-arrow text-sm font-semibold text-forest" href="<?= $site->find('news')?->url() ?>">All news</a>
+        <a class="link-arrow text-sm font-semibold text-forest" href="<?= $site->find('news')?->url() ?>"><?= t('home.allNews') ?></a>
       </div>
       <div class="mt-10 grid gap-6 md:grid-cols-3">
         <?php foreach ($news as $article): ?>
@@ -96,11 +96,11 @@ $news = $site->find('news')?->children()->listed()->sortBy('date', 'desc')->limi
 <?php endif ?>
 
 <?php snippet('cta', [
-  'eyebrow' => 'Admissions open',
-  'title' => 'Your future called. It wants a decision.',
-  'text' => 'Applications for the 2027 intake are open. The deadline is real; the lorem ipsum is not.',
-  'primaryLabel' => 'Start your application',
-  'secondaryLabel' => 'Ask us anything',
+  'eyebrow' => t('home.cta.eyebrow'),
+  'title' => t('home.cta.title'),
+  'text' => t('home.cta.text'),
+  'primaryLabel' => t('home.cta.primary'),
+  'secondaryLabel' => t('home.cta.secondary'),
 ]) ?>
 
 <?php snippet('footer') ?>

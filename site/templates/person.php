@@ -42,7 +42,7 @@
           <span><?= $page->phone() ?></span>
         <?php endif ?>
         <?php if ($page->officeHours()->isNotEmpty()): ?>
-          <span>Office hours: <?= $page->officeHours() ?></span>
+          <span><?= t('person.officeHours') ?> <?= $page->officeHours() ?></span>
         <?php endif ?>
       </div>
 
@@ -63,7 +63,11 @@
 
 <section class="container-page pb-8">
   <?php $backPage = $department ?? $site->find('faculties'); ?>
-  <a class="link-arrow text-sm font-semibold text-forest" href="<?= $backPage?->url() ?? $site->url() ?>">Back to <?= $backPage?->title() ?? 'home' ?></a>
+  <a class="link-arrow text-sm font-semibold text-forest" href="<?= $backPage?->url() ?? $site->url() ?>">
+    <?= $backPage && $backPage->title()->isNotEmpty()
+      ? esc(tt('person.backTo', replace: ['title' => $backPage->title()->value()]))
+      : t('person.backHome') ?>
+  </a>
 </section>
 
 <?php snippet('footer') ?>

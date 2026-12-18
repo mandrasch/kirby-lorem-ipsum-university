@@ -8,6 +8,7 @@ fields:
     max: 1
     layout: cards
     size: small
+    translate: false
   ratio:
     type: select
     label: Aspect ratio
@@ -19,6 +20,7 @@ fields:
       "21/9": Panorama
     default: "16/9"
     width: 1/2
+    translate: false
   caption:
     type: text
     label: Caption

@@ -23,8 +23,13 @@ $isProduction = $environment === 'production';
 
 $config = [
 	'debug' => !$isProduction,
+	// Multi-language setup (English default, German and French prefixed).
+	'languages'    => true,
+	// ICU date formatting for localized month names in secondary languages.
+	'date.handler' => 'intl',
 	// /people is only a hidden container for profiles. Keep old /faculty URLs
 	// working: the directory goes home, individual profiles keep their slug.
+	// The language-scoped routes cover the same paths with a language prefix.
 	'routes' => [
 		[
 			'pattern' => 'people',
@@ -43,6 +48,31 @@ $config = [
 		[
 			'pattern' => 'faculty/(:any)',
 			'action'  => function (string $slug) {
+				$person = page('people')?->find($slug);
+				$home = page('home');
+				return \Kirby\Http\Response::redirect($person?->url() ?? $home?->url() ?? '/', 301);
+			}
+		],
+		[
+			'pattern'  => 'people',
+			'language' => '*',
+			'action'   => function () {
+				$home = page('home');
+				return \Kirby\Http\Response::redirect($home?->url() ?? '/', 302);
+			}
+		],
+		[
+			'pattern'  => 'faculty',
+			'language' => '*',
+			'action'   => function () {
+				$home = page('home');
+				return \Kirby\Http\Response::redirect($home?->url() ?? '/', 301);
+			}
+		],
+		[
+			'pattern'  => 'faculty/(:any)',
+			'language' => '*',
+			'action'   => function ($language, string $slug) {
 				$person = page('people')?->find($slug);
 				$home = page('home');
 				return \Kirby\Http\Response::redirect($person?->url() ?? $home?->url() ?? '/', 301);
@@ -80,7 +110,7 @@ $config = [
 			),
 		],
 		'sitemap' => [
-			'excludeTemplates' => ['error', 'form', 'submission'],
+			'excludeTemplates' => ['error', 'form', 'submission', 'people'],
 		],
 	],
 ];

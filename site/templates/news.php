@@ -1,10 +1,10 @@
 <?php snippet('head') ?>
 <?php snippet('breadcrumbs') ?>
-<?php snippet('page-hero', ['eyebrow' => 'Newsroom']) ?>
+<?php snippet('page-hero', ['eyebrow' => t('news.eyebrow')]) ?>
 
 <section class="container-page py-14 lg:py-16">
   <?php
-  $articles = $page->children()->listed()->sortBy(fn ($article) => $article->date()->toDate('Ymd'), 'desc')->paginate(6);
+  $articles = $page->children()->listed()->sortBy(fn ($article) => $article->date()->toDate('y-MM-dd'), 'desc')->paginate(6);
   ?>
 
   <?php if ($articles->isNotEmpty()): ?>
@@ -15,7 +15,7 @@
     </div>
     <?php snippet('pagination', ['pagination' => $articles->pagination()]) ?>
   <?php else: ?>
-    <p class="text-ink/70">No articles yet.</p>
+    <p class="text-ink/70"><?= t('news.empty') ?></p>
   <?php endif ?>
 
   <?php if ($page->blocks()->toBlocks()->isNotEmpty()): ?>

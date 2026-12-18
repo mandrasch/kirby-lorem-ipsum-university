@@ -26,6 +26,7 @@ fields:
     options:
       - url
       - custom
+    translate: false
 
   stats:
     type: structure
@@ -52,6 +53,7 @@ fields:
     store: id
     label: Featured programs
     max: 4
+    translate: false
 
   blocks:
     extends: fields/blocks

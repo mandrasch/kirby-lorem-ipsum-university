@@ -8,6 +8,7 @@ fields:
     multiple: true
     layout: cards
     size: small
+    translate: false
   caption:
     type: text
     label: Caption

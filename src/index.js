@@ -5,6 +5,8 @@ const navPanel = document.querySelector('[data-nav-panel]')
 
 if (navToggle && navPanel) {
   const toggleLabel = navToggle.querySelector('[data-nav-toggle-label]')
+  const openLabel = navToggle.dataset.labelOpen || 'Open menu'
+  const closeLabel = navToggle.dataset.labelClose || 'Close menu'
   const desktopQuery = window.matchMedia('(min-width: 1024px)')
   const submenuToggles = Array.from(navPanel.querySelectorAll('[data-mobile-nav-toggle]'))
 
@@ -14,7 +16,7 @@ if (navToggle && navPanel) {
     document.documentElement.classList.toggle('overflow-hidden', open)
 
     if (toggleLabel) {
-      toggleLabel.textContent = open ? 'Close menu' : 'Open menu'
+      toggleLabel.textContent = open ? closeLabel : openLabel
     }
   }
 

@@ -3,4 +3,5 @@ label: Cover image
 max: 1
 layout: cards
 size: small
+translate: false
 help: Add an image to this page first, then select it here.

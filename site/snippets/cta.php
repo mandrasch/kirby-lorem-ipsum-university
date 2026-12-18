@@ -1,10 +1,10 @@
 <?php
-$eyebrow ??= 'Admissions open';
-$title ??= 'Begin your next chapter at Lorem Ipsum University.';
-$text ??= 'Applications for the 2027 intake are now open. Talk to our admissions team, book a campus tour, or start your application online.';
-$primaryLabel ??= 'Start your application';
+$eyebrow ??= t('cta.eyebrow');
+$title ??= t('cta.title');
+$text ??= t('cta.text');
+$primaryLabel ??= t('cta.primary');
 $primaryUrl ??= $site->find('admissions')?->url() ?? $site->url();
-$secondaryLabel ??= 'Contact admissions';
+$secondaryLabel ??= t('cta.secondary');
 $secondaryUrl ??= $site->find('contact')?->url() ?? $site->url();
 ?>
 <section class="container-page mt-20">

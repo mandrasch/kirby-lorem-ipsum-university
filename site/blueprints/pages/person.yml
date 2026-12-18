@@ -21,18 +21,15 @@ fields:
     multiple: false
     query: page("faculties")->children()->children()
     help: Select the department this person is affiliated with.
+    translate: false
   unit:
     type: text
     label: Central unit
     help: For staff in central administration who are not assigned to a department.
   email:
-    type: email
-    label: Email
-    width: 1/2
+    extends: fields/email
   phone:
-    type: text
-    label: Phone
-    width: 1/2
+    extends: fields/phone
   officeHours:
     type: text
     label: Office hours
@@ -46,6 +43,7 @@ fields:
     max: 1
     layout: cards
     size: small
+    translate: false
   blocks:
     extends: fields/blocks
     label: Additional content

@@ -11,6 +11,7 @@ fields:
       h4: H4
     default: h2
     width: 1/4
+    translate: false
   text:
     type: text
     label: Heading
@@ -19,3 +20,4 @@ fields:
     type: text
     label: Anchor ID
     help: Optional. Useful for linking to this section.
+    translate: false

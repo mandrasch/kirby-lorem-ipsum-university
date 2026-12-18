@@ -1,6 +1,6 @@
 <?php snippet('head') ?>
 <?php snippet('breadcrumbs') ?>
-<?php snippet('page-hero', ['eyebrow' => 'Academics']) ?>
+<?php snippet('page-hero', ['eyebrow' => t('study.eyebrow')]) ?>
 
 <section class="container-page py-14 lg:py-16">
   <?php $programs = $page->children()->listed(); ?>
@@ -21,12 +21,12 @@
 </section>
 
 <?php snippet('cta', [
-  'eyebrow' => 'Not sure where to start?',
-  'title' => 'Talk to our study advisors.',
-  'text' => 'Bring your questions about programs, credit transfer, or part-time study. We will help you find the right path.',
-  'primaryLabel' => 'Book a consultation',
+  'eyebrow' => t('study.cta.eyebrow'),
+  'title' => t('study.cta.title'),
+  'text' => t('study.cta.text'),
+  'primaryLabel' => t('study.cta.primary'),
   'primaryUrl' => $site->find('contact')?->url() ?? $site->url(),
-  'secondaryLabel' => 'Admissions',
+  'secondaryLabel' => t('study.cta.secondary'),
   'secondaryUrl' => $site->find('admissions')?->url() ?? $site->url(),
 ]) ?>
 

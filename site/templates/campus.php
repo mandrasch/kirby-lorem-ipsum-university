@@ -1,6 +1,6 @@
 <?php snippet('head') ?>
 <?php snippet('breadcrumbs') ?>
-<?php snippet('page-hero', ['eyebrow' => 'Campus life']) ?>
+<?php snippet('page-hero', ['eyebrow' => t('campus.eyebrow')]) ?>
 
 <section class="container-page py-14 lg:py-16">
   <?php $places = $page->children()->listed(); ?>
@@ -20,12 +20,12 @@
 </section>
 
 <?php snippet('cta', [
-  'eyebrow' => 'Come and see',
-  'title' => 'Book a campus tour.',
-  'text' => 'Walk the quad, sit in on a seminar, and meet current students. Tours run every Friday afternoon during term time.',
-  'primaryLabel' => 'Book a tour',
+  'eyebrow' => t('campus.cta.eyebrow'),
+  'title' => t('campus.cta.title'),
+  'text' => t('campus.cta.text'),
+  'primaryLabel' => t('campus.cta.primary'),
   'primaryUrl' => $site->find('contact')?->url() ?? $site->url(),
-  'secondaryLabel' => 'Contact us',
+  'secondaryLabel' => t('campus.cta.secondary'),
   'secondaryUrl' => $site->find('contact')?->url() ?? $site->url(),
 ]) ?>
 

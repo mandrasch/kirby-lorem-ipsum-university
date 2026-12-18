@@ -26,14 +26,14 @@ $reverse = $position === 'right';
     <?php endif ?>
     <?php if ($link->isNotEmpty()): ?>
       <?php
-      $linkUrl = $link->toUrl();
+      $linkUrl = $link->toLocalizedUrl();
       $linkLabel = match (true) {
-        str_contains($linkUrl, '/contact') => 'Contact us',
-        str_contains($linkUrl, '/admissions') => 'How to apply',
-        str_contains($linkUrl, '/study') => 'Explore study programs',
-        str_contains($linkUrl, '/campus') => 'Explore campus',
-        str_contains($linkUrl, '/news') => 'Read the news',
-        default => 'Find out more',
+        str_contains($linkUrl, '/contact') => t('block.link.contact'),
+        str_contains($linkUrl, '/admissions') => t('block.link.admissions'),
+        str_contains($linkUrl, '/study') => t('block.link.study'),
+        str_contains($linkUrl, '/campus') => t('block.link.campus'),
+        str_contains($linkUrl, '/news') => t('block.link.news'),
+        default => t('block.link.default'),
       };
       ?>
       <a class="btn-secondary mt-6" href="<?= $linkUrl ?>"><?= $linkLabel ?></a>
