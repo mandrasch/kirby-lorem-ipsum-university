@@ -93,6 +93,22 @@ data/storage/      Kirby content, accounts, and media
 public/            Web root (Kirby's recommended public folder setup)
 ```
 
+## Example user roles
+
+The repository ships example user blueprints in `site/blueprints/users/` to demonstrate Kirby's role-based permissions. Assign roles to users in the Panel under **Users**.
+
+| Role | Can do | Cannot do |
+| --- | --- | --- |
+| **Admin** (built-in) | Everything | — |
+| **General Site Editor** | Edit, create, publish, move, duplicate and delete all pages and files; change slugs and templates | Update global site settings, manage users, access system tools, backups, redirects or languages |
+| **News Editor** | Access only the News section; create, edit and publish news articles, including draft/review/published status; edit the News landing page | Edit other pages, delete/move/sort pages, change slugs or templates, update global site settings, manage users or access system tools, backups, redirects or languages |
+| **Very Limited Editor (Intern)** | Access only the News section; create and edit news articles and their files | Publish or change status, delete, change slugs or templates, edit the News landing page, access other pages or settings, or manage users/system tools |
+
+Notes:
+
+- The **Very Limited Editor** role is deliberately blueprint-only: it has no per-author or per-status restrictions, so it can edit existing article content too, but cannot publish, delete or change status.
+- `news-editor` and `limited-editor` are restricted with `options.access` in `news.yml` and `article.yml`; their role permissions set `pages.access: false` for every other template.
+
 ## Deployment
 
 This demo is deployed from GitHub Actions over rsync/SSH to a regular PHP webhosting package at [manitu.de](https://www.manitu.de/webhosting/). See `.github/workflows/deploy.yaml`. No containers or platform-specific runtime are required on the server.

@@ -1,0 +1,18 @@
+title: General Site Editor
+description: Can edit all pages and files, including deleting pages and changing URLs or templates, but not site settings, users or system tools.
+
+permissions:
+  access:
+    users: false
+    system: false
+    languages: false
+    backups: false
+    retour: false
+  site:
+    update: false
+    changeTitle: false
+  users: false
+  user:
+    changeRole: false
+    delete: false
+  languages: false
