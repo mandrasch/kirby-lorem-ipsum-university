@@ -16,7 +16,10 @@ if ($items === null || $items->isEmpty()) {
 <?php foreach ($items as $item): ?>
   <?php
   $children = $item->children()->listed();
-  $hasChildren = $children->isNotEmpty();
+  // Faculty and News are directory listings; link to their overview pages
+  // directly instead of duplicating all entries in the mobile navigation.
+  $skipNested = $level === 1 && in_array($item->id(), ['faculty', 'news'], true);
+  $hasChildren = $children->isNotEmpty() && !$skipNested;
   $isActive = $item->isActive();
   $isOpen = $item->isOpen();
   $submenuId = 'mobile-nav-' . Str::slug($item->id() !== '' ? $item->id() : 'home', '-');
