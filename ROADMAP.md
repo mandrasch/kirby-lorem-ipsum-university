@@ -7,21 +7,10 @@
 ## Features
 
 - [ ] Check out features added to https://github.com/mandrasch/kirby-ddev-vite-starter, see what we need to implement here (responsive images) size
-- [ ] Internationalization --> test more than two languages
+- [x] Internationalization with more than two languages (English, German and French)
 - [ ] Evaluate [Content Translator](https://kirby.tools/content-translator) ([plugin directory](https://plugins.getkirby.com/johannschopplich/content-translator)) for i18n: one-click page translation with DeepL or AI (Kirby Copilot), nested blocks included, translation coverage view and PHP API. An [AI provider](https://kirby.tools/docs/content-translator/providers/ai-translation) via Kirby Copilot is enough — no DeepL needed, if both plugins work together. Both are paid plugins with separate licenses.
 
 ## Navigation
-
-### Two-level accessible mega menu
-
-Reference implementations: [arbeiterkind.de](https://arbeiterkind.de/), [imc.ac.at](https://www.imc.ac.at/), [uni-koeln.de](https://uni-koeln.de/).
-
-- [ ] Main navigation with the four main categories "Our university", "Studying", "Research" and "Transfer"
-- [ ] Second level as a mega menu panel with grouped links, short descriptions and optional teasers
-- [ ] Accessible disclosure pattern: real `<button>` with `aria-expanded`/`aria-controls`, labelled `<nav>`, Escape closes and returns focus, logical tab order, opening not hover-only, usable without JavaScript
-- [ ] Visible focus states and `prefers-reduced-motion` respected
-- [ ] Mobile variant (accordion or drawer)
-- [ ] Verified with keyboard, screen reader (VoiceOver/NVDA), axe and Lighthouse
 
 ### Multi-level breadcrumbs
 
@@ -59,3 +48,18 @@ PageSpeed Insights (desktop) for <https://kirby-lorem-ipsum-university.mandrasch
 - [ ] Accessibility check — keyboard navigation, focus states, color contrast, ARIA labels, and Lighthouse across all templates.
 - [ ] Evaluate [Sa11y](https://sa11y.netlify.app/), a customizable open-source accessibility quality assurance tool that highlights content issues in the page with fix hints, for author-facing accessibility checks (found via the [Medienboard Berlin-Brandenburg](https://madewith.getkirby.com/cases/medienboard-berlin-brandenburg) Kirby case study).
 - [ ] Evaluate [medienbaecker/kirby-editoria11y](https://github.com/medienbaecker/kirby-editoria11y), a Kirby 6 plugin wrapping [Editoria11y](https://editoria11y.com) (which builds on Sa11y): shows accessibility alerts in the Panel preview and on the preview button badge, has an Accessibility view to scan all pages, stores results per page/language in SQLite under `site/logs/` without touching content files, and needs no configuration. GPL-2.0.
+
+## Optional ideas
+
+### Two-level accessible mega menu
+
+Not wanted for now. The desktop pattern of <https://www.ustp.at/de> is nicer: a simple list, then scroll through the options yourself.
+
+Reference implementations: [arbeiterkind.de](https://arbeiterkind.de/), [imc.ac.at](https://www.imc.ac.at/), [uni-koeln.de](https://uni-koeln.de/).
+
+- [ ] Main navigation with the four main categories "Our university", "Studying", "Research" and "Transfer"
+- [ ] Second level as a mega menu panel with grouped links, short descriptions and optional teasers
+- [ ] Accessible disclosure pattern: real `<button>` with `aria-expanded`/`aria-controls`, labelled `<nav>`, Escape closes and returns focus, logical tab order, opening not hover-only, usable without JavaScript
+- [ ] Visible focus states and `prefers-reduced-motion` respected
+- [ ] Mobile variant (accordion or drawer)
+- [ ] Verified with keyboard, screen reader (VoiceOver/NVDA), axe and Lighthouse
