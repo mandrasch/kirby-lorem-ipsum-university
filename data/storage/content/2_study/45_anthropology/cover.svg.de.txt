@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Anthropologie
+
+----
+
+Caption: Anthropologie
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: ahtdcwyoxua1ci92
+
+----
+
+Template: image

@@ -22,6 +22,7 @@ fields:
       date:
         type: date
         label: Date
+        translate: false
       note:
         type: text
         label: Note

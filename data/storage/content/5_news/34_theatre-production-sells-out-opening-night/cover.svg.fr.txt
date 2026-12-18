@@ -1,0 +1,21 @@
+Alt: La production théâtrale affiche complet pour sa soirée d’ouverture
+
+----
+
+Caption: Annonces
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: yzapff2rviccdtfl
+
+----
+
+Template: image

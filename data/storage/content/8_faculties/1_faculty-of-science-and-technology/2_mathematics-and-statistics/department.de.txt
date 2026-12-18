@@ -1,0 +1,9 @@
+Title: Fachbereich Mathematik und Statistik
+
+----
+
+Intro: Reine und angewandte Mathematik, statistisches Denken und die Werkzeuge, die aus Evidenz Entscheidungen machen.
+
+----
+
+Uuid: jd0xnyd0yyykcsyg

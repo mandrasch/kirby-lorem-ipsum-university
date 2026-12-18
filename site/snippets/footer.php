@@ -29,7 +29,7 @@ $socials = $site->socials()->toStructure();
     </div>
 
     <div>
-      <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-soft">Explore</h2>
+      <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-soft"><?= t('footer.explore') ?></h2>
       <ul class="mt-5 space-y-3 text-sm">
         <?php foreach ($footerNavigation as $item): ?>
           <li><a class="transition-colors hover:text-paper" href="<?= $item->url() ?>"><?= $item->title() ?></a></li>
@@ -38,7 +38,7 @@ $socials = $site->socials()->toStructure();
     </div>
 
     <div>
-      <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-soft">Visit</h2>
+      <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-soft"><?= t('footer.visit') ?></h2>
       <address class="mt-5 space-y-3 text-sm not-italic leading-6">
         <?php if ($site->address()->isNotEmpty()): ?>
           <p><?= nl2br($site->address()->value()) ?></p>
@@ -55,8 +55,8 @@ $socials = $site->socials()->toStructure();
 
   <div class="border-t border-paper/10">
     <div class="container-page flex flex-col gap-3 py-6 text-xs text-paper/65 sm:flex-row sm:items-center sm:justify-between">
-      <p>© <span data-year>2026</span> <?= $site->title() ?>. Demo content only.</p>
-      <p>Built with <a class="underline decoration-paper/20 underline-offset-4 hover:text-paper" href="https://getkirby.com" target="_blank" rel="noopener noreferrer">Kirby CMS</a> • Source: <a href="https://github.com/mandrasch/kirby-lorem-ipsum-university" class="underline">mandrasch/kirby-lorem-ipsum-university</a></p>
+      <p>© <span data-year>2026</span> <?= $site->title() ?>. <?= t('footer.copyright') ?></p>
+      <p><?= t('footer.builtWith') ?> <a class="underline decoration-paper/20 underline-offset-4 hover:text-paper" href="https://getkirby.com" target="_blank" rel="noopener noreferrer">Kirby CMS</a> • <?= t('footer.source') ?> <a href="https://github.com/mandrasch/kirby-lorem-ipsum-university" class="underline">mandrasch/kirby-lorem-ipsum-university</a></p>
     </div>
   </div>
 </footer>

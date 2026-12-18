@@ -1,0 +1,13 @@
+Title: Faculté des sciences et technologies
+
+----
+
+Subtitle: Les questions deviennent des expériences, des modèles et des systèmes fonctionnels.
+
+----
+
+Intro: Recherche et enseignement en informatique, mathématiques, sciences naturelles et ingénierie — avec des laboratoires, des ateliers et des projets qui relient théorie et pratique.
+
+----
+
+Uuid: iblin0nvgu6hixvm

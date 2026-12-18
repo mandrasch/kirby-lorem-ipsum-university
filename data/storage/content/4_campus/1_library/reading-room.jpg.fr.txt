@@ -1,0 +1,21 @@
+Alt: La bibliothèque en utilisation
+
+----
+
+Caption: La bibliothèque
+
+----
+
+Credit: Sung Jin Cho
+
+----
+
+Crediturl: https://unsplash.com/photos/people-studying-in-a-large-ornate-library-with-bookshelves-4ajut4dkbk8
+
+----
+
+Uuid: fnfp7khiufqfhqnc
+
+----
+
+Template: image

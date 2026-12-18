@@ -1,0 +1,21 @@
+Alt: Un nouveau laboratoire ouvre dans le bâtiment des sciences
+
+----
+
+Caption: Campus
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: zoffr3xinjbwuaiz
+
+----
+
+Template: image

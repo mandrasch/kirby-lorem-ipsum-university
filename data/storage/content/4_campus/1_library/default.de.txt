@@ -1,0 +1,25 @@
+Title: Die Bibliothek
+
+----
+
+Subtitle: Ruhige Räume, laute Ideen.
+
+----
+
+Intro: Eine Arbeitsbibliothek mit langen Tischen, tiefen Sesseln und einer Sammlung, die zum Seltsamen und Nützlichen neigt.
+
+----
+
+Cover: - 'file://ubzslwvenycwfird'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Öffnungszeiten","anchor":""},"id":"3bb6bc7a-5056-4812-8414-635cf0411e79","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"f8a02466-ec60-4eb7-b731-e8b21d998bce","isHidden":false,"type":"text"},{"content":{"image":["file://fnfp7khiufqfhqnc"],"position":"left","title":"Der Lesesaal","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>","link":""},"id":"e22f4e07-23de-40a5-afc8-2b3279020056","isHidden":false,"type":"imageText"},{"content":{"items":[{"title":"Kann ich einen Lernraum buchen?","text":"<p>Ja. Räume können bis zu sieben Tage im Voraus über das Studierendenportal gebucht werden.</p>"},{"title":"Bieten Sie Unterstützung bei der Recherche?","text":"<p>Fachbibliothekarinnen und -bibliothekare bieten jeden Werktagnachmittag offene Sprechstunden an.</p>"},{"title":"Ist die Bibliothek für die Öffentlichkeit zugänglich?","text":"<p>Besucherinnen und Besucher sind während der Servicezeiten willkommen. Bring bitte einen Lichtbildausweis mit.</p>"}]},"id":"1ed6f444-9d57-40cd-aa63-0d72456b934d","isHidden":false,"type":"accordion"}]
+
+----
+
+Lead: 
+
+----
+
+Uuid: 6jkx9qq1itntqicp

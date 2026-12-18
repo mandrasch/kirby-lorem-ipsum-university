@@ -1,0 +1,9 @@
+Title: Département des sciences sociales
+
+----
+
+Intro: Sociologie, sciences politiques, anthropologie et étude du changement social.
+
+----
+
+Uuid: wqpjlfob9af2zhbe

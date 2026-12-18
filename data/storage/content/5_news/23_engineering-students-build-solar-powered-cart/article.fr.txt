@@ -1,0 +1,89 @@
+Title: Des étudiants en ingénierie construisent un chariot à énergie solaire
+
+----
+
+Date: 2026-07-28
+
+----
+
+Category: Travaux d’étudiants
+
+----
+
+Author: Service de la recherche
+
+----
+
+Intro: Une brève de la Lorem Ipsum University : Des étudiants en ingénierie construisent un chariot à énergie solaire.
+
+----
+
+Cover: - 'file://wrtubkswo0cvjjoo'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"En savoir plus sur cette actualité","anchor":""},"id":"829a854a-df46-41cb-a4dc-df8a4f03f904","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"15545046-8a85-4191-9795-25897a1fb5e8","isHidden":false,"type":"text"},{"content":{"text":"Les meilleures histoires d’une université sont celles qui montrent l’apprentissage en public.","citation":"Communications Office"},"id":"94b137ec-9730-4694-a22d-67d67f9c6cb4","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: 7gafqrtrrahgx3vg

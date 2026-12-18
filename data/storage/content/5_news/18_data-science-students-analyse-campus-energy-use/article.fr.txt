@@ -1,0 +1,89 @@
+Title: Les étudiants en science des données analysent la consommation énergétique du campus
+
+----
+
+Date: 2026-09-01
+
+----
+
+Category: Travaux d’étudiants
+
+----
+
+Author: Service de la recherche
+
+----
+
+Intro: Une brève de la Lorem Ipsum University : Les étudiants en science des données analysent la consommation énergétique du campus.
+
+----
+
+Cover: - 'file://2emg3yaf6qyuipwq'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"En savoir plus sur cette actualité","anchor":""},"id":"151a7fff-84e3-4a25-8ed6-c6030a1a16d2","isHidden":false,"type":"heading"},{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"},"id":"8c390477-6358-4227-878b-8de21491aca2","isHidden":false,"type":"text"},{"content":{"text":"Les meilleures histoires d’une université sont celles qui montrent l’apprentissage en public.","citation":"Communications Office"},"id":"782fa74d-1679-4dce-b6cd-95efcf791baf","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: pl3bifyw1o346rkl

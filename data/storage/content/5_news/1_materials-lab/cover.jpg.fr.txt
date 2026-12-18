@@ -1,0 +1,21 @@
+Alt: L’université inaugure un nouveau laboratoire des matériaux
+
+----
+
+Caption: Recherche
+
+----
+
+Credit: National Cancer Institute
+
+----
+
+Crediturl: https://unsplash.com/photos/woman-in-white-robe-sitting-on-black-office-rolling-chair-uVnRa6mOLOM
+
+----
+
+Uuid: han0ow6y8yjnfiyw
+
+----
+
+Template: image

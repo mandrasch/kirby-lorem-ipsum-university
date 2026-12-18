@@ -1,0 +1,9 @@
+Title: Fachbereich Psychologie und Kognitionswissenschaft
+
+----
+
+Intro: Geist, Verhalten, Lernen und die kognitiven Systeme, die Menschen und Maschinen verbinden.
+
+----
+
+Uuid: mii1agvgjkal0hsp

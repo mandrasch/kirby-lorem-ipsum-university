@@ -1,0 +1,89 @@
+Title: Les étudiants en écriture créative publient une anthologie
+
+----
+
+Date: 2026-10-20
+
+----
+
+Category: Communauté
+
+----
+
+Author: Services de la bibliothèque
+
+----
+
+Intro: A short update from Lorem Ipsum University: creative writing students publish anthology.
+
+----
+
+Cover: - 'file://nt82qfzsqz8cxjfz'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"En savoir plus sur cette actualité","anchor":""},"id":"8b98cc2b-4564-461e-85d4-abb62d3fb386","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"f4a8b49d-046c-4831-8155-7344f9cb5868","isHidden":false,"type":"text"},{"content":{"text":"Les meilleures histoires d’une université sont celles qui montrent l’apprentissage en public.","citation":"Communications Office"},"id":"d3703e80-296d-466c-ba2d-442844cdf804","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: rhpduqkwneqzwh1p

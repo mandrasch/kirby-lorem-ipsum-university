@@ -12,8 +12,8 @@
       <?php $teachingTeam = $page->teachingTeam()->toPages(); ?>
       <?php if ($teachingTeam->isNotEmpty()): ?>
         <div class="mt-16">
-          <p class="eyebrow">Teaching team</p>
-          <h2 class="mt-3 font-serif text-3xl font-semibold text-ink">Who you will learn from</h2>
+          <p class="eyebrow"><?= t('program.teachingTeamEyebrow') ?></p>
+          <h2 class="mt-3 font-serif text-3xl font-semibold text-ink"><?= t('program.teachingTeamTitle') ?></h2>
           <div class="mt-8 grid gap-6 sm:grid-cols-2">
             <?php foreach ($teachingTeam as $person): ?>
               <?php snippet('card-person', ['person' => $person]) ?>
@@ -25,15 +25,15 @@
 
     <aside class="lg:sticky lg:top-28 lg:self-start">
       <div class="rounded-2xl border border-line bg-cream p-6">
-        <p class="eyebrow">Program facts</p>
+        <p class="eyebrow"><?= t('program.factsEyebrow') ?></p>
         <dl class="mt-4 space-y-4 text-sm">
           <?php foreach ([
-            'Degree' => $page->degree(),
-            'Duration' => $page->duration(),
-            'Credits' => $page->credits(),
-            'Start' => $page->start(),
-            'Mode' => $page->mode(),
-            'Tuition' => $page->tuition(),
+            t('program.factDegree') => $page->degree(),
+            t('program.factDuration') => $page->duration(),
+            t('program.factCredits') => $page->credits(),
+            t('program.factStart') => $page->start(),
+            t('program.factMode') => $page->mode(),
+            t('program.factTuition') => $page->tuition(),
           ] as $label => $value): ?>
             <?php if ($value->isNotEmpty()): ?>
               <div class="flex justify-between gap-4 border-b border-line/70 pb-4 last:border-0 last:pb-0">
@@ -47,7 +47,7 @@
         <?php $leadDepartments = $page->leadDepartments()->toPages(); ?>
         <?php if ($leadDepartments->isNotEmpty()): ?>
           <div class="mt-6 border-t border-line pt-5">
-            <p class="eyebrow">Led by</p>
+            <p class="eyebrow"><?= t('program.ledBy') ?></p>
             <ul class="mt-3 space-y-3 text-sm">
               <?php foreach ($leadDepartments as $department): ?>
                 <li>
@@ -62,9 +62,9 @@
         <?php endif ?>
 
         <?php if ($page->applyLink()->isNotEmpty()): ?>
-          <a class="btn-primary mt-6 w-full" href="<?= $page->applyLink()->toUrl() ?>">Apply for this program</a>
+          <a class="btn-primary mt-6 w-full" href="<?= $page->applyLink()->toLocalizedUrl() ?>"><?= t('program.apply') ?></a>
         <?php else: ?>
-          <a class="btn-primary mt-6 w-full" href="<?= $site->find('admissions')?->url() ?? $site->url() ?>">How to apply</a>
+          <a class="btn-primary mt-6 w-full" href="<?= $site->find('admissions')?->url() ?? $site->url() ?>"><?= t('program.howToApply') ?></a>
         <?php endif ?>
       </div>
     </aside>

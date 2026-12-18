@@ -1,0 +1,9 @@
+Title: Département de littérature et de linguistique
+
+----
+
+Intro: Études littéraires, littérature comparée et sciences du langage.
+
+----
+
+Uuid: 8sqjwx3zewq7yvoe

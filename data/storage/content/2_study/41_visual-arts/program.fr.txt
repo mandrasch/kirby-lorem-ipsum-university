@@ -1,0 +1,113 @@
+Title: Arts visuels
+
+----
+
+Subtitle: Un programme BSc en Arts visuels.
+
+----
+
+Intro: Étudier Arts visuels en petits groupes, avec un projet final construit autour de vos propres questions.
+
+----
+
+Cover: - 'file://i330mjtu2ev69b7m'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Pourquoi cette formation","anchor":""},"id":"318ef0f8-e0c3-4358-924b-c30d5c3a2120","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"09a22fe2-fc92-41ad-84ed-6dad0318d64a","isHidden":false,"type":"text"},{"content":{"items":[{"title":"1re année · Fondements","text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},{"title":"2e année · Pratique","text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},{"title":"Année finale · Projet","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"}]},"id":"157e65d7-9b09-4903-9bd1-8ef6052084c0","isHidden":false,"type":"accordion"}]
+
+----
+
+Degree: BSc
+
+----
+
+Duration: 6 semestres
+
+----
+
+Credits: 180 ECTS
+
+----
+
+Start: Septembre
+
+----
+
+Mode: Temps plein
+
+----
+
+Tuition: 1 450 € par semestre
+
+----
+
+Applylink: /admissions
+
+----
+
+Leaddepartments: - 'page://6ryyqnwgbdovyamg'
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: 0e8sc8t8u24iw6bk

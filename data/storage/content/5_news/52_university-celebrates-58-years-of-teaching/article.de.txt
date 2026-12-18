@@ -1,0 +1,89 @@
+Title: Universität feiert 58 Jahre Lehre
+
+----
+
+Date: 2026-01-06
+
+----
+
+Category: Campus
+
+----
+
+Author: Studierendenvertretung
+
+----
+
+Intro: A short update from Lorem Ipsum University: university celebrates 58 years of teaching.
+
+----
+
+Cover: - 'file://ksfaqs7v1wrggekq'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Mehr zu dieser Geschichte","anchor":""},"id":"01c0a67e-7c21-40ad-a11e-edafed14b842","isHidden":false,"type":"heading"},{"content":{"text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},"id":"7b4a21c8-e33e-4d57-baab-60f40cbb49d8","isHidden":false,"type":"text"},{"content":{"text":"Die besten Geschichten einer Universität zeigen, wie Lernen öffentlich sichtbar wird.","citation":"Communications Office"},"id":"e12c46f0-cb18-45c2-8088-a766da5bfc2d","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: u75zrpvu2ivrlbmv

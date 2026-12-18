@@ -1,0 +1,89 @@
+Title: La radio étudiante fête ses dix ans
+
+----
+
+Date: 2026-09-29
+
+----
+
+Category: Annonces
+
+----
+
+Author: Sofia Lindgren
+
+----
+
+Intro: Une brève de la Lorem Ipsum University : La radio étudiante fête ses dix ans.
+
+----
+
+Cover: - 'file://tlyptsgfrhqgwqlo'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"En savoir plus sur cette actualité","anchor":""},"id":"51c99457-81a0-4403-9582-b1832a652312","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"c06272f5-8d49-4cb7-ac3d-8add3b47f556","isHidden":false,"type":"text"},{"content":{"text":"Les meilleures histoires d’une université sont celles qui montrent l’apprentissage en public.","citation":"Communications Office"},"id":"502ad093-fa04-40d2-b3e3-7e93599cf267","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: xhdtqjbkjgpjqiix

@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Linguistique
+
+----
+
+Caption: Linguistique
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: 5xhsnyatwiw6cjaw
+
+----
+
+Template: image

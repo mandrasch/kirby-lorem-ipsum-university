@@ -1,0 +1,113 @@
+Title: Gestion
+
+----
+
+Subtitle: Un programme BSc en Gestion.
+
+----
+
+Intro: Étudier Gestion en petits groupes, avec un projet final construit autour de vos propres questions.
+
+----
+
+Cover: - 'file://2aubz3kc876ia5xm'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Pourquoi cette formation","anchor":""},"id":"a52db5a2-6ab3-4913-9c4d-f820310504e8","isHidden":false,"type":"heading"},{"content":{"text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},"id":"cae2bce1-3d1a-4c3f-b054-6e3b1eabb95d","isHidden":false,"type":"text"},{"content":{"items":[{"title":"1re année · Fondements","text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},{"title":"2e année · Pratique","text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},{"title":"Année finale · Projet","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"}]},"id":"54748f84-62e5-406c-a956-8299c8b786a8","isHidden":false,"type":"accordion"}]
+
+----
+
+Degree: BSc
+
+----
+
+Duration: 6 semestres
+
+----
+
+Credits: 180 ECTS
+
+----
+
+Start: Septembre
+
+----
+
+Mode: Temps plein
+
+----
+
+Tuition: 1 450 € par semestre
+
+----
+
+Applylink: /admissions
+
+----
+
+Leaddepartments: - 'page://nykapmtjp9lkg66s'
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: ivzdl2f6z4nevcpi

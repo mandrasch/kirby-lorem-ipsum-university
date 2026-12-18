@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b04871dd2249b07ddfdefb1710c24334",
+    "content-hash": "63885f64722f46707017962223d1125e",
     "packages": [
         {
             "name": "arnoson/kirby-vite",
@@ -1244,6 +1244,48 @@
             ],
             "time": "2026-12-06T00:13:29+00:00",
             "published-time": "2026-12-06T00:14:35+00:00"
+        },
+        {
+            "name": "junohamburg/kirby-language-selector",
+            "version": "3.0.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/junohamburg/kirby-language-selector.git",
+                "reference": "9d3441eddb1ffe63f44d9135adb8182a63f8dd63"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/junohamburg/kirby-language-selector/zipball/9d3441eddb1ffe63f44d9135adb8182a63f8dd63",
+                "reference": "9d3441eddb1ffe63f44d9135adb8182a63f8dd63",
+                "shasum": ""
+            },
+            "require": {
+                "getkirby/composer-installer": "^1.2",
+                "php": "~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0"
+            },
+            "type": "kirby-plugin",
+            "extra": {
+                "kirby": {
+                    "compatible": "^6.0"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "JUNO",
+                    "email": "github@juno-hamburg.com"
+                }
+            ],
+            "description": "Kirby Language Selector",
+            "support": {
+                "issues": "https://github.com/junohamburg/kirby-language-selector/issues",
+                "source": "https://github.com/junohamburg/kirby-language-selector/tree/3.0.2"
+            },
+            "time": "2026-12-02T13:42:06+00:00",
+            "published-time": "2026-12-02T13:42:27+00:00"
         },
         {
             "name": "laminas/laminas-escaper",

@@ -1,0 +1,113 @@
+Title: Géographie
+
+----
+
+Subtitle: Un programme BA en Géographie.
+
+----
+
+Intro: Étudier Géographie en petits groupes, avec un projet final construit autour de vos propres questions.
+
+----
+
+Cover: - 'file://qb9yroumvo60c5cw'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Pourquoi cette formation","anchor":""},"id":"f1c4b3b9-2222-49d5-a9b1-447c079ba2d6","isHidden":false,"type":"heading"},{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"},"id":"7e8cba31-2eff-458d-b788-a4518a14a7b4","isHidden":false,"type":"text"},{"content":{"items":[{"title":"1re année · Fondements","text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},{"title":"2e année · Pratique","text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},{"title":"Année finale · Projet","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"}]},"id":"bb03b233-4ccd-454a-a96b-e64b3e099465","isHidden":false,"type":"accordion"}]
+
+----
+
+Degree: BA
+
+----
+
+Duration: 6 semestres
+
+----
+
+Credits: 180 ECTS
+
+----
+
+Start: Septembre
+
+----
+
+Mode: Temps plein
+
+----
+
+Tuition: 1 450 € par semestre
+
+----
+
+Applylink: /admissions
+
+----
+
+Leaddepartments: - 'page://lfqlnuxxafrcgzo7'
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: chmdcnjfvrcwivy2

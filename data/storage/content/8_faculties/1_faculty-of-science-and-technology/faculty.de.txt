@@ -1,0 +1,13 @@
+Title: Fakultät für Naturwissenschaften und Technik
+
+----
+
+Subtitle: Fragen werden zu Experimenten, Modellen und funktionierenden Systemen.
+
+----
+
+Intro: Forschung und Lehre in Informatik, Mathematik, Naturwissenschaften und Ingenieurwesen — mit Laboren, Studios und Projekten, die Theorie und Praxis verbinden.
+
+----
+
+Uuid: iblin0nvgu6hixvm

@@ -1,0 +1,9 @@
+Title: Fachbereich Kunst, Musik und Design
+
+----
+
+Intro: Bildende Kunst, Musik und Designpraxis in Studios und Werkstätten.
+
+----
+
+Uuid: 6ryyqnwgbdovyamg

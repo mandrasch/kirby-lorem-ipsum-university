@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Neurowissenschaften
+
+----
+
+Caption: Neurowissenschaften
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: vgh9fc05eiicdfhx
+
+----
+
+Template: image

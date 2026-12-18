@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Journalismus
+
+----
+
+Caption: Journalismus
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: c9lra0tmrdj8cfyi
+
+----
+
+Template: image

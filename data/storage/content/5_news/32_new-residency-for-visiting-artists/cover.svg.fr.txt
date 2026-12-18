@@ -1,0 +1,21 @@
+Alt: Nouvelle résidence pour artistes invités
+
+----
+
+Caption: Campus
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: ijcwdgvrizd0tah6
+
+----
+
+Template: image

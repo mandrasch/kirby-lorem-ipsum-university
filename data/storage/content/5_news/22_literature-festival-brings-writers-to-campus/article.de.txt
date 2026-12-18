@@ -1,0 +1,89 @@
+Title: Literaturfestival bringt Schriftstellerinnen und Schriftsteller auf den Campus
+
+----
+
+Date: 2026-08-04
+
+----
+
+Category: Campus
+
+----
+
+Author: Studierendenvertretung
+
+----
+
+Intro: Ein kurzes Update von der Lorem Ipsum University: Das Literaturfestival bringt Schriftstellerinnen und Schriftsteller auf den Campus.
+
+----
+
+Cover: - 'file://uitchfkcl5dfq1zq'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Mehr zu dieser Geschichte","anchor":""},"id":"fb4b6dc8-3569-43c7-9eb8-7a2b00af8614","isHidden":false,"type":"heading"},{"content":{"text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},"id":"906b3ef3-e792-45e1-9521-bf82f5ea09ef","isHidden":false,"type":"text"},{"content":{"text":"Die besten Geschichten einer Universität zeigen, wie Lernen öffentlich sichtbar wird.","citation":"Communications Office"},"id":"706d9837-c600-4551-82ed-6dc2303fc8ef","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: 8li3u5rbkeccw6ku

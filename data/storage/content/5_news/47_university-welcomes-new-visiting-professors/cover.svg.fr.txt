@@ -1,0 +1,21 @@
+Alt: L’université accueille de nouveaux professeurs invités
+
+----
+
+Caption: Campus
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: tav1ocxps1xbqssn
+
+----
+
+Template: image

@@ -1,0 +1,113 @@
+Title: Anthropologie
+
+----
+
+Subtitle: Un programme BSc en Anthropologie.
+
+----
+
+Intro: Étudier Anthropologie en petits groupes, avec un projet final construit autour de vos propres questions.
+
+----
+
+Cover: - 'file://ahtdcwyoxua1ci92'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Pourquoi cette formation","anchor":""},"id":"5c5e31ec-15c9-49aa-94e2-6f6d2a2dfa36","isHidden":false,"type":"heading"},{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"},"id":"c7b16b94-1faa-4b9f-abbb-e35459fe8aad","isHidden":false,"type":"text"},{"content":{"items":[{"title":"1re année · Fondements","text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},{"title":"2e année · Pratique","text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},{"title":"Année finale · Projet","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"}]},"id":"9e530cd3-d8d3-4617-998b-2bf242d3a516","isHidden":false,"type":"accordion"}]
+
+----
+
+Degree: BSc
+
+----
+
+Duration: 6 semestres
+
+----
+
+Credits: 180 ECTS
+
+----
+
+Start: Septembre
+
+----
+
+Mode: Temps plein
+
+----
+
+Tuition: 1 450 € par semestre
+
+----
+
+Applylink: /admissions
+
+----
+
+Leaddepartments: - 'page://wqpjlfob9af2zhbe'
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: ofmutgu9up8wvmda

@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Geographie
+
+----
+
+Caption: Geographie
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: qb9yroumvo60c5cw
+
+----
+
+Template: image

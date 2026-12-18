@@ -8,6 +8,7 @@ fields:
     max: 1
     layout: cards
     size: small
+    translate: false
   position:
     type: select
     label: Image position
@@ -15,6 +16,7 @@ fields:
       left: Left
       right: Right
     default: left
+    translate: false
   title:
     type: text
     label: Title
@@ -28,3 +30,4 @@ fields:
       - url
       - custom
     label: Link
+    translate: false

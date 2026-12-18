@@ -1,0 +1,21 @@
+Alt: Studierende arbeiten gemeinsam in einem Kurs in Data Science
+
+----
+
+Caption: Lernen in kleinen Gruppen
+
+----
+
+Credit: ThisisEngineering
+
+----
+
+Crediturl: https://unsplash.com/photos/scientist-using-laptop-in-laboratory-8yS04veb1TQ
+
+----
+
+Uuid: roqeqfknvnhg8khi
+
+----
+
+Template: image

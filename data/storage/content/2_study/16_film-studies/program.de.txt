@@ -1,0 +1,113 @@
+Title: Filmwissenschaft
+
+----
+
+Subtitle: Ein PhD-Studiengang in Filmwissenschaft.
+
+----
+
+Intro: Studiere Filmwissenschaft in kleinen Gruppen, mit einem Abschlussprojekt, das sich um deine eigenen Fragen dreht.
+
+----
+
+Cover: - 'file://c3xit7uiz52kcujj'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Warum dieser Studiengang","anchor":""},"id":"87339a5e-00c2-44f6-8de0-e130ca5412af","isHidden":false,"type":"heading"},{"content":{"text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},"id":"b312155d-8a88-4735-b6f9-a6c40a145209","isHidden":false,"type":"text"},{"content":{"items":[{"title":"1. Jahr · Grundlagen","text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},{"title":"2. Jahr · Praxis","text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},{"title":"Abschlussjahr · Projekt","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"}]},"id":"45c73550-8a17-4fcc-96e9-5ac242dbd9f8","isHidden":false,"type":"accordion"}]
+
+----
+
+Degree: PhD
+
+----
+
+Duration: 3–4 Jahre
+
+----
+
+Credits: —
+
+----
+
+Start: Laufend
+
+----
+
+Mode: Vollzeit
+
+----
+
+Tuition: Vollfinanziert
+
+----
+
+Applylink: /admissions
+
+----
+
+Leaddepartments: - 'page://ctg5m40fytolj93p'
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: kv0boquuzebrb4ru

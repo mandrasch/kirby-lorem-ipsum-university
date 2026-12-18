@@ -1,0 +1,21 @@
+Alt: Étudiants travaillant ensemble dans un cours de Informatique
+
+----
+
+Caption: Apprendre en petits groupes
+
+----
+
+Credit: Dom Fou
+
+----
+
+Crediturl: https://unsplash.com/photos/people-sitting-on-chair-in-front-of-computer-YRMWVcdyhmI
+
+----
+
+Uuid: t1rosfzw6gkkbjed
+
+----
+
+Template: image

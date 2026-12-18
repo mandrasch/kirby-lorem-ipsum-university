@@ -1,0 +1,25 @@
+Title: La bibliothèque
+
+----
+
+Subtitle: Des salles silencieuses, des idées fortes.
+
+----
+
+Intro: Une bibliothèque de travail avec de longues tables, des fauteuils profonds et une collection qui penche vers l’étrange et l’utile.
+
+----
+
+Cover: - 'file://ubzslwvenycwfird'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Horaires d’ouverture","anchor":""},"id":"3bb6bc7a-5056-4812-8414-635cf0411e79","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"f8a02466-ec60-4eb7-b731-e8b21d998bce","isHidden":false,"type":"text"},{"content":{"image":["file://fnfp7khiufqfhqnc"],"position":"left","title":"La salle de lecture","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>","link":""},"id":"e22f4e07-23de-40a5-afc8-2b3279020056","isHidden":false,"type":"imageText"},{"content":{"items":[{"title":"Puis-je réserver une salle d’étude ?","text":"<p>Oui. Les salles peuvent être réservées jusqu’à sept jours à l’avance via le portail étudiant.</p>"},{"title":"Proposez-vous un accompagnement à la recherche ?","text":"<p>Les bibliothécaires de discipline tiennent des permanences chaque après-midi en semaine.</p>"},{"title":"La bibliothèque est-elle ouverte au public ?","text":"<p>Les visiteurs sont les bienvenus pendant les heures d’ouverture avec personnel. Munissez-vous d’une pièce d’identité avec photo.</p>"}]},"id":"1ed6f444-9d57-40cd-aa63-0d72456b934d","isHidden":false,"type":"accordion"}]
+
+----
+
+Lead: 
+
+----
+
+Uuid: 6jkx9qq1itntqicp

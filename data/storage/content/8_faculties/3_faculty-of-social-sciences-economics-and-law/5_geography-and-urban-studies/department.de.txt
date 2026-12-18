@@ -1,0 +1,9 @@
+Title: Fachbereich Geographie und Stadtforschung
+
+----
+
+Intro: Städte, Landschaften und die räumlichen Dimensionen sozialen und ökologischen Wandels.
+
+----
+
+Uuid: lfqlnuxxafrcgzo7

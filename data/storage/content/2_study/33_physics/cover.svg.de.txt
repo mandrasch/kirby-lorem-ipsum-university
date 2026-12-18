@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Physik
+
+----
+
+Caption: Physik
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: 7tvd3vfoajououi9
+
+----
+
+Template: image

@@ -1,0 +1,116 @@
+Title: Biotechnologie
+
+----
+
+Subtitle: Un programme BSc en Biotechnologie.
+
+----
+
+Intro: Étudier Biotechnologie en petits groupes, avec un projet final construit autour de vos propres questions.
+
+----
+
+Cover: - 'file://wuucj5iogyafujff'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Pourquoi cette formation","anchor":""},"id":"8b08f01b-d2f0-4419-a1e4-2b63e262539c","isHidden":false,"type":"heading"},{"content":{"text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},"id":"df5fa746-2000-40b8-aed6-0ef19d136a78","isHidden":false,"type":"text"},{"content":{"items":[{"title":"1re année · Fondements","text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},{"title":"2e année · Pratique","text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},{"title":"Année finale · Projet","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"}]},"id":"0cdcd8b0-3b7a-48d4-a0e1-6365a1a46469","isHidden":false,"type":"accordion"}]
+
+----
+
+Degree: BSc
+
+----
+
+Duration: 6 semestres
+
+----
+
+Credits: 180 ECTS
+
+----
+
+Start: Septembre
+
+----
+
+Mode: Temps plein
+
+----
+
+Tuition: 1 450 € par semestre
+
+----
+
+Applylink: /admissions
+
+----
+
+Leaddepartments:
+
+- 'page://6ygprwdtr7vl6h9x'
+- 'page://uk47j48upsse7o1f'
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: do2rn7jyazmdecdf

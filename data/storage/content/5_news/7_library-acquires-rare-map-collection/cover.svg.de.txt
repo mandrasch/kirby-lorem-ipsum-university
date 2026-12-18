@@ -1,0 +1,21 @@
+Alt: Bibliothek erwirbt seltene Kartensammlung
+
+----
+
+Caption: Campus
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: b2m99nkxdztkpttf
+
+----
+
+Template: image

@@ -1,0 +1,21 @@
+Alt: Étudiants travaillant ensemble dans un cours de Science des données
+
+----
+
+Caption: Apprendre en petits groupes
+
+----
+
+Credit: ThisisEngineering
+
+----
+
+Crediturl: https://unsplash.com/photos/scientist-using-laptop-in-laboratory-8yS04veb1TQ
+
+----
+
+Uuid: roqeqfknvnhg8khi
+
+----
+
+Template: image

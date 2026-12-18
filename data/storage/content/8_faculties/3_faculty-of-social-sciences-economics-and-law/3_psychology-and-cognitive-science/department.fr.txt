@@ -1,0 +1,9 @@
+Title: Département de psychologie et de sciences cognitives
+
+----
+
+Intro: Esprit, comportement, apprentissage et les systèmes cognitifs qui relient les personnes et les machines.
+
+----
+
+Uuid: mii1agvgjkal0hsp

@@ -1,6 +1,6 @@
 <?php snippet('head') ?>
 <?php snippet('breadcrumbs') ?>
-<?php snippet('page-hero', ['eyebrow' => 'Get in touch']) ?>
+<?php snippet('page-hero', ['eyebrow' => t('contact.eyebrow')]) ?>
 
 <section class="container-page py-14 lg:py-16">
   <div class="grid gap-12 lg:grid-cols-[20rem_minmax(0,1fr)] lg:gap-16">
@@ -8,14 +8,14 @@
       <div class="space-y-8 text-sm leading-6">
         <?php if ($page->address()->isNotEmpty()): ?>
           <div>
-            <p class="eyebrow">Visit</p>
+            <p class="eyebrow"><?= t('contact.visit') ?></p>
             <address class="mt-2 not-italic text-ink/70"><?= nl2br($page->address()->value()) ?></address>
           </div>
         <?php endif ?>
 
         <?php if ($page->email()->isNotEmpty() || $page->phone()->isNotEmpty()): ?>
           <div>
-            <p class="eyebrow">Contact</p>
+            <p class="eyebrow"><?= t('contact.contact') ?></p>
             <div class="mt-2 space-y-1 text-ink/70">
               <?php if ($page->email()->isNotEmpty()): ?>
                 <a class="block underline decoration-line underline-offset-4 hover:text-forest" href="mailto:<?= $page->email() ?>"><?= $page->email() ?></a>
@@ -29,7 +29,7 @@
 
         <?php if ($page->officeHours()->isNotEmpty()): ?>
           <div>
-            <p class="eyebrow">Office hours</p>
+            <p class="eyebrow"><?= t('contact.officeHours') ?></p>
             <div class="mt-2 text-ink/70"><?= $page->officeHours()->kt() ?></div>
           </div>
         <?php endif ?>
@@ -40,8 +40,8 @@
       <?php $formPage = $page->formPage()->toPage() ?? page('forms/contact'); ?>
       <?php if ($formPage): ?>
         <div class="rounded-2xl border border-line bg-cream p-6 sm:p-8">
-          <h2 class="font-serif text-3xl font-semibold text-ink">Send us a message</h2>
-          <p class="mt-2 text-sm leading-6 text-ink/70">Fields marked with an asterisk are required. We usually reply within two working days.</p>
+          <h2 class="font-serif text-3xl font-semibold text-ink"><?= t('contact.formTitle') ?></h2>
+          <p class="mt-2 text-sm leading-6 text-ink/70"><?= t('contact.formNote') ?></p>
 
           <div class="mt-6">
             <?php snippet('dreamform/form', [

@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Maschinenbau
+
+----
+
+Caption: Maschinenbau
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: ai1iyojgdskenhmh
+
+----
+
+Template: image

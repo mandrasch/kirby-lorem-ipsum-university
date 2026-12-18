@@ -1,0 +1,122 @@
+Title: Lorem Ipsum University
+
+----
+
+Shorttitle: LIU
+
+----
+
+Founded: 1968
+
+----
+
+Tagline: Une petite université pour de grandes questions.
+
+----
+
+Description: La Lorem Ipsum University est un site de démonstration fictif et riche en contenu pour Kirby CMS v6. Il présente des formations, des facultés et des départements, des personnes, la vie de campus, l’actualité et les admissions.
+
+----
+
+Navigation:
+
+- study
+- faculties
+- campus
+- news
+- admissions
+
+----
+
+Footernavigation:
+
+- study
+- faculties
+- news
+- contact
+
+----
+
+Footertext: Une université fictive conçue pour montrer ce que donne un site Kirby riche en contenu. Tous les noms, personnes et formations sont du lorem ipsum.
+
+----
+
+Address:
+
+Lorem Ipsum University
+12 Consectetur Way
+10115 Vokalia
+
+----
+
+Email: hello@loremipsum.university
+
+----
+
+Phone: +49 30 1234 5678
+
+----
+
+Socials:
+
+-
+  label: Instagram
+  url: 'https://instagram.com'
+-
+  label: LinkedIn
+  url: 'https://linkedin.com'
+-
+  label: YouTube
+  url: 'https://youtube.com'
+
+----
+
+Metatemplate: <span data-seo-template-variable="title">{{ title }}</span> - <span data-seo-template-variable="site.title">{{ site.title }}</span>
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Ogdescription: 
+
+----
+
+Ogsitename: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Socialmediaaccounts: 

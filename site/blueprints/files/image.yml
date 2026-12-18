@@ -21,3 +21,4 @@ fields:
     label: Credit link
     width: 1/2
     help: Link to the original photo page on Unsplash.
+    translate: false

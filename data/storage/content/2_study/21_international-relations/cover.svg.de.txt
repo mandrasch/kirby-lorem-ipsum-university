@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Internationale Beziehungen
+
+----
+
+Caption: Internationale Beziehungen
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: 7v0ipt92ul8hichs
+
+----
+
+Template: image

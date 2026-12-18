@@ -1,0 +1,89 @@
+Title: Workshop für kreatives Programmieren zieht Rekordzahlen an
+
+----
+
+Date: 2026-01-20
+
+----
+
+Category: Forschung
+
+----
+
+Author: Kommunikationsbüro
+
+----
+
+Intro: Ein kurzes Update von der Lorem Ipsum University: Der Workshop für kreatives Programmieren zieht Rekordzahlen an.
+
+----
+
+Cover: - 'file://omphmt6qbsodkau9'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Mehr zu dieser Geschichte","anchor":""},"id":"f540d4aa-2722-4aca-b2f1-4e5c794dd405","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"038f4371-b6b0-4f78-a87c-5c1559e33eb2","isHidden":false,"type":"text"},{"content":{"text":"Die besten Geschichten einer Universität zeigen, wie Lernen öffentlich sichtbar wird.","citation":"Communications Office"},"id":"f404262e-c99f-447c-8c2d-c78382f31e7b","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: xwzdpdygle3yx3gn

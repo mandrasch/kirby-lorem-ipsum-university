@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Biologie
+
+----
+
+Caption: Biologie
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: q1n4zmlnw6w43cps
+
+----
+
+Template: image

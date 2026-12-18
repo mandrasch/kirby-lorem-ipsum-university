@@ -1,0 +1,21 @@
+Alt: Portrait de Dr. Elias Weber
+
+----
+
+Caption: Professeur d’informatique
+
+----
+
+Credit: Christian Buehner
+
+----
+
+Crediturl: https://unsplash.com/photos/smiling-man-with-glasses-and-beard-portrait-DItYlc26zVI
+
+----
+
+Uuid: auk50rvtvkm7ewvc
+
+----
+
+Template: image

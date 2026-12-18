@@ -17,6 +17,6 @@ $cover = $item->cover()->toFiles()->first() ?? $item->images()->first();
     <?php if ($item->intro()->isNotEmpty()): ?>
       <p class="mt-3 line-clamp-3 text-sm leading-6 text-ink/70"><?= Str::excerpt($item->intro()->value(), 150) ?></p>
     <?php endif ?>
-    <span class="mt-auto pt-5 text-sm font-semibold text-forest link-arrow">Explore</span>
+    <span class="mt-auto pt-5 text-sm font-semibold text-forest link-arrow"><?= t('card.explore') ?></span>
   </div>
 </a>

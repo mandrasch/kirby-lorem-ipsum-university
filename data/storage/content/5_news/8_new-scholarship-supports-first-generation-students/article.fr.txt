@@ -1,0 +1,89 @@
+Title: Une nouvelle bourse soutient les étudiants de première génération
+
+----
+
+Date: 2026-11-10
+
+----
+
+Category: Travaux d’étudiants
+
+----
+
+Author: Service de la recherche
+
+----
+
+Intro: Une brève de la Lorem Ipsum University : Une nouvelle bourse soutient les étudiants de première génération.
+
+----
+
+Cover: - 'file://frlffrqmbyidapa0'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"En savoir plus sur cette actualité","anchor":""},"id":"488416a6-0814-46ab-9c9b-0b0a29605056","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"4aeb61a4-27e6-48a6-a44d-12ff07ad967c","isHidden":false,"type":"text"},{"content":{"text":"Les meilleures histoires d’une université sont celles qui montrent l’apprentissage en public.","citation":"Communications Office"},"id":"241ed150-e2ad-48cb-9e9a-7183d9bfcfc6","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: 2xk5pq0suclkokjs

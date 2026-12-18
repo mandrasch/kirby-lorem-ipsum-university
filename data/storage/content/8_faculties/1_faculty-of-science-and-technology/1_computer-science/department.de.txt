@@ -1,0 +1,9 @@
+Title: Fachbereich Informatik
+
+----
+
+Intro: Software, Systeme, Daten und die Kunst, Computer für Menschen nützlich zu machen.
+
+----
+
+Uuid: ggzcap0j42ldudbg

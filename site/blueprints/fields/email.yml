@@ -1,3 +1,4 @@
 type: email
 label: Email
 width: 1/2
+translate: false

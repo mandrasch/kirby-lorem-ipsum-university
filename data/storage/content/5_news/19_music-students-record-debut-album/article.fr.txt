@@ -1,0 +1,89 @@
+Title: Les étudiants en musique enregistrent leur premier album
+
+----
+
+Date: 2026-08-25
+
+----
+
+Category: Annonces
+
+----
+
+Author: Sofia Lindgren
+
+----
+
+Intro: A short update from Lorem Ipsum University: music students record debut album.
+
+----
+
+Cover: - 'file://efpl5ysaolkemlpf'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"En savoir plus sur cette actualité","anchor":""},"id":"3dd44955-d2e7-44e6-91cc-7def2f50fe6b","isHidden":false,"type":"heading"},{"content":{"text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},"id":"c2e53f1e-a2d1-45fc-88dc-0f1e8adee66e","isHidden":false,"type":"text"},{"content":{"text":"Les meilleures histoires d’une université sont celles qui montrent l’apprentissage en public.","citation":"Communications Office"},"id":"c81c537a-94fb-49a6-9e11-f11a36531055","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: k383tmyfqcwdyom2

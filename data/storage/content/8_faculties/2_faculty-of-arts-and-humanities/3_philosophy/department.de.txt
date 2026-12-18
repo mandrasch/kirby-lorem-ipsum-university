@@ -1,0 +1,9 @@
+Title: Fachbereich Philosophie
+
+----
+
+Intro: Logik, Ethik, Metaphysik und Ideengeschichte.
+
+----
+
+Uuid: l4gopmmgqave7jpm

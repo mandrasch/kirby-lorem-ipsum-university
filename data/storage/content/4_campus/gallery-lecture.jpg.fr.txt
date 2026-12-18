@@ -1,0 +1,21 @@
+Alt: Amphithéâtre universitaire vide avec des rangées de pupitres
+
+----
+
+Caption: Amphithéâtre 3
+
+----
+
+Credit: Changbok Ko
+
+----
+
+Crediturl: https://unsplash.com/photos/empty-university-lecture-hall-desks-F8t2VGnI47I
+
+----
+
+Uuid: pkyd5tkleewnss5n
+
+----
+
+Template: image

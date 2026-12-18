@@ -1,6 +1,6 @@
 <?php snippet('head') ?>
 <?php snippet('breadcrumbs') ?>
-<?php snippet('page-hero', ['eyebrow' => 'People']) ?>
+<?php snippet('page-hero', ['eyebrow' => t('people.eyebrow')]) ?>
 
 <section class="container-page py-14 lg:py-16">
   <?php $people = $page->children()->listed(); ?>

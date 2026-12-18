@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Angewandte Mathematik
+
+----
+
+Caption: Angewandte Mathematik
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: sysweys5qnqrpe2o
+
+----
+
+Template: image

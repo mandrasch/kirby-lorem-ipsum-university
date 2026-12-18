@@ -1,0 +1,29 @@
+Title: Les étudiants en design réinventent la cour du campus
+
+----
+
+Date: 2026-06-21
+
+----
+
+Category: Travaux d’étudiants
+
+----
+
+Author: Tomás Ferreira
+
+----
+
+Intro: Un projet d’atelier d’un semestre a invité les étudiants à faire mieux fonctionner la cour pour celles et ceux qui l’utilisent chaque jour.
+
+----
+
+Cover: - 'file://yl4xwzpysucf1qe6'
+
+----
+
+Blocks: [{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>"},"id":"64abdf67-d585-4a30-99f2-f326bd5641b3","isHidden":false,"type":"text"},{"content":{"image":["courtyard.jpg"],"ratio":"21/9","caption":"La cour est"},"id":"548500bc-0eba-4946-81fb-fe9c716b45e5","isHidden":false,"type":"image"},{"content":{"level":"h2","text":"De la proposition au trottoir","anchor":""},"id":"4d7cb81a-1462-419f-ac89-e34f9c4d8be5","isHidden":false,"type":"heading"},{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>"},"id":"32300b0d-6708-4406-88ca-a48174dd9f1e","isHidden":false,"type":"text"},{"content":{"title":"Voir les travaux","text":"<p>L’exposition complète est présentée dans l’aile est jusqu’à la fin juillet. Entrée libre.</p>","tone":"gold","link":"/campus"},"id":"ba7dd292-b6f0-41c6-aecd-d2781b6be27b","isHidden":false,"type":"callout"}]
+
+----
+
+Uuid: uewuolfagpwv5lyp

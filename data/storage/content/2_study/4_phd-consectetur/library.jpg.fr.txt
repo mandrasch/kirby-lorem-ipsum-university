@@ -1,0 +1,21 @@
+Alt: Étudiants travaillant ensemble dans un cours de Études Consectetur
+
+----
+
+Caption: Apprendre en petits groupes
+
+----
+
+Credit: Sung Jin Cho
+
+----
+
+Crediturl: https://unsplash.com/photos/people-studying-in-a-large-ornate-library-with-bookshelves-4ajut4dkbk8
+
+----
+
+Uuid: 85mku68e4icxva4a
+
+----
+
+Template: image

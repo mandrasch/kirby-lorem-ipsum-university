@@ -1,0 +1,13 @@
+Title: Facultés
+
+----
+
+Subtitle: Trois facultés, une université.
+
+----
+
+Intro: Nos facultés réunissent des départements des sciences, des humanités et des sciences sociales. Chaque faculté développe sa propre recherche et son enseignement tout en partageant un engagement envers l’apprentissage en petits groupes.
+
+----
+
+Uuid: d9xvympp8usx6inc

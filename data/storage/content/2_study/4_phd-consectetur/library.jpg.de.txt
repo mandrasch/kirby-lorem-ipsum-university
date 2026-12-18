@@ -1,0 +1,21 @@
+Alt: Studierende arbeiten gemeinsam in einem Kurs in Consectetur-Studien
+
+----
+
+Caption: Lernen in kleinen Gruppen
+
+----
+
+Credit: Sung Jin Cho
+
+----
+
+Crediturl: https://unsplash.com/photos/people-studying-in-a-large-ornate-library-with-bookshelves-4ajut4dkbk8
+
+----
+
+Uuid: 85mku68e4icxva4a
+
+----
+
+Template: image

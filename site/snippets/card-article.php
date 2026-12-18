@@ -19,13 +19,13 @@ $cover = $article->cover()->toFiles()->first();
       <?php endif ?>
       <?php if ($article->date()->isNotEmpty()): ?>
         <span aria-hidden="true">·</span>
-        <time datetime="<?= $article->date()->toDate('Y-m-d') ?>"><?= $article->date()->toDate('d M Y') ?></time>
+        <time datetime="<?= $article->date()->toDate('y-MM-dd') ?>"><?= $article->date()->toDate('d MMM y') ?></time>
       <?php endif ?>
     </div>
     <h2 class="mt-3 font-serif text-2xl font-semibold leading-snug text-ink group-hover:text-forest"><?= $article->title() ?></h2>
     <?php if ($article->intro()->isNotEmpty()): ?>
       <p class="mt-3 line-clamp-3 text-sm leading-6 text-ink/70"><?= Str::excerpt($article->intro()->value(), 150) ?></p>
     <?php endif ?>
-    <span class="mt-auto pt-5 text-sm font-semibold text-forest link-arrow">Read article</span>
+    <span class="mt-auto pt-5 text-sm font-semibold text-forest link-arrow"><?= t('card.readArticle') ?></span>
   </div>
 </a>

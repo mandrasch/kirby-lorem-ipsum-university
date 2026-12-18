@@ -1,0 +1,13 @@
+Title: Faculté des sciences sociales, de l’économie et du droit
+
+----
+
+Subtitle: Comment les sociétés organisent le travail, les institutions et la vie publique.
+
+----
+
+Intro: Recherche et enseignement sur l’économie, la gouvernance, le droit et les comportements sociaux. Nos formations relient la théorie aux données, aux politiques et à la pratique.
+
+----
+
+Uuid: fzhitpcou5rcnhaw

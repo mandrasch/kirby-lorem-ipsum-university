@@ -1,0 +1,89 @@
+Title: Un atelier d’architecture réinvente les berges
+
+----
+
+Date: 2026-09-22
+
+----
+
+Category: Recherche
+
+----
+
+Author: Service de communication
+
+----
+
+Intro: A short update from Lorem Ipsum University: architecture studio reimagines the riverfront.
+
+----
+
+Cover: - 'file://7sml7lo3zhdcdcyz'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"En savoir plus sur cette actualité","anchor":""},"id":"d5f716d1-53de-4cb9-ab79-32d3f7bb6567","isHidden":false,"type":"heading"},{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"},"id":"ff216d5c-af75-4503-ae6b-08175399ebfa","isHidden":false,"type":"text"},{"content":{"text":"Les meilleures histoires d’une université sont celles qui montrent l’apprentissage en public.","citation":"Communications Office"},"id":"e71d4c04-d883-44ed-9301-1fec2847f064","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: gbvdh3nx13b6r8sv

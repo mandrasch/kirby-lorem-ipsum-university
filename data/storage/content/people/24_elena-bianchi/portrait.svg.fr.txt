@@ -1,0 +1,21 @@
+Alt: Portrait de Dr. Elena Bianchi
+
+----
+
+Caption: Professeur de physique
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: btmss0t1ncbkyorl
+
+----
+
+Template: image

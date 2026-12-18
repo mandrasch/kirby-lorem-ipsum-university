@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Industriedesign
+
+----
+
+Caption: Industriedesign
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: qkpvdn8m8kiytw0b
+
+----
+
+Template: image

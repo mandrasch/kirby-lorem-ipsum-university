@@ -1,0 +1,89 @@
+Title: Theaterproduktion ist am Eröffnungsabend ausverkauft
+
+----
+
+Date: 2026-05-12
+
+----
+
+Category: Ankündigungen
+
+----
+
+Author: Sofia Lindgren
+
+----
+
+Intro: Ein kurzes Update von der Lorem Ipsum University: Die Theaterproduktion ist am Eröffnungsabend ausverkauft.
+
+----
+
+Cover: - 'file://yzapff2rviccdtfl'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Mehr zu dieser Geschichte","anchor":""},"id":"930eb24c-ccfc-406e-b0a4-9caef735d1ab","isHidden":false,"type":"heading"},{"content":{"text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},"id":"f5e78b74-ef15-48eb-a213-dfa4cc33d36d","isHidden":false,"type":"text"},{"content":{"text":"Die besten Geschichten einer Universität zeigen, wie Lernen öffentlich sichtbar wird.","citation":"Communications Office"},"id":"167286f2-1298-426a-9b48-96be661b35cd","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: txzwdvwljqxuejqi

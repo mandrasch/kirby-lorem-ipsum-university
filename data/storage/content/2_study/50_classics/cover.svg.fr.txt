@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Études classiques
+
+----
+
+Caption: Études classiques
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: l5utezm42fputbok
+
+----
+
+Template: image

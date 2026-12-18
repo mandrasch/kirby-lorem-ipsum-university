@@ -11,7 +11,7 @@
           <?php endif ?>
           <?php if ($page->date()->isNotEmpty()): ?>
             <span aria-hidden="true">·</span>
-            <time datetime="<?= $page->date()->toDate('Y-m-d') ?>"><?= $page->date()->toDate('d F Y') ?></time>
+            <time datetime="<?= $page->date()->toDate('y-MM-dd') ?>"><?= $page->date()->toDate('d MMMM y') ?></time>
           <?php endif ?>
           <?php if ($page->author()->isNotEmpty()): ?>
             <span aria-hidden="true">·</span>
@@ -48,7 +48,7 @@
       <?php endif ?>
 
       <div class="mt-14 border-t border-line pt-6">
-        <a class="link-arrow text-sm font-semibold text-forest" href="<?= $page->parent()?->url() ?? $site->url() ?>">Back to news</a>
+        <a class="link-arrow text-sm font-semibold text-forest" href="<?= $page->parent()?->url() ?? $site->url() ?>"><?= t('article.backToNews') ?></a>
       </div>
     </div>
   </div>

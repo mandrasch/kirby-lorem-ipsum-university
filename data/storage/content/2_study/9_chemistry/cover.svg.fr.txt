@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Chimie
+
+----
+
+Caption: Chimie
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: rdc2mxcoisk2napa
+
+----
+
+Template: image

@@ -1,0 +1,21 @@
+Alt: Universität eröffnet neues Materiallabor
+
+----
+
+Caption: Forschung
+
+----
+
+Credit: National Cancer Institute
+
+----
+
+Crediturl: https://unsplash.com/photos/woman-in-white-robe-sitting-on-black-office-rolling-chair-uVnRa6mOLOM
+
+----
+
+Uuid: han0ow6y8yjnfiyw
+
+----
+
+Template: image

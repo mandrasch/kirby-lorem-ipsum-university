@@ -1,0 +1,21 @@
+Title: Formations
+
+----
+
+Subtitle: Quatre voies d’entrée. Une même habitude d’esprit.
+
+----
+
+Intro: Choisissez une formation ou combinez des modules entre départements. Chaque diplôme repose sur de petits séminaires, du travail en atelier et un projet final que vous concevez.
+
+----
+
+Cover: - 'file://hgwmounuymna03nu'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Notre façon d’enseigner","anchor":""},"id":"1f09c24e-e25b-41f2-9a7f-dafaabd20b14","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>"},"id":"02c78210-eafe-48e8-9bbb-983233151359","isHidden":false,"type":"text"},{"content":{"title":"Les candidatures pour 2027 sont ouvertes","text":"<p>La date limite principale pour les formations de licence et de master est le 31 mars 2027. Les candidats en Médias numériques doivent aussi fournir un portfolio.</p>","tone":"forest","link":"/admissions"},"id":"70300623-98f9-4efd-93d7-ef9e8374780d","isHidden":false,"type":"callout"}]
+
+----
+
+Uuid: 1mgfxntm0yprjycc

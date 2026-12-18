@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Psychologie
+
+----
+
+Caption: Psychologie
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: lzys80jqq07pi81c
+
+----
+
+Template: image

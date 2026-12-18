@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Marketing
+
+----
+
+Caption: Marketing
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: zjbvdlqbxxiodcu9
+
+----
+
+Template: image

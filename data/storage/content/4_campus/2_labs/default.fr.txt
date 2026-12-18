@@ -1,0 +1,25 @@
+Title: Laboratoires & studios
+
+----
+
+Subtitle: Des lieux où l’on peut faire des dégâts et en tirer des leçons.
+
+----
+
+Intro: Des laboratoires humides aux ateliers d’impression en passant par un petit atelier de fabrication, le campus a de la place pour un travail qui ne tient pas sur un écran.
+
+----
+
+Cover: - 'file://asdawcxaqiunvmor'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Équipement et accompagnement","anchor":""},"id":"82a620a1-24b3-4e36-a308-067c5ce85399","isHidden":false,"type":"heading"},{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>"},"id":"f2f7d96f-ec49-4b88-a381-94e0a5505e4c","isHidden":false,"type":"text"},{"content":{"image":["file://1mabvarywglzt2pz"],"position":"right","title":"Salle de microscopie","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>","link":""},"id":"28424bab-b9f7-42fc-88a0-226242a39edd","isHidden":false,"type":"imageText"},{"content":{"title":"La sécurité d’abord","text":"<p>Tous les étudiants suivent une courte initiation au laboratoire avant de réserver du matériel. Les techniciens sont présents de 08:00 à 18:00.</p>","tone":"gold","link":""},"id":"12624c47-3198-45a1-80a8-5ceb69abac5e","isHidden":false,"type":"callout"}]
+
+----
+
+Lead: 
+
+----
+
+Uuid: jf67yqguzxybnymi

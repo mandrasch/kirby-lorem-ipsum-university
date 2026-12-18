@@ -1,0 +1,21 @@
+Alt: Portrait de Dr. Lucas Bianchi
+
+----
+
+Caption: Professeur de littérature
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: v1ionflv0uo7ndzb
+
+----
+
+Template: image

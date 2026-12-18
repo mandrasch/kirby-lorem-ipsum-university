@@ -1,6 +1,6 @@
 <?php snippet('head') ?>
 <?php snippet('breadcrumbs') ?>
-<?php snippet('page-hero', ['eyebrow' => $page->parent()?->title() ?? 'Department']) ?>
+<?php snippet('page-hero', ['eyebrow' => $page->parent()?->title() ?? t('department.eyebrow')]) ?>
 
 <section class="container-page py-14 lg:py-16">
   <?php
@@ -14,8 +14,8 @@
 
   <?php if ($programs?->isNotEmpty()): ?>
     <div>
-      <p class="eyebrow">Study</p>
-      <h2 class="mt-3 font-serif text-3xl font-semibold leading-tight text-ink">Study programs led by this department</h2>
+      <p class="eyebrow"><?= t('department.studyEyebrow') ?></p>
+      <h2 class="mt-3 font-serif text-3xl font-semibold leading-tight text-ink"><?= t('department.programsTitle') ?></h2>
 
       <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         <?php foreach ($programs as $program): ?>
@@ -27,8 +27,8 @@
 
   <?php if ($people?->isNotEmpty()): ?>
     <div class="mt-16">
-      <p class="eyebrow">People</p>
-      <h2 class="mt-3 font-serif text-3xl font-semibold leading-tight text-ink">People in this department</h2>
+      <p class="eyebrow"><?= t('department.peopleEyebrow') ?></p>
+      <h2 class="mt-3 font-serif text-3xl font-semibold leading-tight text-ink"><?= t('department.peopleTitle') ?></h2>
 
       <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         <?php foreach ($people as $person): ?>

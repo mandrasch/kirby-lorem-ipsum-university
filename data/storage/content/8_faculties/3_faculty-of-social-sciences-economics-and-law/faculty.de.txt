@@ -1,0 +1,13 @@
+Title: Fakultät für Sozialwissenschaften, Wirtschaft und Recht
+
+----
+
+Subtitle: Wie Gesellschaften Arbeit, Institutionen und öffentliches Leben organisieren.
+
+----
+
+Intro: Forschung und Lehre zu Wirtschaft, Governance, Recht und sozialem Verhalten. Unsere Studiengänge verbinden Theorie mit Daten, Politik und Praxis.
+
+----
+
+Uuid: fzhitpcou5rcnhaw

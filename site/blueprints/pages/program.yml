@@ -51,6 +51,7 @@ fields:
     options:
       - url
       - custom
+    translate: false
   leadDepartments:
     type: pagepicker
     label: Lead departments
@@ -58,11 +59,13 @@ fields:
     min: 1
     query: page("faculties")->children()->children()
     help: One or more departments responsible for leading this program.
+    translate: false
   teachingTeam:
     type: pagepicker
     label: Teaching team
     query: page("people")->children()
     help: People who teach in this program.
+    translate: false
 
 tabs:
   content:

@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Journalisme
+
+----
+
+Caption: Journalisme
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: c9lra0tmrdj8cfyi
+
+----
+
+Template: image

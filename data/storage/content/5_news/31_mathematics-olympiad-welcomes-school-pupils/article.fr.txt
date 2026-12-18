@@ -1,0 +1,89 @@
+Title: L’Olympiade de mathématiques accueille des élèves
+
+----
+
+Date: 2026-06-02
+
+----
+
+Category: Communauté
+
+----
+
+Author: Services de la bibliothèque
+
+----
+
+Intro: A short update from Lorem Ipsum University: mathematics olympiad welcomes school pupils.
+
+----
+
+Cover: - 'file://axrchj83wl1bxkfd'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"En savoir plus sur cette actualité","anchor":""},"id":"69a7f7fb-fe09-4e3a-aef2-a04b9440fece","isHidden":false,"type":"heading"},{"content":{"text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},"id":"5dd6bc6e-d3bc-493b-8470-4d86f07f78dd","isHidden":false,"type":"text"},{"content":{"text":"Les meilleures histoires d’une université sont celles qui montrent l’apprentissage en public.","citation":"Communications Office"},"id":"63a4cef7-53b0-4e9e-a9d6-6fbbfebc3d5c","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: f32kqjhxihnoihqn

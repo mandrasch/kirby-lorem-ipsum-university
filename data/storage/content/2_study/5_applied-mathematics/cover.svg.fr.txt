@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Mathématiques appliquées
+
+----
+
+Caption: Mathématiques appliquées
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: sysweys5qnqrpe2o
+
+----
+
+Template: image

@@ -1,0 +1,89 @@
+Title: Studierende organisieren Benefiz-Fußballturnier
+
+----
+
+Date: 2026-01-13
+
+----
+
+Category: Gemeinschaft
+
+----
+
+Author: Bibliotheksservice
+
+----
+
+Intro: A short update from Lorem Ipsum University: students organise charity football tournament.
+
+----
+
+Cover: - 'file://9pgqtqwg0rhmz8dk'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Mehr zu dieser Geschichte","anchor":""},"id":"54359938-ab3d-48d5-8ec4-e22cbb6e49c3","isHidden":false,"type":"heading"},{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"},"id":"32bbb8af-9a55-4aa0-835e-02afc3c7b934","isHidden":false,"type":"text"},{"content":{"text":"Die besten Geschichten einer Universität zeigen, wie Lernen öffentlich sichtbar wird.","citation":"Communications Office"},"id":"f3239a20-1f9a-4b1b-82c1-125b2e3a9a52","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: s5jvgs6tkhucdfwx

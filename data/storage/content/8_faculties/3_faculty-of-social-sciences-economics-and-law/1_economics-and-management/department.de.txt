@@ -1,0 +1,9 @@
+Title: Fachbereich Wirtschaft und Management
+
+----
+
+Intro: Märkte, Organisationen, Finanzen und die Führung von Unternehmen und öffentlichen Institutionen.
+
+----
+
+Uuid: nykapmtjp9lkg66s

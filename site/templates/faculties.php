@@ -1,6 +1,6 @@
 <?php snippet('head') ?>
 <?php snippet('breadcrumbs') ?>
-<?php snippet('page-hero', ['eyebrow' => 'University']) ?>
+<?php snippet('page-hero', ['eyebrow' => t('faculties.eyebrow')]) ?>
 
 <section class="container-page py-14 lg:py-16">
   <?php $faculties = $page->children()->listed(); ?>
@@ -12,7 +12,7 @@
       <?php endforeach ?>
     </div>
   <?php else: ?>
-    <p class="text-ink/70">No faculties yet.</p>
+    <p class="text-ink/70"><?= t('faculties.empty') ?></p>
   <?php endif ?>
 
   <?php if ($page->blocks()->toBlocks()->isNotEmpty()): ?>

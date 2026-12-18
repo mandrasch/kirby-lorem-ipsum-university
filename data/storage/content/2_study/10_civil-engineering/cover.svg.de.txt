@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Bauingenieurwesen
+
+----
+
+Caption: Bauingenieurwesen
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: izrvxk2z9r72glpl
+
+----
+
+Template: image

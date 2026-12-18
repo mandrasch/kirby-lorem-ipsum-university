@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Astronomie
+
+----
+
+Caption: Astronomie
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: 5cjnepemlalnhhly
+
+----
+
+Template: image

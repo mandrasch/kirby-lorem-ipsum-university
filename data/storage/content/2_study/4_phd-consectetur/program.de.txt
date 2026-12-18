@@ -1,0 +1,61 @@
+Title: Consectetur-Studien
+
+----
+
+Subtitle: Ein Forschungsabschluss für interdisziplinäre Fragen.
+
+----
+
+Intro: Ein kleines, voll finanziertes Doktorandenprogramm für Projekte, die Grenzen zwischen Medien, Informatik und Geisteswissenschaften überschreiten.
+
+----
+
+Cover: - 'file://nedidyvprwzkzs1e'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Warum dieser Studiengang","anchor":""},"id":"518cc878-7471-4ae2-8d4a-2e819225713f","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"a3037c31-b0d0-4a0a-8782-436545575033","isHidden":false,"type":"text"},{"content":{"image":["file://85mku68e4icxva4a"],"position":"right","title":"Durch Machen lernen","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p><p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>","link":"/contact"},"id":"bed87063-8520-4aef-8726-d4d2f9b57053","isHidden":false,"type":"imageText"},{"content":{"level":"h2","text":"Studienplan","anchor":""},"id":"60501447-3d98-4718-831c-c6a73e616d76","isHidden":false,"type":"heading"},{"content":{"items":[{"title":"1. Jahr · Forschungsdesign","text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},{"title":"2. Jahr · Feldarbeit & Publikation","text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},{"title":"3.–4. Jahr · Dissertation","text":"<p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>"}]},"id":"a11c9291-9255-48d9-8e33-afd105415b94","isHidden":false,"type":"accordion"},{"content":{"text":"Die interessantesten Fragen kommen selten mit einem Fachbereich im Gepäck. Unsere Aufgabe ist es, ihnen ein Zuhause zu geben.","citation":"Dr. Clara Voss"},"id":"c791989e-377c-42e0-967f-f5c000e9508f","isHidden":false,"type":"quote"},{"content":{"title":"Bereit für die Bewerbung?","text":"<p>Bewerbungen werden in der Reihenfolge ihres Eingangs geprüft. Frühzeitige Bewerbungen werden für Stipendien berücksichtigt.</p>","tone":"gold","link":"/admissions"},"id":"813fe034-bf1e-49a1-874c-c9a4f37de152","isHidden":false,"type":"callout"}]
+
+----
+
+Degree: PhD
+
+----
+
+Duration: 3–4 Jahre
+
+----
+
+Credits: —
+
+----
+
+Start: Laufend
+
+----
+
+Mode: Vollzeit
+
+----
+
+Tuition: Vollfinanziert
+
+----
+
+Applylink: /admissions
+
+----
+
+Leaddepartments: - 'page://l4gopmmgqave7jpm'
+
+----
+
+Teachingteam:
+
+- 'page://0mdc8o1q48osgnql'
+- 'page://scve1oyxaaoclzjt'
+- 'page://mevm0zdp1khfhsqh'
+
+----
+
+Uuid: cm0nvi7m7wq43pg8

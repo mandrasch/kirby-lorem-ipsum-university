@@ -1,0 +1,21 @@
+Alt: Allée voûtée en pierre encadrant une cour verdoyante
+
+----
+
+Caption: La cour est
+
+----
+
+Credit: T
+
+----
+
+Crediturl: https://unsplash.com/photos/stone-arched-walkway-in-courtyard-lvRq0Mf5AbQ
+
+----
+
+Uuid: kvslmlog7e3y5swu
+
+----
+
+Template: image

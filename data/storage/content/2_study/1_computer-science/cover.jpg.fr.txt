@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Informatique
+
+----
+
+Caption: Informatique
+
+----
+
+Credit: Dom Fou
+
+----
+
+Crediturl: https://unsplash.com/photos/people-sitting-on-chair-in-front-of-computer-YRMWVcdyhmI
+
+----
+
+Uuid: eljixz6jwd4szbeb
+
+----
+
+Template: image

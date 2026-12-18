@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Umweltwissenschaften
+
+----
+
+Caption: Umweltwissenschaften
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: zzw2uqtd1bypymyz
+
+----
+
+Template: image

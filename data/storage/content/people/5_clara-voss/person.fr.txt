@@ -1,0 +1,37 @@
+Title: Dr. Clara Voss
+
+----
+
+Role: Professeur de littérature
+
+----
+
+Department: - 'page://8sqjwx3zewq7yvoe'
+
+----
+
+Email: clara.voss@loremipsum.university
+
+----
+
+Phone: +49 30 1234 5631
+
+----
+
+Officehours: Les vendredis, 09:00–11:00
+
+----
+
+Bio: <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Recherche & enseignement","anchor":""},"id":"82048a45-65ca-4018-8096-229719b116c2","isHidden":false,"type":"heading"},{"content":{"text":"<p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"4e06cfb9-0e7c-4566-8464-3be2992e4099","isHidden":false,"type":"text"},{"content":{"title":"Projet en cours","text":"<p>Une étude sur la façon dont les petites équipes prennent des décisions dans l’incertitude, soutenue par le fonds de recherche de l’université.</p>","tone":"paper","link":""},"id":"e6ad181d-36e7-449f-95ee-b67efe273bc9","isHidden":false,"type":"callout"}]
+
+----
+
+Portrait: - 'file://2kat4zkneltg1ozg'
+
+----
+
+Uuid: 0mdc8o1q48osgnql

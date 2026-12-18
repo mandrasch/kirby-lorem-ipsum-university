@@ -1,0 +1,46 @@
+Title: Contact
+
+----
+
+Subtitle: Les questions sont les bienvenues ici.
+
+----
+
+Intro: Que vous choisissiez une formation, prépariez une visite ou étudiiez déjà chez nous, il y a toujours une personne pour vous aider.
+
+----
+
+Cover: - 'file://sr6apbrq5qmj6spk'
+
+----
+
+Address:
+
+Lorem Ipsum University
+12 Consectetur Way
+10115 Vokalia
+
+----
+
+Email: hello@loremipsum.university
+
+----
+
+Phone: +49 30 1234 5678
+
+----
+
+Officehours: Du lundi au vendredi, 09:00–16:00
+Permanence conseil le mercredi, 14:00–17:00
+
+----
+
+Formpage: - forms/contact
+
+----
+
+Blocks: [{"content":{"title":"Venir en transports publics","text":"<p>Prenez la ligne U2 jusqu’à Vokalia Markt, puis marchez cinq minutes le long de la rivière. L’entrée principale se trouve sur Consectetur Way.</p>","tone":"paper","link":""},"id":"b5a90f6a-5874-48b3-9822-b8b9da221915","isHidden":false,"type":"callout"}]
+
+----
+
+Uuid: mhfg5kfjqf2fwmpj

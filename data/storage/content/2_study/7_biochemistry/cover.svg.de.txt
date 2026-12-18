@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Biochemie
+
+----
+
+Caption: Biochemie
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: bu1xrwuhflbjs3dh
+
+----
+
+Template: image

@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Médias numériques
+
+----
+
+Caption: Médias numériques
+
+----
+
+Credit: Brooke Cagle
+
+----
+
+Crediturl: https://unsplash.com/photos/three-people-sitting-in-front-of-table-laughing-together-g1Kr4Ozfoac
+
+----
+
+Uuid: qk1v3ioit034bcrk
+
+----
+
+Template: image

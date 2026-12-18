@@ -1,0 +1,21 @@
+Alt: Un nouveau café ouvre dans l’atrium de la bibliothèque
+
+----
+
+Caption: Communauté
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: sgxvqfdnb6pj7ocw
+
+----
+
+Template: image

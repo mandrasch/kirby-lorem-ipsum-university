@@ -1,0 +1,113 @@
+Title: Zoologie
+
+----
+
+Subtitle: Un programme PhD en Zoologie.
+
+----
+
+Intro: Étudier Zoologie en petits groupes, avec un projet final construit autour de vos propres questions.
+
+----
+
+Cover: - 'file://anlp83kmvqdt7hnl'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Pourquoi cette formation","anchor":""},"id":"c5fda9a0-2252-40b3-9bb8-242c94de1bb3","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"a10b41c1-5b21-4c15-b1cd-27bd6711c04a","isHidden":false,"type":"text"},{"content":{"items":[{"title":"1re année · Fondements","text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},{"title":"2e année · Pratique","text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},{"title":"Année finale · Projet","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"}]},"id":"1aad2206-4d09-4604-821f-92bcb5662ab4","isHidden":false,"type":"accordion"}]
+
+----
+
+Degree: PhD
+
+----
+
+Duration: 3 à 4 ans
+
+----
+
+Credits: —
+
+----
+
+Start: Continu
+
+----
+
+Mode: Temps plein
+
+----
+
+Tuition: Financé
+
+----
+
+Applylink: /admissions
+
+----
+
+Leaddepartments: - 'page://6ygprwdtr7vl6h9x'
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: fdlekfzpf9hzn9u9

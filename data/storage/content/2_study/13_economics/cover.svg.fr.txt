@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Économie
+
+----
+
+Caption: Économie
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: eouff49qq2grppmb
+
+----
+
+Template: image

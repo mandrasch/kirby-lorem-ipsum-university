@@ -45,7 +45,7 @@ if ($items === null || $items->isEmpty()) {
           aria-controls="<?= $submenuId ?>"
           class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-line/70 text-ink/70 transition-colors hover:bg-paper-deep hover:text-forest aria-expanded:bg-paper-deep aria-expanded:text-forest"
         >
-          <span class="sr-only">Subpages of <?= esc($item->title()) ?></span>
+          <span class="sr-only"><?= esc(tt('nav.subpagesOf', replace: ['title' => $item->title()->value()])) ?></span>
           <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 transition-transform motion-reduce:transition-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" data-mobile-nav-icon>
             <path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6" />
           </svg>

@@ -1,0 +1,21 @@
+Alt: Neues Café eröffnet im Atrium der Bibliothek
+
+----
+
+Caption: Gemeinschaft
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: sgxvqfdnb6pj7ocw
+
+----
+
+Template: image

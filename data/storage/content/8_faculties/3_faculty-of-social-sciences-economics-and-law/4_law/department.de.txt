@@ -1,0 +1,9 @@
+Title: Fachbereich Recht
+
+----
+
+Intro: Juristische Argumentation, Institutionen und die Erforschung von Kriminalität und Gerechtigkeit.
+
+----
+
+Uuid: zaebw1jd64mum2e6

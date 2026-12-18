@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Management
+
+----
+
+Caption: Management
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: 2aubz3kc876ia5xm
+
+----
+
+Template: image

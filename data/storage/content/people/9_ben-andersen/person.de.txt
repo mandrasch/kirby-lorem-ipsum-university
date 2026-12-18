@@ -1,0 +1,101 @@
+Title: Dr. Ben Andersen
+
+----
+
+Role: Professor für Digitale Medien
+
+----
+
+Department: - 'page://ctg5m40fytolj93p'
+
+----
+
+Email: ben.andersen@loremipsum.university
+
+----
+
+Phone: +49 30 1234 5701
+
+----
+
+Officehours: Dienstags, 14:00–16:00 Uhr
+
+----
+
+Bio:
+
+Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.
+
+Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.
+
+----
+
+Blocks: 
+
+----
+
+Portrait: - 'file://6a96az8vzhklozam'
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: eujhvpnmiuh1whcp

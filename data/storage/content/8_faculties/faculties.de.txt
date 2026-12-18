@@ -1,0 +1,13 @@
+Title: Fakultäten
+
+----
+
+Subtitle: Drei Fakultäten, eine Universität.
+
+----
+
+Intro: Unsere Fakultäten bündeln Fachbereiche aus Natur-, Geistes- und Sozialwissenschaften. Jede Fakultät gestaltet eigene Forschung und Lehre und teilt das Bekenntnis zum Lernen in kleinen Gruppen.
+
+----
+
+Uuid: d9xvympp8usx6inc

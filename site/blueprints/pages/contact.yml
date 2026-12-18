@@ -29,6 +29,7 @@ fields:
     label: Contact form
     max: 1
     query: page('forms').children
+    translate: false
 
 tabs:
   content:

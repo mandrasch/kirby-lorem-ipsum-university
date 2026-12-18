@@ -1,0 +1,9 @@
+Title: Département de mathématiques et de statistiques
+
+----
+
+Intro: Mathématiques pures et appliquées, raisonnement statistique et outils qui transforment les preuves en décisions.
+
+----
+
+Uuid: jd0xnyd0yyykcsyg

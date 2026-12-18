@@ -1,6 +1,6 @@
 <?php snippet('head') ?>
 <?php snippet('breadcrumbs') ?>
-<?php snippet('page-hero', ['eyebrow' => 'Faculty']) ?>
+<?php snippet('page-hero', ['eyebrow' => t('faculty.eyebrow')]) ?>
 
 <section class="container-page py-14 lg:py-16">
   <?php $departments = $page->children()->listed(); ?>
@@ -8,8 +8,8 @@
   <?php if ($departments->isNotEmpty()): ?>
     <div class="flex flex-wrap items-end justify-between gap-6">
       <div>
-        <p class="eyebrow">Structure</p>
-        <h2 class="mt-3 font-serif text-4xl font-semibold leading-tight text-ink">Departments</h2>
+        <p class="eyebrow"><?= t('faculty.structureEyebrow') ?></p>
+        <h2 class="mt-3 font-serif text-4xl font-semibold leading-tight text-ink"><?= t('faculty.departmentsTitle') ?></h2>
       </div>
     </div>
 
@@ -32,10 +32,10 @@
     <div class="mt-16">
       <div class="flex flex-wrap items-end justify-between gap-6">
         <div>
-          <p class="eyebrow">Study</p>
-          <h2 class="mt-3 font-serif text-4xl font-semibold leading-tight text-ink">Programs led in this faculty</h2>
+          <p class="eyebrow"><?= t('faculty.studyEyebrow') ?></p>
+          <h2 class="mt-3 font-serif text-4xl font-semibold leading-tight text-ink"><?= t('faculty.programsTitle') ?></h2>
         </div>
-        <a class="link-arrow text-sm font-semibold text-forest" href="<?= $site->find('study')?->url() ?? $site->url() ?>">All study programs</a>
+        <a class="link-arrow text-sm font-semibold text-forest" href="<?= $site->find('study')?->url() ?? $site->url() ?>"><?= t('faculty.allPrograms') ?></a>
       </div>
 
       <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

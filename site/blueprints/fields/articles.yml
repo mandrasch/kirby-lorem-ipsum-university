@@ -3,6 +3,6 @@ label: Articles
 blueprints: article
 create: article
 sortBy: date desc
-info: "{{ page.date.toDate('d M Y') }}"
+info: "{{ page.date.toDate('d MMM y') }}"
 search: true
 limit: 10

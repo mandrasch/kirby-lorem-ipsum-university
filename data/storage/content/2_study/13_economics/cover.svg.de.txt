@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Volkswirtschaftslehre
+
+----
+
+Caption: Volkswirtschaftslehre
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: eouff49qq2grppmb
+
+----
+
+Template: image

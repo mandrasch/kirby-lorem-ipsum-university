@@ -17,7 +17,7 @@
               <?php if ($child->intro()->isNotEmpty()): ?>
                 <p class="mt-3 text-sm leading-6 text-ink/70"><?= Str::excerpt($child->intro()->value(), 140) ?></p>
               <?php endif ?>
-              <span class="mt-5 text-sm font-semibold text-forest link-arrow">Discover more</span>
+              <span class="mt-5 text-sm font-semibold text-forest link-arrow"><?= t('default.discoverMore') ?></span>
             </a>
           <?php endforeach ?>
         </div>
@@ -27,7 +27,7 @@
     <?php if ($page->lead()->isNotEmpty()): ?>
       <aside class="lg:pt-2">
         <div class="rounded-2xl border border-line bg-cream p-6">
-          <p class="eyebrow">Good to know</p>
+          <p class="eyebrow"><?= t('default.goodToKnow') ?></p>
           <div class="prose-uni mt-3 text-sm leading-6"><?= $page->lead()->kt() ?></div>
         </div>
       </aside>

@@ -1,0 +1,21 @@
+Alt: Banc de laboratoire avec microscope et équipement
+
+----
+
+Caption: La salle de microscopie
+
+----
+
+Credit: Trnava University
+
+----
+
+Crediturl: https://unsplash.com/photos/laboratory-workbench-with-microscope-and-equipment-_9xRHrMOjeg
+
+----
+
+Uuid: kq2nihl1agbsbfii
+
+----
+
+Template: image

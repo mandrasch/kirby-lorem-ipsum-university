@@ -1,0 +1,21 @@
+Alt: Portrait de Dr. Ben Dubois
+
+----
+
+Caption: Professeur de sociologie
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: hik89dj5ffdpsodq
+
+----
+
+Template: image

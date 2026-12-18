@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Zoologie
+
+----
+
+Caption: Zoologie
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: anlp83kmvqdt7hnl
+
+----
+
+Template: image

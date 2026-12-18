@@ -1,0 +1,9 @@
+Title: Département de droit
+
+----
+
+Intro: Raisonnement juridique, institutions et étude de la criminalité et de la justice.
+
+----
+
+Uuid: zaebw1jd64mum2e6

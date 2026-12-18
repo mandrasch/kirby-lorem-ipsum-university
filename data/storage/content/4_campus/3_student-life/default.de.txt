@@ -1,0 +1,25 @@
+Title: Studierendenleben
+
+----
+
+Subtitle: Der Teil des Stundenplans, der nicht im Stundenplan steht.
+
+----
+
+Intro: Achtunddreißig Hochschulgruppen, ein von Studierenden betriebener Radiosender und ein sehr ernsthafter jährlicher Pfannkuchenwettbewerb. Das Leben an der LIU findet auch zwischen den Seminaren statt.
+
+----
+
+Cover: - 'file://jx59apcokam9muoa'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Mitmachen","anchor":""},"id":"dfb5f44e-91c3-4aa3-86e4-cc46eb0d0fec","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>"},"id":"eaf03943-8fc8-4dfd-b13b-84c487a56cf6","isHidden":false,"type":"text"},{"content":{"image":["file://dbd9g39dej1yjugn"],"position":"left","title":"Messe der Hochschulgruppen","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>","link":""},"id":"97931ffe-9209-46f5-b3cd-f6b831e32845","isHidden":false,"type":"imageText"},{"content":{"items":[{"title":"Wie trete ich einer Hochschulgruppe bei?","text":"<p>Komm in der ersten Semesterwoche zur Messe oder schreib einer Gruppe direkt über den Studierenden-Hub.</p>"},{"title":"Gibt es Unterstützung für Pendelnde?","text":"<p>Ja. Schließfächer, Duschen und ein Aufenthaltsraum für Pendelnde befinden sich im Ostflügel.</p>"},{"title":"Kann ich eine eigene Hochschulgruppe gründen?","text":"<p>Absolut. Die Studierendenvertretung genehmigt neue Hochschulgruppen zweimal pro Semester.</p>"}]},"id":"9d34bdcc-39d4-4962-9099-afc23cf6c68f","isHidden":false,"type":"accordion"}]
+
+----
+
+Lead: 
+
+----
+
+Uuid: w34qc81ijvomdq8j

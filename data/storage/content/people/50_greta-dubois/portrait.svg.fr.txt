@@ -1,0 +1,21 @@
+Alt: Portrait de Dr. Greta Dubois
+
+----
+
+Caption: Professeur de science des données
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: hccqcxve3mvxfiaf
+
+----
+
+Template: image
