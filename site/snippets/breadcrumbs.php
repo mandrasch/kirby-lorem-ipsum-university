@@ -1,5 +1,5 @@
 <?php
-$ancestors = $page->parents()->flip();
+$ancestors = $page->parents()->listed()->flip();
 ?>
 <nav class="container-page py-6 text-xs text-ink/70" aria-label="Breadcrumb">
   <ol class="flex flex-wrap items-center gap-2">

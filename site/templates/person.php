@@ -62,7 +62,8 @@
 <?php endif ?>
 
 <section class="container-page pb-8">
-  <a class="link-arrow text-sm font-semibold text-forest" href="<?= $page->parent()?->url() ?? $site->url() ?>">Back to <?= $page->parent()?->title() ?? 'home' ?></a>
+  <?php $backPage = $department ?? $site->find('faculties'); ?>
+  <a class="link-arrow text-sm font-semibold text-forest" href="<?= $backPage?->url() ?? $site->url() ?>">Back to <?= $backPage?->title() ?? 'home' ?></a>
 </section>
 
 <?php snippet('footer') ?>

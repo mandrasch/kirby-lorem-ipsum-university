@@ -22,7 +22,6 @@ Navigation:
 
 - study
 - faculties
-- people
 - campus
 - news
 - admissions
@@ -33,7 +32,6 @@ Footernavigation:
 
 - study
 - faculties
-- people
 - news
 - contact
 

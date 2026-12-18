@@ -23,21 +23,29 @@ $isProduction = $environment === 'production';
 
 $config = [
 	'debug' => !$isProduction,
-	// Keep old people-directory URLs working after moving /faculty to /people.
+	// /people is only a hidden container for profiles. Keep old /faculty URLs
+	// working: the directory goes home, individual profiles keep their slug.
 	'routes' => [
+		[
+			'pattern' => 'people',
+			'action'  => function () {
+				$home = page('home');
+				return \Kirby\Http\Response::redirect($home?->url() ?? '/', 302);
+			}
+		],
 		[
 			'pattern' => 'faculty',
 			'action'  => function () {
-				$people = page('people');
-				return $people ? \Kirby\Http\Response::redirect($people->url(), 301) : null;
+				$home = page('home');
+				return \Kirby\Http\Response::redirect($home?->url() ?? '/', 301);
 			}
 		],
 		[
 			'pattern' => 'faculty/(:any)',
 			'action'  => function (string $slug) {
-				$people = page('people');
-				$person = $people?->find($slug);
-				return \Kirby\Http\Response::redirect($person?->url() ?? $people?->url() ?? '/', 301);
+				$person = page('people')?->find($slug);
+				$home = page('home');
+				return \Kirby\Http\Response::redirect($person?->url() ?? $home?->url() ?? '/', 301);
 			}
 		]
 	],
