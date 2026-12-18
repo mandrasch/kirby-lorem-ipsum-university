@@ -1,0 +1,21 @@
+Alt: Student Life at Lorem Ipsum University
+
+----
+
+Caption: Studierendenleben
+
+----
+
+Credit: javier trueba
+
+----
+
+Crediturl: https://unsplash.com/photos/woman-carrying-white-and-green-textbook-iQPr1XkF5F0
+
+----
+
+Uuid: jx59apcokam9muoa
+
+----
+
+Template: image

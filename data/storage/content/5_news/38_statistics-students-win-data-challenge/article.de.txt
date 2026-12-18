@@ -1,0 +1,89 @@
+Title: Statistik-Studierende gewinnen Daten-Challenge
+
+----
+
+Date: 2026-04-14
+
+----
+
+Category: Studentische Arbeiten
+
+----
+
+Author: Forschungsbüro
+
+----
+
+Intro: A short update from Lorem Ipsum University: statistics students win data challenge.
+
+----
+
+Cover: - 'file://pbtocg4kdjxxzj1s'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Mehr zu dieser Geschichte","anchor":""},"id":"b0cda33a-962d-4a4b-9a67-77e7306e1eee","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"28b7eb30-24ab-4583-b7b5-6a32a637ce1d","isHidden":false,"type":"text"},{"content":{"text":"Die besten Geschichten einer Universität zeigen, wie Lernen öffentlich sichtbar wird.","citation":"Communications Office"},"id":"9b3a387a-558c-4cd8-964b-f2d267e2af7d","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: jql8j4xthv0r3jas

@@ -1,0 +1,37 @@
+Title: Dr. Jonas Feld
+
+----
+
+Role: Professeur de médias numériques
+
+----
+
+Department: - 'page://ctg5m40fytolj93p'
+
+----
+
+Email: jonas.feld@loremipsum.university
+
+----
+
+Phone: +49 30 1234 5621
+
+----
+
+Officehours: Les jeudis, 11:00–13:00
+
+----
+
+Bio: <p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Recherche & enseignement","anchor":""},"id":"4cd57879-c1dd-4fab-81a3-dfe09109e983","isHidden":false,"type":"heading"},{"content":{"text":"<p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"1d9dfb77-e6f6-4068-b882-f91bc4f161ac","isHidden":false,"type":"text"},{"content":{"title":"Projet en cours","text":"<p>Une étude sur la façon dont les petites équipes prennent des décisions dans l’incertitude, soutenue par le fonds de recherche de l’université.</p>","tone":"paper","link":""},"id":"0859ef50-c89b-488e-9de0-03a78b7ab67c","isHidden":false,"type":"callout"}]
+
+----
+
+Portrait: - 'file://jtvnbl8mnuecwbyf'
+
+----
+
+Uuid: scve1oyxaaoclzjt

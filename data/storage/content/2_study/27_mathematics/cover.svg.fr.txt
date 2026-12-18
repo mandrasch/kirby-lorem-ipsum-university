@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Mathématiques
+
+----
+
+Caption: Mathématiques
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: y2x9iwwqblgspa6e
+
+----
+
+Template: image

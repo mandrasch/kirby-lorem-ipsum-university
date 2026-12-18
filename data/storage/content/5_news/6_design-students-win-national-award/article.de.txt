@@ -1,0 +1,89 @@
+Title: Design-Studierende gewinnen nationalen Preis
+
+----
+
+Date: 2026-11-24
+
+----
+
+Category: Gemeinschaft
+
+----
+
+Author: Bibliotheksservice
+
+----
+
+Intro: A short update from Lorem Ipsum University: design students win national award.
+
+----
+
+Cover: - 'file://5jvjqnbjdnifzjqa'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Mehr zu dieser Geschichte","anchor":""},"id":"70deee78-5d7d-4de8-953f-342d1fb242cd","isHidden":false,"type":"heading"},{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"},"id":"73619042-dbc1-45d7-9416-a66f168cd243","isHidden":false,"type":"text"},{"content":{"text":"Die besten Geschichten einer Universität zeigen, wie Lernen öffentlich sichtbar wird.","citation":"Communications Office"},"id":"f671ee7c-0da6-419f-b547-64f667b15353","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: yujuxpylf2ngwbc2

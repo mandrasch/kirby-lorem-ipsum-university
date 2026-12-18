@@ -1,0 +1,21 @@
+Alt: Porträt von Dr. Kira Andersen
+
+----
+
+Caption: Professor für Informatik
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: 0rzhlzazd857k9p0
+
+----
+
+Template: image

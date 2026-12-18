@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Gestion
+
+----
+
+Caption: Gestion
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: 2aubz3kc876ia5xm
+
+----
+
+Template: image

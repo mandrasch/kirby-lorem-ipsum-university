@@ -1,0 +1,25 @@
+Title: Labore & Studios
+
+----
+
+Subtitle: Orte, an denen man etwas anrichten und daraus lernen kann.
+
+----
+
+Intro: Von Nasslaboren über Druckstudios bis zu einer kleinen Werkstatt: Der Campus bietet Raum für Arbeit, die nicht auf einen Bildschirm passt.
+
+----
+
+Cover: - 'file://asdawcxaqiunvmor'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Ausstattung und Unterstützung","anchor":""},"id":"82a620a1-24b3-4e36-a308-067c5ce85399","isHidden":false,"type":"heading"},{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>"},"id":"f2f7d96f-ec49-4b88-a381-94e0a5505e4c","isHidden":false,"type":"text"},{"content":{"image":["file://1mabvarywglzt2pz"],"position":"right","title":"Mikroskopielabor","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>","link":""},"id":"28424bab-b9f7-42fc-88a0-226242a39edd","isHidden":false,"type":"imageText"},{"content":{"title":"Sicherheit zuerst","text":"<p>Alle Studierenden absolvieren vor der Gerätebuchung eine kurze Laboreinweisung. Technikerinnen und Techniker sind von 08:00 bis 18:00 Uhr vor Ort.</p>","tone":"gold","link":""},"id":"12624c47-3198-45a1-80a8-5ceb69abac5e","isHidden":false,"type":"callout"}]
+
+----
+
+Lead: 
+
+----
+
+Uuid: jf67yqguzxybnymi

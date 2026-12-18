@@ -1,0 +1,21 @@
+Alt: Porträt von Dr. Nadia Rahman
+
+----
+
+Caption: Professor für Data Science
+
+----
+
+Credit: Christina @ wocintechchat.com
+
+----
+
+Crediturl: https://unsplash.com/photos/woman-on-focus-photography-SJvDxw0azqw
+
+----
+
+Uuid: yflgbokzyxf85pxu
+
+----
+
+Template: image

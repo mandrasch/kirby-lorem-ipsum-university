@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Biochimie
+
+----
+
+Caption: Biochimie
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: bu1xrwuhflbjs3dh
+
+----
+
+Template: image

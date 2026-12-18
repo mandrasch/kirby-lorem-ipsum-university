@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Archéologie
+
+----
+
+Caption: Archéologie
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: csjtm6trvndt1mbt
+
+----
+
+Template: image

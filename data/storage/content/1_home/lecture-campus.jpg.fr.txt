@@ -1,0 +1,21 @@
+Alt: Un professeur parlant avec des étudiants dans un amphithéâtre
+
+----
+
+Caption: Un séminaire de première année
+
+----
+
+Credit: Vitaly Gariev
+
+----
+
+Crediturl: https://unsplash.com/photos/professor-teaching-students-in-a-lecture-hall-1oefhxwrgP4
+
+----
+
+Uuid: 6ujhu9px9djpbeq7
+
+----
+
+Template: image

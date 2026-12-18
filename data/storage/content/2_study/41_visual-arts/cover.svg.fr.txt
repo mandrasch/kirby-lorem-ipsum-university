@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Arts visuels
+
+----
+
+Caption: Arts visuels
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: i330mjtu2ev69b7m
+
+----
+
+Template: image

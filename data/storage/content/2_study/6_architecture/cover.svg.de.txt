@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Architektur
+
+----
+
+Caption: Architektur
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: dczruqoi4llnndur
+
+----
+
+Template: image

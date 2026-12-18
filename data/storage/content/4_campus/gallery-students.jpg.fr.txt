@@ -1,0 +1,21 @@
+Alt: Trois étudiants riant ensemble autour d’une table
+
+----
+
+Caption: Travail de groupe dans l’atrium
+
+----
+
+Credit: Brooke Cagle
+
+----
+
+Crediturl: https://unsplash.com/photos/three-people-sitting-in-front-of-table-laughing-together-g1Kr4Ozfoac
+
+----
+
+Uuid: f25hnuwq88uinz9u
+
+----
+
+Template: image

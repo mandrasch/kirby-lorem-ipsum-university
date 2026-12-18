@@ -1,0 +1,21 @@
+Alt: Neues Labor eröffnet im Naturwissenschaftsgebäude
+
+----
+
+Caption: Campus
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: zoffr3xinjbwuaiz
+
+----
+
+Template: image

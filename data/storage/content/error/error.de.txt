@@ -1,0 +1,9 @@
+Title: Seite nicht gefunden
+
+----
+
+Text: <p>Die gesuchte Seite wurde verschoben oder hat nie existiert. Versuche es über die Hauptnavigation oder kehre zur Startseite zurück.</p>
+
+----
+
+Uuid: 1s4thtrnw8qnxaxj

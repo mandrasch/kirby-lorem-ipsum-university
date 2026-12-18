@@ -1,0 +1,21 @@
+Title: Neuigkeiten
+
+----
+
+Subtitle: Was auf und rund um den Campus passiert.
+
+----
+
+Intro: Forschungsergebnisse, studentische Arbeiten und die kleinen institutionellen Nachrichten, die eine Universität lebendig wirken lassen.
+
+----
+
+Cover: - 'file://30ohwxi93ogyjr6j'
+
+----
+
+Blocks: [{"content":{"title":"Medienanfragen","text":"<p>Journalistinnen und Journalisten erreichen das Kommunikationsbüro unter press@loremipsum.university.</p>","tone":"paper","link":""},"id":"d1dbebd7-4258-4ee5-91f2-14d9f9fb9006","isHidden":false,"type":"callout"}]
+
+----
+
+Uuid: 1hbjiymvs4ygof0f

@@ -1,0 +1,89 @@
+Title: Un nouveau café ouvre dans l’atrium de la bibliothèque
+
+----
+
+Date: 2026-08-11
+
+----
+
+Category: Communauté
+
+----
+
+Author: Services de la bibliothèque
+
+----
+
+Intro: Une brève de la Lorem Ipsum University : Un nouveau café ouvre dans l’atrium de la bibliothèque.
+
+----
+
+Cover: - 'file://sgxvqfdnb6pj7ocw'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"En savoir plus sur cette actualité","anchor":""},"id":"0a0b456f-4f9f-4826-8db5-814b08b88823","isHidden":false,"type":"heading"},{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"},"id":"b1a39d0d-ad85-41c7-9c80-a0bf6938abe8","isHidden":false,"type":"text"},{"content":{"text":"Les meilleures histoires d’une université sont celles qui montrent l’apprentissage en public.","citation":"Communications Office"},"id":"41a3c06c-5c63-43b1-ac72-5c6852c7d6c8","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: i8k9iktyxrw4gaxr

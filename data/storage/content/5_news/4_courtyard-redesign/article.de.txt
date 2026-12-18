@@ -1,0 +1,29 @@
+Title: Design-Studierende denken den Campus-Innenhof neu
+
+----
+
+Date: 2026-06-21
+
+----
+
+Category: Studentische Arbeiten
+
+----
+
+Author: Tomás Ferreira
+
+----
+
+Intro: Ein semesterlanges Studio-Projekt forderte Studierende auf, den Innenhof für die Menschen, die ihn täglich nutzen, besser funktionieren zu lassen.
+
+----
+
+Cover: - 'file://yl4xwzpysucf1qe6'
+
+----
+
+Blocks: [{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>"},"id":"64abdf67-d585-4a30-99f2-f326bd5641b3","isHidden":false,"type":"text"},{"content":{"image":["courtyard.jpg"],"ratio":"21/9","caption":"Der östliche Innenhof"},"id":"548500bc-0eba-4946-81fb-fe9c716b45e5","isHidden":false,"type":"image"},{"content":{"level":"h2","text":"Vom Entwurf bis zum Bürgersteig","anchor":""},"id":"4d7cb81a-1462-419f-ac89-e34f9c4d8be5","isHidden":false,"type":"heading"},{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>"},"id":"32300b0d-6708-4406-88ca-a48174dd9f1e","isHidden":false,"type":"text"},{"content":{"title":"Die Arbeiten ansehen","text":"<p>Die vollständige Ausstellung ist bis Ende Juli im Ostflügel zu sehen. Der Eintritt ist frei.</p>","tone":"gold","link":"/campus"},"id":"ba7dd292-b6f0-41c6-aecd-d2781b6be27b","isHidden":false,"type":"callout"}]
+
+----
+
+Uuid: uewuolfagpwv5lyp

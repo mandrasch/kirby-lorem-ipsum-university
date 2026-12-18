@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Statistiques
+
+----
+
+Caption: Statistiques
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: ituv8xa12aum32mw
+
+----
+
+Template: image

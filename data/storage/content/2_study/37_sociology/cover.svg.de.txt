@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Soziologie
+
+----
+
+Caption: Soziologie
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: migtbjf5k6qm5xya
+
+----
+
+Template: image

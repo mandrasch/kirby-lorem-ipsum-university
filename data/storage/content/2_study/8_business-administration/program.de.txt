@@ -1,0 +1,113 @@
+Title: Betriebswirtschaftslehre
+
+----
+
+Subtitle: Ein PhD-Studiengang in Betriebswirtschaftslehre.
+
+----
+
+Intro: Studiere Betriebswirtschaftslehre in kleinen Gruppen, mit einem Abschlussprojekt, das sich um deine eigenen Fragen dreht.
+
+----
+
+Cover: - 'file://aa3zwjvqvfkcbnoh'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Warum dieser Studiengang","anchor":""},"id":"7fc3cba0-1793-4a49-b61d-f65ac6dae85c","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"2b2b74a6-9376-441b-b2fb-8ab30f37a301","isHidden":false,"type":"text"},{"content":{"items":[{"title":"1. Jahr · Grundlagen","text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},{"title":"2. Jahr · Praxis","text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},{"title":"Abschlussjahr · Projekt","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"}]},"id":"5207528c-09a9-4dfe-beb3-2d9248e2e358","isHidden":false,"type":"accordion"}]
+
+----
+
+Degree: PhD
+
+----
+
+Duration: 3–4 Jahre
+
+----
+
+Credits: —
+
+----
+
+Start: Laufend
+
+----
+
+Mode: Vollzeit
+
+----
+
+Tuition: Vollfinanziert
+
+----
+
+Applylink: /admissions
+
+----
+
+Leaddepartments: - 'page://nykapmtjp9lkg66s'
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: oinw95sgsm7lmdop

@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Rechtswissenschaft
+
+----
+
+Caption: Rechtswissenschaft
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: pe7cezckkr5tnrwp
+
+----
+
+Template: image

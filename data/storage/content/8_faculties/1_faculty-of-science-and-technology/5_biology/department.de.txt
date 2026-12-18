@@ -1,0 +1,9 @@
+Title: Fachbereich Biologie
+
+----
+
+Intro: Organismen, Ökosysteme und die lebendige Welt, erforscht im Labor, im Feld und im Archiv.
+
+----
+
+Uuid: 6ygprwdtr7vl6h9x

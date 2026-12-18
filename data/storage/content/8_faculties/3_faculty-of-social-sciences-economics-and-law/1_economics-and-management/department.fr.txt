@@ -1,0 +1,9 @@
+Title: Département d’économie et de gestion
+
+----
+
+Intro: Marchés, organisations, finance et gestion des entreprises et des institutions publiques.
+
+----
+
+Uuid: nykapmtjp9lkg66s

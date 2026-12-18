@@ -1,0 +1,21 @@
+Alt: Ein braunes Universitätsgebäude aus Beton
+
+----
+
+Caption: Gründerhalle
+
+----
+
+Credit: Michael Marsh
+
+----
+
+Crediturl: https://unsplash.com/photos/brown-concrete-building-U0dBV_QeiYk
+
+----
+
+Uuid: 5yrumeoyeocz5lqi
+
+----
+
+Template: image

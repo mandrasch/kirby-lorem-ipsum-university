@@ -1,0 +1,21 @@
+Alt: Portrait de Dr. Darius Bianchi
+
+----
+
+Caption: Professeur de mathématiques
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: 0o2ppvtwutz3cjrz
+
+----
+
+Template: image

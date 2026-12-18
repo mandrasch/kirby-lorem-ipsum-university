@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Développement web
+
+----
+
+Caption: Développement web
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: dl3hgvyqcuhfikwx
+
+----
+
+Template: image

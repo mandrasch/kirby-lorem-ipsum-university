@@ -1,0 +1,113 @@
+Title: Mathematik
+
+----
+
+Subtitle: Ein MSc-Studiengang in Mathematik.
+
+----
+
+Intro: Studiere Mathematik in kleinen Gruppen, mit einem Abschlussprojekt, das sich um deine eigenen Fragen dreht.
+
+----
+
+Cover: - 'file://y2x9iwwqblgspa6e'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Warum dieser Studiengang","anchor":""},"id":"c5b5af36-004a-4815-a42f-6c201bae21b3","isHidden":false,"type":"heading"},{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"},"id":"bc2b1c1f-ba2a-4455-89ca-74cf4753e730","isHidden":false,"type":"text"},{"content":{"items":[{"title":"1. Jahr · Grundlagen","text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},{"title":"2. Jahr · Praxis","text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},{"title":"Abschlussjahr · Projekt","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"}]},"id":"244cbd27-3004-4a33-9a55-34b5421eada2","isHidden":false,"type":"accordion"}]
+
+----
+
+Degree: MSc
+
+----
+
+Duration: 4 Semester
+
+----
+
+Credits: 120 ECTS
+
+----
+
+Start: September
+
+----
+
+Mode: Vollzeit
+
+----
+
+Tuition: 1.750 € pro Semester
+
+----
+
+Applylink: /admissions
+
+----
+
+Leaddepartments: - 'page://jd0xnyd0yyykcsyg'
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: sablyurqozv2an8j

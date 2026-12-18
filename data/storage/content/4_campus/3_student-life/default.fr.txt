@@ -1,0 +1,25 @@
+Title: Vie étudiante
+
+----
+
+Subtitle: La partie de l’emploi du temps qui ne figure pas dans l’emploi du temps.
+
+----
+
+Intro: Trente-huit associations, une radio gérée par les étudiants et une très sérieuse compétition annuelle de crêpes. La vie à la LIU se passe aussi entre les séminaires.
+
+----
+
+Cover: - 'file://jx59apcokam9muoa'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"S’engager","anchor":""},"id":"dfb5f44e-91c3-4aa3-86e4-cc46eb0d0fec","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>"},"id":"eaf03943-8fc8-4dfd-b13b-84c487a56cf6","isHidden":false,"type":"text"},{"content":{"image":["file://dbd9g39dej1yjugn"],"position":"left","title":"Forum des associations","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>","link":""},"id":"97931ffe-9209-46f5-b3cd-f6b831e32845","isHidden":false,"type":"imageText"},{"content":{"items":[{"title":"Comment rejoindre une association ?","text":"<p>Venez au forum pendant la première semaine du semestre, ou contactez directement une association via le portail étudiant.</p>"},{"title":"Existe-t-il un soutien pour les navetteurs ?","text":"<p>Oui. Des casiers, des douches et un espace pour les navetteurs sont disponibles dans l’aile est.</p>"},{"title":"Puis-je créer ma propre association ?","text":"<p>Absolument. Le syndicat étudiant approuve les nouvelles associations deux fois par semestre.</p>"}]},"id":"9d34bdcc-39d4-4962-9099-afc23cf6c68f","isHidden":false,"type":"accordion"}]
+
+----
+
+Lead: 
+
+----
+
+Uuid: w34qc81ijvomdq8j

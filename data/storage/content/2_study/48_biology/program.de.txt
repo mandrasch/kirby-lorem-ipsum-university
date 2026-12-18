@@ -1,0 +1,113 @@
+Title: Biologie
+
+----
+
+Subtitle: Ein PhD-Studiengang in Biologie.
+
+----
+
+Intro: Studiere Biologie in kleinen Gruppen, mit einem Abschlussprojekt, das sich um deine eigenen Fragen dreht.
+
+----
+
+Cover: - 'file://q1n4zmlnw6w43cps'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Warum dieser Studiengang","anchor":""},"id":"8e6b01a1-42d2-4273-b5c4-fc17087b415a","isHidden":false,"type":"heading"},{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"},"id":"262f87c6-6484-49dc-86b3-344ef600e48e","isHidden":false,"type":"text"},{"content":{"items":[{"title":"1. Jahr · Grundlagen","text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},{"title":"2. Jahr · Praxis","text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},{"title":"Abschlussjahr · Projekt","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"}]},"id":"29e68e4e-1ff2-46ca-aa68-c035820adbaa","isHidden":false,"type":"accordion"}]
+
+----
+
+Degree: PhD
+
+----
+
+Duration: 3–4 Jahre
+
+----
+
+Credits: —
+
+----
+
+Start: Laufend
+
+----
+
+Mode: Vollzeit
+
+----
+
+Tuition: Vollfinanziert
+
+----
+
+Applylink: /admissions
+
+----
+
+Leaddepartments: - 'page://6ygprwdtr7vl6h9x'
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: mtvfgqzdvfkuohxj

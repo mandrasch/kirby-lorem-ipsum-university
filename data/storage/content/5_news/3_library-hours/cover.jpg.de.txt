@@ -1,0 +1,21 @@
+Alt: Bibliothek verlängert Öffnungszeiten im Herbstsemester
+
+----
+
+Caption: Campus
+
+----
+
+Credit: Kris Tian
+
+----
+
+Crediturl: https://unsplash.com/photos/people-studying-in-a-modern-library-with-large-windows-TI_IwVpN_qE
+
+----
+
+Uuid: zxmlfj1j4dbz5hdl
+
+----
+
+Template: image

@@ -1,0 +1,9 @@
+Title: Département d’informatique
+
+----
+
+Intro: Logiciels, systèmes, données et l’art de rendre les ordinateurs utiles aux gens.
+
+----
+
+Uuid: ggzcap0j42ldudbg

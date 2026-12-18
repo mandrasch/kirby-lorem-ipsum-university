@@ -1,0 +1,60 @@
+Title: Informatik
+
+----
+
+Subtitle: Systeme bauen, die das Leben einfacher machen.
+
+----
+
+Intro: Ein praxisnaher Abschluss in Software, Systemen und der Kunst, Computer für Menschen nützlich zu machen.
+
+----
+
+Cover: - 'file://eljixz6jwd4szbeb'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Warum dieser Studiengang","anchor":""},"id":"b4450860-6a96-4039-a32b-3e0d746ac5ce","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"1b7a0627-b937-41fb-a200-5e23aefdb030","isHidden":false,"type":"text"},{"content":{"image":["file://t1rosfzw6gkkbjed"],"position":"right","title":"Durch Machen lernen","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p><p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>","link":"/contact"},"id":"7f801fa4-f0ec-45e0-a53d-664aaf4e62c4","isHidden":false,"type":"imageText"},{"content":{"level":"h2","text":"Studienplan","anchor":""},"id":"2f848612-e57b-4f2b-927e-9e38df2105fe","isHidden":false,"type":"heading"},{"content":{"items":[{"title":"1. Jahr · Grundlagen","text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},{"title":"2. Jahr · Systeme & Schnittstellen","text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},{"title":"3. Jahr · Abschlussprojekt","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>"}]},"id":"24bc48fa-8e03-4104-a9f1-69ccb742a59e","isHidden":false,"type":"accordion"},{"content":{"text":"Wir lehren Informatik so, wie sie tatsächlich praktiziert wird: in kleinen Teams, mit echten Einschränkungen und mit Menschen, denen das Ergebnis wichtig ist.","citation":"Dr. Elias Weber"},"id":"41d64d26-7cd8-4691-b48d-e972cfc7e72a","isHidden":false,"type":"quote"},{"content":{"title":"Bereit für die Bewerbung?","text":"<p>Bewerbungen werden in der Reihenfolge ihres Eingangs geprüft. Frühzeitige Bewerbungen werden für Stipendien berücksichtigt.</p>","tone":"gold","link":"/admissions"},"id":"97d6f4b0-8809-4eab-902e-f0f66ee18905","isHidden":false,"type":"callout"}]
+
+----
+
+Degree: BSc
+
+----
+
+Duration: 6 Semester
+
+----
+
+Credits: 180 ECTS
+
+----
+
+Start: September
+
+----
+
+Mode: Vollzeit
+
+----
+
+Tuition: 1.450 € pro Semester
+
+----
+
+Applylink: /admissions
+
+----
+
+Leaddepartments: - 'page://ggzcap0j42ldudbg'
+
+----
+
+Teachingteam:
+
+- 'page://o2rldy15sjgyratg'
+- 'page://mevm0zdp1khfhsqh'
+
+----
+
+Uuid: hxnmrhltq30qut92

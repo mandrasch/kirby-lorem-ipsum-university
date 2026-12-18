@@ -1,0 +1,21 @@
+Alt: Des personnes étudiant dans une grande bibliothèque ornée
+
+----
+
+Caption: Collections spéciales
+
+----
+
+Credit: Sung Jin Cho
+
+----
+
+Crediturl: https://unsplash.com/photos/people-studying-in-a-large-ornate-library-with-bookshelves-4ajut4dkbk8
+
+----
+
+Uuid: j9a0ah6cae7ql4fv
+
+----
+
+Template: image

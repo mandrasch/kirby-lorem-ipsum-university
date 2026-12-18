@@ -1,0 +1,21 @@
+Alt: La bibliothèque acquiert une collection rare de cartes
+
+----
+
+Caption: Campus
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: b2m99nkxdztkpttf
+
+----
+
+Template: image

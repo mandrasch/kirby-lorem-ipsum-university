@@ -1,0 +1,9 @@
+Title: Département de chimie et de biochimie
+
+----
+
+Intro: Molécules, matériaux et processus chimiques qui façonnent la vie et l’industrie.
+
+----
+
+Uuid: uk47j48upsse7o1f

@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Communication
+
+----
+
+Caption: Communication
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: 1bpdntrjej1w66sb
+
+----
+
+Template: image

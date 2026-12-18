@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Bildende Kunst
+
+----
+
+Caption: Bildende Kunst
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: i330mjtu2ev69b7m
+
+----
+
+Template: image

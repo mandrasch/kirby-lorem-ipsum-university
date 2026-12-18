@@ -1,0 +1,113 @@
+Title: Literarisches Schreiben
+
+----
+
+Subtitle: Ein MSc-Studiengang in Literarisches Schreiben.
+
+----
+
+Intro: Studiere Literarisches Schreiben in kleinen Gruppen, mit einem Abschlussprojekt, das sich um deine eigenen Fragen dreht.
+
+----
+
+Cover: - 'file://i8tttwt53woxbv7n'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Warum dieser Studiengang","anchor":""},"id":"48be85fa-6fee-466f-8998-d715741ee8ab","isHidden":false,"type":"heading"},{"content":{"text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},"id":"68c2009b-93bc-40be-95e8-a4be5244ea92","isHidden":false,"type":"text"},{"content":{"items":[{"title":"1. Jahr · Grundlagen","text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},{"title":"2. Jahr · Praxis","text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},{"title":"Abschlussjahr · Projekt","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"}]},"id":"527ae2ca-ce23-4cb2-8b37-27692715af0a","isHidden":false,"type":"accordion"}]
+
+----
+
+Degree: MSc
+
+----
+
+Duration: 4 Semester
+
+----
+
+Credits: 120 ECTS
+
+----
+
+Start: September
+
+----
+
+Mode: Vollzeit
+
+----
+
+Tuition: 1.750 € pro Semester
+
+----
+
+Applylink: /admissions
+
+----
+
+Leaddepartments: - 'page://8sqjwx3zewq7yvoe'
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: t3c68l2ncxwlamcb

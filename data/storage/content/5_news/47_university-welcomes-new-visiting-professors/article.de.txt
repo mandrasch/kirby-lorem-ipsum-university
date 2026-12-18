@@ -1,0 +1,89 @@
+Title: Universität begrüßt neue Gastprofessorinnen und Gastprofessoren
+
+----
+
+Date: 2026-02-10
+
+----
+
+Category: Campus
+
+----
+
+Author: Studierendenvertretung
+
+----
+
+Intro: A short update from Lorem Ipsum University: university welcomes new visiting professors.
+
+----
+
+Cover: - 'file://tav1ocxps1xbqssn'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Mehr zu dieser Geschichte","anchor":""},"id":"f68c4fd2-df4f-42c2-8b52-b88b9ba173c0","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"f608d402-e1fc-4b36-939d-3266dfae41a9","isHidden":false,"type":"text"},{"content":{"text":"Die besten Geschichten einer Universität zeigen, wie Lernen öffentlich sichtbar wird.","citation":"Communications Office"},"id":"37157262-4840-42b1-9de6-fe4ff901360d","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: vavkdlbn026eh7m3

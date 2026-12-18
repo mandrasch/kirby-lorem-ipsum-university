@@ -1,0 +1,89 @@
+Title: Chemie-Outreach erreicht lokale Schulen
+
+----
+
+Date: 2026-03-17
+
+----
+
+Category: Campus
+
+----
+
+Author: Studierendenvertretung
+
+----
+
+Intro: A short update from Lorem Ipsum University: chemistry outreach reaches local schools.
+
+----
+
+Cover: - 'file://an2lkkyihtxnceds'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Mehr zu dieser Geschichte","anchor":""},"id":"77afcfc7-20ed-45a0-8eae-6c59db9c6343","isHidden":false,"type":"heading"},{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p>"},"id":"4a31cbdb-a93a-4c42-8b62-e097d5699ccd","isHidden":false,"type":"text"},{"content":{"text":"Die besten Geschichten einer Universität zeigen, wie Lernen öffentlich sichtbar wird.","citation":"Communications Office"},"id":"6e1a1c72-964d-480b-85a9-c1e334820684","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: ydjskcyec8jlkrtw

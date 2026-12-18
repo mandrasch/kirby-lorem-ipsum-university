@@ -1,0 +1,89 @@
+Title: Fotoausstellung dokumentiert die Stadt bei Nacht
+
+----
+
+Date: 2026-07-14
+
+----
+
+Category: Forschung
+
+----
+
+Author: Kommunikationsbüro
+
+----
+
+Intro: A short update from Lorem Ipsum University: photography exhibition documents the city at night.
+
+----
+
+Cover: - 'file://4xcr2vxjmalun2ka'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Mehr zu dieser Geschichte","anchor":""},"id":"b76d4d10-ed6d-43b6-8036-d25e1dd1b2a0","isHidden":false,"type":"heading"},{"content":{"text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},"id":"5f094cc0-924a-479b-9a3c-7ecbe04da54e","isHidden":false,"type":"text"},{"content":{"text":"Die besten Geschichten einer Universität zeigen, wie Lernen öffentlich sichtbar wird.","citation":"Communications Office"},"id":"fee5fe36-cbc6-47f5-ace0-05db95323c05","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: nz5bbpdjtljusa4v

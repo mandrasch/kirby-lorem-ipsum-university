@@ -1,0 +1,9 @@
+Title: Département de philosophie
+
+----
+
+Intro: Logique, éthique, métaphysique et histoire des idées.
+
+----
+
+Uuid: l4gopmmgqave7jpm

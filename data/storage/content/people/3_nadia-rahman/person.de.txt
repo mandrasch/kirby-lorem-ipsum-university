@@ -1,0 +1,37 @@
+Title: Dr. Nadia Rahman
+
+----
+
+Role: Professor für Data Science
+
+----
+
+Department: - 'page://ggzcap0j42ldudbg'
+
+----
+
+Email: nadia.rahman@loremipsum.university
+
+----
+
+Phone: +49 30 1234 5612
+
+----
+
+Officehours: Montags, 13:00–15:00 Uhr
+
+----
+
+Bio: <p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Forschung & Lehre","anchor":""},"id":"dd739f07-b470-4511-b8eb-9d1f696c8150","isHidden":false,"type":"heading"},{"content":{"text":"<p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"d756fffa-3d78-4b0c-bf62-8d9d87fad13a","isHidden":false,"type":"text"},{"content":{"title":"Aktuelles Projekt","text":"<p>Eine Studie darüber, wie kleine Teams unter Unsicherheit Entscheidungen treffen, gefördert aus dem Forschungsfonds der Universität.</p>","tone":"paper","link":""},"id":"4859217a-dbf0-42ea-a597-b52de7c1902b","isHidden":false,"type":"callout"}]
+
+----
+
+Portrait: - 'file://yflgbokzyxf85pxu'
+
+----
+
+Uuid: mevm0zdp1khfhsqh

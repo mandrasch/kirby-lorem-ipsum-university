@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Digitale Medien
+
+----
+
+Caption: Digitale Medien
+
+----
+
+Credit: Brooke Cagle
+
+----
+
+Crediturl: https://unsplash.com/photos/three-people-sitting-in-front-of-table-laughing-together-g1Kr4Ozfoac
+
+----
+
+Uuid: qk1v3ioit034bcrk
+
+----
+
+Template: image

@@ -1,0 +1,21 @@
+Alt: Portrait de Dr. Darius Andersen
+
+----
+
+Caption: Professeur de littérature
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: en3em2ype2p6ighp
+
+----
+
+Template: image

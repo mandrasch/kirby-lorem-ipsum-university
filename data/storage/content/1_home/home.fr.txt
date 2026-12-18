@@ -1,0 +1,131 @@
+Title: Accueil
+
+----
+
+Eyebrow: Fondée en 1968
+
+----
+
+Heading: Ici, vous êtes plus qu’un espace réservé.
+
+----
+
+Intro:
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet.
+
+Cras mattis consectetur purus sit amet fermentum. Donec ullamcorper nulla non metus auctor fringilla.
+
+----
+
+Cover: - 'file://y3ybs9j3tnxgpko8'
+
+----
+
+Ctalabel: Découvrir les formations
+
+----
+
+Ctalink: /study
+
+----
+
+Stats:
+
+-
+  value: '4,800'
+  label: 'étudiants de 68 pays'
+-
+  value: '9:1'
+  label: 'ratio étudiants–enseignants'
+-
+  value: 120+
+  label: 'cours par semestre'
+-
+  value: '1968'
+  label: 'fondée à Vokalia'
+
+----
+
+Featuredheading: Étudiez quelque chose d’utile. Ou au moins d’intéressant.
+
+----
+
+Featuredintro: Quatre formations, une conviction commune : les meilleures idées commencent par une discussion.
+
+----
+
+Featured:
+
+- study/computer-science
+- study/digital-media
+- study/data-science
+- study/phd-consectetur
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Un campus que l’on traverse avant que le café refroidisse","anchor":""},"id":"d3173305-4cdb-4f14-be25-da12d54ffc68","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"d5ca82b8-f623-452f-ba17-22805981008b","isHidden":false,"type":"text"},{"content":{"image":["file://6ujhu9px9djpbeq7"],"position":"right","title":"Ici, vous n’êtes pas qu’un simple espace réservé","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p><p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>","link":"/study"},"id":"3ec27584-79ec-4fdd-865b-40cd8fa631c5","isHidden":false,"type":"imageText"},{"content":{"items":[{"value":"94%","label":"des diplômés sont en emploi ou en poursuite d’études dans les six mois"},{"value":"38","label":"associations gérées par les étudiants"},{"value":"12","label":"centres de recherche"},{"value":"1,200","label":"étudiants vivant sur le campus"}]},"id":"5c2fda32-7985-4e5d-a2ed-3d4e7afe03ba","isHidden":false,"type":"stats"},{"content":{"text":"Les meilleurs séminaires se terminent avec plus de questions que de réponses. Et au moins une personne qui remet en cause la liste de lecture.","citation":"Dr. Amara Okafor, Dean"},"id":"1e10a550-2726-4879-9fc2-d2e858de71e1","isHidden":false,"type":"quote"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: <span data-seo-template-variable="title">{{ title }}</span> - <span data-seo-template-variable="site.title">{{ site.title }}</span>
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: - 'file://y3ybs9j3tnxgpko8'
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: jdpcsw0ed2dmi8pg

@@ -1,0 +1,101 @@
+Title: Dr. Elena Chen
+
+----
+
+Role: Professeur de design
+
+----
+
+Department: - 'page://6ryyqnwgbdovyamg'
+
+----
+
+Email: elena.chen@loremipsum.university
+
+----
+
+Phone: +49 30 1234 5728
+
+----
+
+Officehours: Les jeudis, 13:00–15:00
+
+----
+
+Bio:
+
+Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.
+
+Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo.
+
+----
+
+Blocks: 
+
+----
+
+Portrait: - 'file://pk4n4dtqcqrm94w2'
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: unxeacayf7xcgltr

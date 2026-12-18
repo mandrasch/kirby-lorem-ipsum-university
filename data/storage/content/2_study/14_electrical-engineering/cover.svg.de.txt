@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Elektrotechnik
+
+----
+
+Caption: Elektrotechnik
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: 3xk2wrfopvid5gdu
+
+----
+
+Template: image

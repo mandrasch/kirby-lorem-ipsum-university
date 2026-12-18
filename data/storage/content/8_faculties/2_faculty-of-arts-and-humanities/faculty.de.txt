@@ -1,0 +1,13 @@
+Title: Fakultät für Geistes- und Kulturwissenschaften
+
+----
+
+Subtitle: Geschichten, Sprachen, Bilder und Ideen, genau und im Kontext untersucht.
+
+----
+
+Intro: Die Geisteswissenschaften fragen, wie Menschen über Zeit, Ort und Medien hinweg Bedeutung erzeugen. Unsere Fachbereiche verbinden genaues Lesen und historische Forschung mit kreativer Praxis und öffentlichkeitsnaher Arbeit.
+
+----
+
+Uuid: ly3of9bak9xbldkn

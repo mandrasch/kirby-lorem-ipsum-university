@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Altertumswissenschaften
+
+----
+
+Caption: Altertumswissenschaften
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: l5utezm42fputbok
+
+----
+
+Template: image

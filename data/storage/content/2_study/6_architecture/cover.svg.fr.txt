@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Architecture
+
+----
+
+Caption: Architecture
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: dczruqoi4llnndur
+
+----
+
+Template: image

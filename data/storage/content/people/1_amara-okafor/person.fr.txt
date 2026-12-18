@@ -1,0 +1,37 @@
+Title: Dr. Amara Okafor
+
+----
+
+Role: Décanat de l’université
+
+----
+
+Unit: Décanat
+
+----
+
+Email: amara.okafor@loremipsum.university
+
+----
+
+Phone: +49 30 1234 5601
+
+----
+
+Officehours: Les mardis, 14:00–16:00
+
+----
+
+Bio: <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Recherche & enseignement","anchor":""},"id":"d742db29-54b8-4c08-9a2c-60ccf71f44ff","isHidden":false,"type":"heading"},{"content":{"text":"<p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"35a70745-e269-4a74-aaa0-3707b1913129","isHidden":false,"type":"text"},{"content":{"title":"Projet en cours","text":"<p>Une étude sur la façon dont les petites équipes prennent des décisions dans l’incertitude, soutenue par le fonds de recherche de l’université.</p>","tone":"paper","link":""},"id":"2df76272-8623-46f1-bcfe-7f036a4cf99e","isHidden":false,"type":"callout"}]
+
+----
+
+Portrait: - 'file://f1kyizifovnf87td'
+
+----
+
+Uuid: fmmpt6oofjxlbxqw

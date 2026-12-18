@@ -1,0 +1,21 @@
+Alt: Porträt von Dr. Alice Bianchi
+
+----
+
+Caption: Professor für Data Science
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: t0eksmy5zcyj3arq
+
+----
+
+Template: image

@@ -1,0 +1,21 @@
+Alt: Portrait de Dr. Jonas Feld
+
+----
+
+Caption: Professeur de médias numériques
+
+----
+
+Credit: Joseph Gonzalez
+
+----
+
+Crediturl: https://unsplash.com/photos/man-wearing-white-v-neck-shirt-iFgRcqHznqg
+
+----
+
+Uuid: jtvnbl8mnuecwbyf
+
+----
+
+Template: image

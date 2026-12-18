@@ -1,0 +1,9 @@
+Title: Fachbereich Sozialwissenschaften
+
+----
+
+Intro: Soziologie, Politikwissenschaft, Anthropologie und die Erforschung sozialen Wandels.
+
+----
+
+Uuid: wqpjlfob9af2zhbe

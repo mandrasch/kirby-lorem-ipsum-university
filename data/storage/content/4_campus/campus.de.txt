@@ -1,0 +1,21 @@
+Title: Campusleben
+
+----
+
+Subtitle: Ein Campus, den du in zehn Minuten überquerst und nie ganz erkundest.
+
+----
+
+Intro: Die Universität liegt mitten in Vokalia, zwischen dem alten Botanischen Garten und dem Fluss. Alles ist zu Fuß erreichbar: Studios, Labore, die Bibliothek und der Kaffeewagen, der um sieben öffnet.
+
+----
+
+Cover: - 'file://5yrumeoyeocz5lqi'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Ein Tag auf dem Campus","anchor":""},"id":"14599fd3-e110-46a7-80f6-4154d3f1d4e1","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>"},"id":"def0e708-241a-4743-8940-ddf5f718b085","isHidden":false,"type":"text"},{"content":{"images":["file://j9a0ah6cae7ql4fv","file://pkyd5tkleewnss5n","file://n4d3bjwvomvpsw3r","file://f25hnuwq88uinz9u"],"caption":"Orte zum Lernen, Machen und Begegnen."},"id":"fd4b42a5-0845-4d7d-9759-a33c111c44cc","isHidden":false,"type":"gallery"},{"content":{"level":"h2","text":"Was Studierende sagen","anchor":""},"id":"fa579129-a285-4dd2-aa4d-d9fa914cc305","isHidden":false,"type":"heading"},{"content":{"text":"Ich kam wegen des Studiengangs und blieb wegen der Menschen. Meine besten Ideen begannen alle im Flur vor einem Seminarraum.","citation":"Lina, Digital Media, third year"},"id":"aaaa0b31-94c6-4bfc-bb00-5fe3608e3fe8","isHidden":false,"type":"quote"},{"content":{"title":"Besuche uns","text":"<p>Campusführungen finden in der Vorlesungszeit jeden Freitag um 14:00 Uhr statt. Gruppenbesuche für Schulen und Hochschulen können arrangiert werden.</p>","tone":"forest","link":"/contact"},"id":"e9e2a179-a59e-443f-9e06-7bc837a928f6","isHidden":false,"type":"callout"}]
+
+----
+
+Uuid: h7zmf09ofya0gb36

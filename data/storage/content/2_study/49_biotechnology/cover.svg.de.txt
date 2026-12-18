@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Biotechnologie
+
+----
+
+Caption: Biotechnologie
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: wuucj5iogyafujff
+
+----
+
+Template: image

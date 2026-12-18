@@ -1,0 +1,21 @@
+Alt: Portrait de Dr. Ben Bianchi
+
+----
+
+Caption: Professeur de littérature
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: w5eencjcwwourmy1
+
+----
+
+Template: image

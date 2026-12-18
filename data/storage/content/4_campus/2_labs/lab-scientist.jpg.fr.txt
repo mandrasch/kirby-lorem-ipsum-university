@@ -1,0 +1,21 @@
+Alt: Laboratoires & studios en utilisation
+
+----
+
+Caption: Laboratoires & studios
+
+----
+
+Credit: National Cancer Institute
+
+----
+
+Crediturl: https://unsplash.com/photos/woman-in-white-robe-sitting-on-black-office-rolling-chair-uVnRa6mOLOM
+
+----
+
+Uuid: 1mabvarywglzt2pz
+
+----
+
+Template: image

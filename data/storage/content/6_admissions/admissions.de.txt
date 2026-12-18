@@ -1,0 +1,46 @@
+Title: Bewerbung
+
+----
+
+Subtitle: Ein klarer Prozess, mit einem Menschen am anderen Ende.
+
+----
+
+Intro: Wir lesen jede Bewerbung vollständig. Es gibt keine Formel für die Zulassung und keinen einzelnen Test, der entscheidet. Erzähl uns, was du lernen willst und warum.
+
+----
+
+Cover: - 'file://icl3j78nhewsweuc'
+
+----
+
+Deadlines:
+
+-
+  label: 'Frühe Bewerbung'
+  date: '2027-01-15'
+  note: 'Empfohlen für die Stipendienprüfung'
+-
+  label: 'Hauptbewerbung'
+  date: '2027-03-31'
+  note: 'Alle Bachelor- und Masterstudiengänge'
+-
+  label: 'Portfolio-Einreichung'
+  date: '2027-04-15'
+  note: 'Nur Bewerberinnen und Bewerber für Digitale Medien'
+-
+  label: 'Auswahlgespräche'
+  date: '2027-05-02'
+  note: 'Ausgewählte Bewerberinnen und Bewerber'
+-
+  label: 'Zulassungsbescheide'
+  date: '2027-06-01'
+  note: 'Angebote werden per E-Mail verschickt'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Worauf wir achten","anchor":""},"id":"08d9dc44-2a1a-4cc0-a3c8-96ab5719ebe0","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"fd3fc07b-89ea-4568-8ff8-86f1119290c4","isHidden":false,"type":"text"},{"content":{"image":["file://a7dgzxkzpaqn67wo"],"position":"right","title":"Komm uns entgegen","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p><p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>","link":"/contact"},"id":"992b3526-c29d-48c8-8cd3-9c9c28595327","isHidden":false,"type":"imageText"},{"content":{"level":"h2","text":"Voraussetzungen","anchor":""},"id":"43782f01-2abd-4a39-964b-4696a6cf202f","isHidden":false,"type":"heading"},{"content":{"text":"<p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},"id":"228b3a01-52e8-4a5b-aa23-ebdaf7ca5b48","isHidden":false,"type":"text"},{"content":{"items":[{"title":"Bewerberinnen und Bewerber für den Bachelor","text":"<p>Ein Schulabschluss (Hochschulzugangsberechtigung), ein kurzes Motivationsschreiben und ein Empfehlungsschreiben.</p>"},{"title":"Bewerberinnen und Bewerber für Master und Promotion","text":"<p>Ein einschlägiger Bachelorabschluss, ein Forschungsexposé und zwei Empfehlungsschreiben.</p>"},{"title":"Englischkenntnisse","text":"<p>Nachweis von Englisch auf GER-Niveau C1 oder gleichwertig. Bewerberinnen und Bewerber, die auf Englisch studiert haben, können befreit werden.</p>"},{"title":"Portfolio für Digitale Medien","text":"<p>Fünf bis acht Arbeiten mit einer kurzen Notiz dazu, was du mit jeder einzelnen erreichen wolltest.</p>"}]},"id":"44e7c1e1-3e3b-4f62-9c52-a06c001df2d8","isHidden":false,"type":"accordion"},{"content":{"level":"h2","text":"Gebühren und Finanzierung","anchor":""},"id":"0fdb1b5b-6c5d-42a3-add9-271a1e77a73e","isHidden":false,"type":"heading"},{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>"},"id":"3c1e22b2-3efb-4c40-bb35-0f015ea1f09a","isHidden":false,"type":"text"},{"content":{"title":"Stipendien","text":"<p>Wir bieten bedarfsorientierte Stipendien, die bis zu 100 % der Studiengebühren übernehmen. Es gibt keine separate Bewerbung; gib dein Interesse einfach in der Hauptbewerbung an.</p>","tone":"paper","link":""},"id":"9e2ff902-dc7d-4505-82e7-6b5a5c49cc32","isHidden":false,"type":"callout"}]
+
+----
+
+Uuid: q0vle0cskkblmei1

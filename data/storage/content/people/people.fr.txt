@@ -1,0 +1,21 @@
+Title: Équipe
+
+----
+
+Subtitle: Des enseignants qui se posent encore leurs propres questions.
+
+----
+
+Intro: Nos équipes viennent de la recherche, de l’industrie et de la pratique. Elles partagent le goût des petites salles, des longues conversations et d’un travail qui se fabrique plutôt qu’il ne se décrit.
+
+----
+
+Cover: - 'file://b7lajesett2jcfbl'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Une autre vie universitaire","anchor":""},"id":"60420b18-ca17-42ff-a1de-b0943610e0bb","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>"},"id":"4fe30b70-5a2e-405a-bc59-bfb70adb8cff","isHidden":false,"type":"text"},{"content":{"title":"Les permanences sont ouvertes à tous","text":"<p>Les étudiants peuvent réserver un créneau avec n’importe quel enseignant, et pas seulement leur tuteur attitré. Les échanges entre départements sont encouragés.</p>","tone":"paper","link":"/contact"},"id":"7c65201b-a00c-4873-a699-0d9d83f90fb8","isHidden":false,"type":"callout"}]
+
+----
+
+Uuid: k29kibdjovmversv

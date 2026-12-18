@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Kulturwissenschaften
+
+----
+
+Caption: Kulturwissenschaften
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: c7aukddfjz5hzdlj
+
+----
+
+Template: image

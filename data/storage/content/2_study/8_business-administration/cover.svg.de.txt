@@ -1,0 +1,21 @@
+Alt: Cover des Studiengangs Betriebswirtschaftslehre
+
+----
+
+Caption: Betriebswirtschaftslehre
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: aa3zwjvqvfkcbnoh
+
+----
+
+Template: image

@@ -1,0 +1,46 @@
+Title: Candidatures
+
+----
+
+Subtitle: Un processus clair, avec une personne à l’autre bout.
+
+----
+
+Intro: Nous lisons chaque candidature dans son intégralité. Il n’existe pas de formule d’admission ni de test unique qui décide. Dites-nous ce que vous voulez apprendre et pourquoi.
+
+----
+
+Cover: - 'file://icl3j78nhewsweuc'
+
+----
+
+Deadlines:
+
+-
+  label: 'Candidature anticipée'
+  date: '2027-01-15'
+  note: 'Recommandé pour l’examen des bourses'
+-
+  label: 'Candidature principale'
+  date: '2027-03-31'
+  note: 'Toutes les formations de licence et de master'
+-
+  label: 'Dépôt du portfolio'
+  date: '2027-04-15'
+  note: 'Candidats en Médias numériques uniquement'
+-
+  label: 'Entretiens'
+  date: '2027-05-02'
+  note: 'Candidats sélectionnés'
+-
+  label: 'Lettres de décision'
+  date: '2027-06-01'
+  note: 'Offres envoyées par e-mail'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Ce que nous recherchons","anchor":""},"id":"08d9dc44-2a1a-4cc0-a3c8-96ab5719ebe0","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"fd3fc07b-89ea-4568-8ff8-86f1119290c4","isHidden":false,"type":"text"},{"content":{"image":["file://a7dgzxkzpaqn67wo"],"position":"right","title":"Rencontrons-nous à mi-chemin","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p><p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>","link":"/contact"},"id":"992b3526-c29d-48c8-8cd3-9c9c28595327","isHidden":false,"type":"imageText"},{"content":{"level":"h2","text":"Conditions d’admission","anchor":""},"id":"43782f01-2abd-4a39-964b-4696a6cf202f","isHidden":false,"type":"heading"},{"content":{"text":"<p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},"id":"228b3a01-52e8-4a5b-aa23-ebdaf7ca5b48","isHidden":false,"type":"text"},{"content":{"items":[{"title":"Candidats en licence","text":"<p>Un diplôme de fin d’études secondaires, une courte lettre de motivation et une lettre de recommandation.</p>"},{"title":"Candidats en master et doctorat","text":"<p>Une licence pertinente, un projet de recherche et deux lettres de recommandation.</p>"},{"title":"Langue anglaise","text":"<p>Preuve d’anglais au niveau CECRL C1 ou équivalent. Les candidats ayant étudié en anglais peuvent en être dispensés.</p>"},{"title":"Portfolio pour Médias numériques","text":"<p>Cinq à huit travaux accompagnés d’une courte note expliquant votre intention pour chacun.</p>"}]},"id":"44e7c1e1-3e3b-4f62-9c52-a06c001df2d8","isHidden":false,"type":"accordion"},{"content":{"level":"h2","text":"Frais et financement","anchor":""},"id":"0fdb1b5b-6c5d-42a3-add9-271a1e77a73e","isHidden":false,"type":"heading"},{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>"},"id":"3c1e22b2-3efb-4c40-bb35-0f015ea1f09a","isHidden":false,"type":"text"},{"content":{"title":"Bourses","text":"<p>Nous proposons des bourses fondées sur les besoins couvrant jusqu’à 100 % des frais de scolarité. Aucune candidature séparée n’est nécessaire : indiquez simplement votre intérêt dans la candidature principale.</p>","tone":"paper","link":""},"id":"9e2ff902-dc7d-4505-82e7-6b5a5c49cc32","isHidden":false,"type":"callout"}]
+
+----
+
+Uuid: q0vle0cskkblmei1

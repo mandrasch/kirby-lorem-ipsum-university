@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Biotechnologie
+
+----
+
+Caption: Biotechnologie
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: wuucj5iogyafujff
+
+----
+
+Template: image

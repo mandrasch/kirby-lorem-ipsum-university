@@ -1,0 +1,37 @@
+Title: Dr. Elias Weber
+
+----
+
+Role: Professor für Informatik
+
+----
+
+Department: - 'page://ggzcap0j42ldudbg'
+
+----
+
+Email: elias.weber@loremipsum.university
+
+----
+
+Phone: +49 30 1234 5611
+
+----
+
+Officehours: Mittwochs, 10:00–12:00 Uhr
+
+----
+
+Bio: <p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Forschung & Lehre","anchor":""},"id":"f70e597d-c0c1-46ef-b652-46a24570afbf","isHidden":false,"type":"heading"},{"content":{"text":"<p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"9feb47bb-7325-441d-9a47-4f8fee68345c","isHidden":false,"type":"text"},{"content":{"title":"Aktuelles Projekt","text":"<p>Eine Studie darüber, wie kleine Teams unter Unsicherheit Entscheidungen treffen, gefördert aus dem Forschungsfonds der Universität.</p>","tone":"paper","link":""},"id":"c25c71d0-1806-4314-a597-e5911e287a1b","isHidden":false,"type":"callout"}]
+
+----
+
+Portrait: - 'file://auk50rvtvkm7ewvc'
+
+----
+
+Uuid: o2rldy15sjgyratg

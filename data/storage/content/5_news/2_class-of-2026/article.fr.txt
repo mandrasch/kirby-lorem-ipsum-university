@@ -1,0 +1,29 @@
+Title: Un nombre record d’étudiants rejoint la promotion 2026
+
+----
+
+Date: 2026-10-02
+
+----
+
+Category: Communauté
+
+----
+
+Author: Sofia Lindgren
+
+----
+
+Intro: La promotion entrante de cette année est la plus nombreuse et la plus internationale de l’histoire de l’université.
+
+----
+
+Cover: - 'file://ynhsw4vizqqzvkw3'
+
+----
+
+Blocks: [{"content":{"text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},"id":"adc75a0d-a6a3-4bb9-9042-290d34df2f9d","isHidden":false,"type":"text"},{"content":{"image":["graduates.jpg"],"ratio":"16/9","caption":"La promotion 2026"},"id":"fa2d8fff-1257-414d-8368-4e70fc90ad11","isHidden":false,"type":"image"},{"content":{"level":"h2","text":"Une carte plus large","anchor":""},"id":"311279a5-db5a-41d8-8734-f0ee980ebcb7","isHidden":false,"type":"heading"},{"content":{"text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p><p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>"},"id":"772ac1aa-c16a-45cc-abc2-d6223e1b7134","isHidden":false,"type":"text"},{"content":{"items":[{"value":"1,240","label":"nouveaux étudiants"},{"value":"42","label":"pays représentés"},{"value":"58%","label":"étudiants de première génération"},{"value":"31%","label":"ont reçu une bourse"}]},"id":"a5c806b9-2e87-4615-b1a1-5588a5cb2c34","isHidden":false,"type":"stats"}]
+
+----
+
+Uuid: d7pdi3mzqaxjje3g

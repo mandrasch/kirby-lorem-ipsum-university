@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Histoire
+
+----
+
+Caption: Histoire
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: j6kcaqeikrc32eft
+
+----
+
+Template: image

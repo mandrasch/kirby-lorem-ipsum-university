@@ -1,0 +1,21 @@
+Alt: Laborwerkbank mit Mikroskop und Geräten
+
+----
+
+Caption: Das Mikroskopielabor
+
+----
+
+Credit: Trnava University
+
+----
+
+Crediturl: https://unsplash.com/photos/laboratory-workbench-with-microscope-and-equipment-_9xRHrMOjeg
+
+----
+
+Uuid: kq2nihl1agbsbfii
+
+----
+
+Template: image

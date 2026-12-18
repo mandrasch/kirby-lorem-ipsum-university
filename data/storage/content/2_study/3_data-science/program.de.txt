@@ -1,0 +1,63 @@
+Title: Data Science
+
+----
+
+Subtitle: Evidenz in bessere Entscheidungen verwandeln.
+
+----
+
+Intro: Ein Masterstudiengang für Menschen, die mit unordentlichen Daten, ehrlichen Modellen und Entscheidungen arbeiten wollen, die das echte Leben betreffen.
+
+----
+
+Cover: - 'file://nnkxuoiy8duh9cqk'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Warum dieser Studiengang","anchor":""},"id":"4719e54a-47d0-42c3-bed0-61b1c276df05","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"5cf8abb1-2203-4cc8-b213-17a4cd222521","isHidden":false,"type":"text"},{"content":{"image":["file://roqeqfknvnhg8khi"],"position":"right","title":"Durch Machen lernen","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p><p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>","link":"/contact"},"id":"c2b38587-d787-444d-8568-c7accbb810ad","isHidden":false,"type":"imageText"},{"content":{"level":"h2","text":"Studienplan","anchor":""},"id":"4488f5b7-8e89-4802-bb57-05c0ebc76639","isHidden":false,"type":"heading"},{"content":{"items":[{"title":"Semester 1 · Statistische Grundlagen","text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},{"title":"Semester 2 · Maschinelles Lernen in der Praxis","text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},{"title":"Semester 3 · Forschungspraktikum","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>"},{"title":"Semester 4 · Abschlussarbeit","text":"<p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>"}]},"id":"65130552-64f2-4f6d-8441-8948195b8dd6","isHidden":false,"type":"accordion"},{"content":{"text":"Ein Modell ist nur so gut wie die Frage, die es beantwortet. Wir verbringen genauso viel Zeit mit Fragen wie mit Code.","citation":"Dr. Nadia Rahman"},"id":"29b26fed-4be1-4eae-87ce-42dc088f06e6","isHidden":false,"type":"quote"},{"content":{"title":"Bereit für die Bewerbung?","text":"<p>Bewerbungen werden in der Reihenfolge ihres Eingangs geprüft. Frühzeitige Bewerbungen werden für Stipendien berücksichtigt.</p>","tone":"gold","link":"/admissions"},"id":"528891d9-22e9-465d-89ea-a7c8ac75cddc","isHidden":false,"type":"callout"}]
+
+----
+
+Degree: MSc
+
+----
+
+Duration: 4 Semester
+
+----
+
+Credits: 120 ECTS
+
+----
+
+Start: September
+
+----
+
+Mode: Vollzeit
+
+----
+
+Tuition: 1.750 € pro Semester
+
+----
+
+Applylink: /admissions
+
+----
+
+Leaddepartments:
+
+- 'page://ggzcap0j42ldudbg'
+- 'page://jd0xnyd0yyykcsyg'
+
+----
+
+Teachingteam:
+
+- 'page://mevm0zdp1khfhsqh'
+- 'page://o2rldy15sjgyratg'
+
+----
+
+Uuid: bqwdfnbkp438q486

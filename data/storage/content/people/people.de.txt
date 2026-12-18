@@ -1,0 +1,21 @@
+Title: Personen
+
+----
+
+Subtitle: Lehrende, die sich ihre eigenen Fragen noch stellen.
+
+----
+
+Intro: Unsere Menschen kommen aus Forschung, Industrie und Praxis. Gemeinsam ist ihnen die Vorliebe für kleine Räume, lange Gespräche und Arbeit, die eher gemacht als beschrieben wird.
+
+----
+
+Cover: - 'file://b7lajesett2jcfbl'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Ein anderes akademisches Leben","anchor":""},"id":"60420b18-ca17-42ff-a1de-b0943610e0bb","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>"},"id":"4fe30b70-5a2e-405a-bc59-bfb70adb8cff","isHidden":false,"type":"text"},{"content":{"title":"Sprechzeiten sind für alle offen","text":"<p>Studierende können einen Termin bei jeder Lehrperson buchen, nicht nur bei ihrer zugewiesenen Betreuung. Gespräche über Fachbereichsgrenzen hinweg werden gefördert.</p>","tone":"paper","link":"/contact"},"id":"7c65201b-a00c-4873-a699-0d9d83f90fb8","isHidden":false,"type":"callout"}]
+
+----
+
+Uuid: k29kibdjovmversv

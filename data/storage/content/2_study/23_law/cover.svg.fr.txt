@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Droit
+
+----
+
+Caption: Droit
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: pe7cezckkr5tnrwp
+
+----
+
+Template: image

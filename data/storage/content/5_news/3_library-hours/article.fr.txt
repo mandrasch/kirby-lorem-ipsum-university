@@ -1,0 +1,29 @@
+Title: La bibliothèque prolonge ses horaires pour le semestre d’automne
+
+----
+
+Date: 2026-09-14
+
+----
+
+Category: Campus
+
+----
+
+Author: Services de la bibliothèque
+
+----
+
+Intro: La salle de lecture restera ouverte jusqu’à minuit en semaine, après un essai réussi au printemps dernier.
+
+----
+
+Cover: - 'file://zxmlfj1j4dbz5hdl'
+
+----
+
+Blocks: [{"content":{"text":"<p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"4926fa93-3d30-4dae-a704-f745042fc510","isHidden":false,"type":"text"},{"content":{"image":["library-detail.jpg"],"ratio":"4/3","caption":"La galerie supérieure"},"id":"6c3474f0-70de-4973-9b4b-e33af6ef8c34","isHidden":false,"type":"image"},{"content":{"level":"h2","text":"Ce qui change","anchor":""},"id":"4b529350-745a-4053-a12a-6e37815b020b","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>"},"id":"ca6f1964-796e-41cb-9267-23bf8a0cd146","isHidden":false,"type":"text"},{"content":{"items":[{"title":"En semaine","text":"<p>08:00–24:00, avec présence du personnel jusqu’à 20:00.</p>"},{"title":"Le week-end","text":"<p>10:00–20:00, accès en libre-service avec la carte étudiante.</p>"},{"title":"Période d’examens","text":"<p>Accès 24 h/24 pour les étudiants inscrits pendant les deux dernières semaines du semestre.</p>"}]},"id":"5154865d-9338-496f-a86f-0c9094e6f6bc","isHidden":false,"type":"accordion"}]
+
+----
+
+Uuid: 2cldzgcjdmf3eosw

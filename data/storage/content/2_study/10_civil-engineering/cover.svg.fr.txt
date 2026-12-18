@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Génie civil
+
+----
+
+Caption: Génie civil
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: izrvxk2z9r72glpl
+
+----
+
+Template: image

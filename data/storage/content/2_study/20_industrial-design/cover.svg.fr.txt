@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Design industriel
+
+----
+
+Caption: Design industriel
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: qkpvdn8m8kiytw0b
+
+----
+
+Template: image

@@ -1,0 +1,21 @@
+Alt: Portrait de Dr. Alice Andersen
+
+----
+
+Caption: Professeur d’informatique
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: okpvxriiup57q7hk
+
+----
+
+Template: image

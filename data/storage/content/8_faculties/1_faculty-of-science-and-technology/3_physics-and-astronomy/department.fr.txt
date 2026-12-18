@@ -1,0 +1,9 @@
+Title: Département de physique et d’astronomie
+
+----
+
+Intro: Des particules fondamentales aux galaxies lointaines, enseigné par l’expérimentation, la modélisation et l’observation.
+
+----
+
+Uuid: kqbq3jerwwbseper

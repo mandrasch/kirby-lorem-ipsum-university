@@ -1,0 +1,9 @@
+Title: Fachbereich Chemie und Biochemie
+
+----
+
+Intro: Moleküle, Materialien und die chemischen Prozesse, die Leben und Industrie prägen.
+
+----
+
+Uuid: uk47j48upsse7o1f

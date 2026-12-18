@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Science des données
+
+----
+
+Caption: Science des données
+
+----
+
+Credit: ThisisEngineering
+
+----
+
+Crediturl: https://unsplash.com/photos/scientist-using-laptop-in-laboratory-8yS04veb1TQ
+
+----
+
+Uuid: nnkxuoiy8duh9cqk
+
+----
+
+Template: image

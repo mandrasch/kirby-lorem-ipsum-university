@@ -1,0 +1,63 @@
+Title: Science des données
+
+----
+
+Subtitle: Transformer les preuves en meilleures décisions.
+
+----
+
+Intro: Une formation de master pour celles et ceux qui veulent travailler avec des données désordonnées, des modèles honnêtes et des décisions qui affectent de vraies vies.
+
+----
+
+Cover: - 'file://nnkxuoiy8duh9cqk'
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Pourquoi cette formation","anchor":""},"id":"4719e54a-47d0-42c3-bed0-61b1c276df05","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"5cf8abb1-2203-4cc8-b213-17a4cd222521","isHidden":false,"type":"text"},{"content":{"image":["file://roqeqfknvnhg8khi"],"position":"right","title":"Apprendre en faisant","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p><p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>","link":"/contact"},"id":"c2b38587-d787-444d-8568-c7accbb810ad","isHidden":false,"type":"imageText"},{"content":{"level":"h2","text":"Programme des études","anchor":""},"id":"4488f5b7-8e89-4802-bb57-05c0ebc76639","isHidden":false,"type":"heading"},{"content":{"items":[{"title":"Semestre 1 · Fondements statistiques","text":"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum.</p>"},{"title":"Semestre 2 · Apprentissage automatique en pratique","text":"<p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},{"title":"Semestre 3 · Stage de recherche","text":"<p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>"},{"title":"Semestre 4 · Mémoire","text":"<p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p>"}]},"id":"65130552-64f2-4f6d-8441-8948195b8dd6","isHidden":false,"type":"accordion"},{"content":{"text":"Un modèle ne vaut que par la question à laquelle il répond. Nous consacrons autant de temps aux questions qu’au code.","citation":"Dr. Nadia Rahman"},"id":"29b26fed-4be1-4eae-87ce-42dc088f06e6","isHidden":false,"type":"quote"},{"content":{"title":"Prêt à candidater ?","text":"<p>Les candidatures sont examinées dans leur ordre d’arrivée. Les candidatures précoces sont prises en compte pour les bourses.</p>","tone":"gold","link":"/admissions"},"id":"528891d9-22e9-465d-89ea-a7c8ac75cddc","isHidden":false,"type":"callout"}]
+
+----
+
+Degree: MSc
+
+----
+
+Duration: 4 semestres
+
+----
+
+Credits: 120 ECTS
+
+----
+
+Start: Septembre
+
+----
+
+Mode: Temps plein
+
+----
+
+Tuition: 1 750 € par semestre
+
+----
+
+Applylink: /admissions
+
+----
+
+Leaddepartments:
+
+- 'page://ggzcap0j42ldudbg'
+- 'page://jd0xnyd0yyykcsyg'
+
+----
+
+Teachingteam:
+
+- 'page://mevm0zdp1khfhsqh'
+- 'page://o2rldy15sjgyratg'
+
+----
+
+Uuid: bqwdfnbkp438q486

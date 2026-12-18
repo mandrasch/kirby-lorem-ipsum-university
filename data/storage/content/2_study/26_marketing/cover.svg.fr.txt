@@ -1,0 +1,21 @@
+Alt: Couverture de la formation Marketing
+
+----
+
+Caption: Marketing
+
+----
+
+Credit: 
+
+----
+
+Crediturl: 
+
+----
+
+Uuid: zjbvdlqbxxiodcu9
+
+----
+
+Template: image
