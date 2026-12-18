@@ -1,5 +1,14 @@
 title: News
 
+options:
+  access:
+    news-editor: true
+    limited-editor: true
+  update:
+    limited-editor: false
+  changeTitle:
+    limited-editor: false
+
 fields:
   subtitle:
     extends: fields/subtitle

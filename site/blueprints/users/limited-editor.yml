@@ -1,0 +1,33 @@
+title: Very Limited Editor (Intern)
+description: Can create and edit news articles, but cannot publish, delete or access other pages (e.g. for interns).
+
+home: "{{ site.find('news').panel.url }}"
+
+permissions:
+  access:
+    users: false
+    system: false
+    languages: false
+    backups: false
+    retour: false
+  pages:
+    access: false
+    changeStatus: false
+    changeSlug: false
+    changeTemplate: false
+    delete: false
+    duplicate: false
+    move: false
+    sort: false
+  files:
+    changeTemplate: false
+    delete: false
+  site:
+    update: false
+    changeTitle: false
+    preview: false
+  users: false
+  user:
+    changeRole: false
+    delete: false
+  languages: false

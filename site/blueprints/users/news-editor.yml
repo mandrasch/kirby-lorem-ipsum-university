@@ -1,0 +1,31 @@
+title: News Editor
+description: Can create, edit and publish news articles, but not other pages, site settings or users.
+
+home: "{{ site.find('news').panel.url }}"
+
+permissions:
+  access:
+    users: false
+    system: false
+    languages: false
+    backups: false
+    retour: false
+  pages:
+    access: false
+    changeSlug: false
+    changeTemplate: false
+    delete: false
+    duplicate: false
+    move: false
+    sort: false
+  files:
+    changeTemplate: false
+  site:
+    update: false
+    changeTitle: false
+    preview: false
+  users: false
+  user:
+    changeRole: false
+    delete: false
+  languages: false

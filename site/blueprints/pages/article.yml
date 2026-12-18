@@ -1,5 +1,10 @@
 title: News Article
 
+options:
+  access:
+    news-editor: true
+    limited-editor: true
+
 status:
   draft:
     label: Draft
