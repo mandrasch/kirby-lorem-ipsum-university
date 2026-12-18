@@ -1,5 +1,4 @@
 <?php snippet('head') ?>
-<?php snippet('section-nav') ?>
 <?php snippet('breadcrumbs') ?>
 <?php snippet('page-hero', ['eyebrow' => 'Campus life']) ?>
 

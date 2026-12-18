@@ -36,9 +36,10 @@ fields:
     type: info
     text: |
       The selected pages are rendered automatically in the frontend menu,
-      in the order shown: the main navigation in the header and mobile menu,
-      the footer navigation in the footer. Subpages are not added to the
-      menu automatically.
+      in the order shown: the main navigation in the header (one level on
+      desktop) and mobile menu (with nested subpages), the footer navigation
+      in the footer. Listed subpages are shown as nested levels in the
+      mobile menu, not on desktop.
   navigation:
     type: pagepicker
     store: id

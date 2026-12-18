@@ -1,7 +1,4 @@
 <?php snippet('head') ?>
-<?php if ($page->parent()?->is('campus')): ?>
-  <?php snippet('section-nav') ?>
-<?php endif ?>
 <?php snippet('breadcrumbs') ?>
 <?php snippet('page-hero') ?>
 

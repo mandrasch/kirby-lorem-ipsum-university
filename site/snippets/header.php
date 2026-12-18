@@ -17,13 +17,12 @@ $navigation = $site->navigation()->toPages();
       </span>
     </a>
 
-    <nav class="hidden items-center gap-7 lg:flex" data-main-nav aria-label="Main navigation">
+    <nav class="hidden items-center gap-7 lg:flex" aria-label="Main navigation">
       <?php foreach ($navigation as $item): ?>
         <a
           href="<?= $item->url() ?>"
           class="text-sm font-medium transition-colors hover:text-gold-ink <?= $item->isOpen() ? 'text-gold-ink' : 'text-ink/75' ?>"
-          data-main-nav-item
-          <?= $item->isOpen() ? 'data-main-nav-active aria-current="page"' : '' ?>
+          <?= $item->isActive() ? 'aria-current="page"' : '' ?>
         >
           <?= $item->title() ?>
         </a>
@@ -38,25 +37,22 @@ $navigation = $site->navigation()->toPages();
       aria-controls="mobile-navigation"
       class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-line text-ink lg:hidden"
     >
-      <span class="sr-only">Toggle navigation</span>
-      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+      <span class="sr-only" data-nav-toggle-label>Open menu</span>
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true" data-nav-icon-open>
         <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+      </svg>
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true" data-nav-icon-close>
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6 6 18" />
       </svg>
     </button>
   </div>
 
-  <div id="mobile-navigation" data-nav-panel class="hidden border-t border-line bg-paper lg:hidden">
-    <nav class="container-page flex flex-col gap-1 py-5" aria-label="Mobile navigation">
-      <?php foreach ($navigation as $item): ?>
-        <a
-          href="<?= $item->url() ?>"
-          class="rounded-xl px-4 py-3 text-base font-medium hover:bg-paper-deep <?= $item->isOpen() ? 'bg-paper-deep text-forest' : 'text-ink/80' ?>"
-          <?= $item->isOpen() ? 'aria-current="page"' : '' ?>
-        >
-          <?= $item->title() ?>
-        </a>
-      <?php endforeach ?>
-      <a class="btn-primary mt-3" href="<?= $site->find('admissions')?->url() ?? $site->url() ?>">Apply now</a>
+  <div id="mobile-navigation" data-nav-panel class="max-h-[calc(100dvh-5rem)] overflow-y-auto overscroll-contain border-t border-line bg-paper lg:hidden">
+    <nav class="container-page py-5" aria-label="Mobile navigation">
+      <ul class="space-y-1">
+        <?php snippet('mobile-nav-items', ['items' => $navigation, 'level' => 1]) ?>
+      </ul>
+      <a class="btn-primary mt-4" href="<?= $site->find('admissions')?->url() ?? $site->url() ?>">Apply now</a>
     </nav>
   </div>
 </header>
