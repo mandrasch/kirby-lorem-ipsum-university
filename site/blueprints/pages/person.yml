@@ -16,8 +16,15 @@ fields:
     type: text
     label: Role
   department:
-    type: text
+    type: pagepicker
     label: Department
+    multiple: false
+    query: page("faculties")->children()->children()
+    help: Select the department this person is affiliated with.
+  unit:
+    type: text
+    label: Central unit
+    help: For staff in central administration who are not assigned to a department.
   email:
     type: email
     label: Email
@@ -54,6 +61,7 @@ tabs:
         fields:
           - role
           - department
+          - unit
           - email
           - phone
           - officeHours

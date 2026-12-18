@@ -1,0 +1,9 @@
+Title: Department of Social Sciences
+
+----
+
+Intro: Sociology, political science, anthropology, and the study of social change.
+
+----
+
+Uuid: wqpjlfob9af2zhbe

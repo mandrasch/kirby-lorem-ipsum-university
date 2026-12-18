@@ -51,10 +51,18 @@ fields:
     options:
       - url
       - custom
-  faculty:
+  leadDepartments:
     type: pagepicker
-    store: id
-    label: Teaching faculty
+    label: Lead departments
+    multiple: true
+    min: 1
+    query: page("faculties")->children()->children()
+    help: One or more departments responsible for leading this program.
+  teachingTeam:
+    type: pagepicker
+    label: Teaching team
+    query: page("people")->children()
+    help: People who teach in this program.
 
 tabs:
   content:
@@ -77,6 +85,7 @@ tabs:
           - mode
           - tuition
           - applyLink
-          - faculty
+          - leadDepartments
+          - teachingTeam
           - files
   seo: seo

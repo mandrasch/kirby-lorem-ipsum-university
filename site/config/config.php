@@ -23,6 +23,24 @@ $isProduction = $environment === 'production';
 
 $config = [
 	'debug' => !$isProduction,
+	// Keep old people-directory URLs working after moving /faculty to /people.
+	'routes' => [
+		[
+			'pattern' => 'faculty',
+			'action'  => function () {
+				$people = page('people');
+				return $people ? \Kirby\Http\Response::redirect($people->url(), 301) : null;
+			}
+		],
+		[
+			'pattern' => 'faculty/(:any)',
+			'action'  => function (string $slug) {
+				$people = page('people');
+				$person = $people?->find($slug);
+				return \Kirby\Http\Response::redirect($person?->url() ?? $people?->url() ?? '/', 301);
+			}
+		]
+	],
 	// Full static cache in production (getkirby/staticache).
 	// Keep this as the single `cache.pages` definition: a second one
 	// would replace this array and silently drop the root and ignore

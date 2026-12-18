@@ -1,6 +1,8 @@
 <?php
 /** @var \Kirby\Cms\Page $person */
 $portrait = $person->portrait()->toFiles()->first() ?? $person->images()->first();
+$department = $person->department()->toPages()->first();
+$affiliation = $department ? $department->title() : $person->unit();
 ?>
 <a class="card group" href="<?= $person->url() ?>">
   <?php if ($portrait): ?>
@@ -22,8 +24,8 @@ $portrait = $person->portrait()->toFiles()->first() ?? $person->images()->first(
     <?php if ($person->role()->isNotEmpty()): ?>
       <p class="mt-1 text-sm font-medium text-forest"><?= $person->role() ?></p>
     <?php endif ?>
-    <?php if ($person->department()->isNotEmpty()): ?>
-      <p class="mt-2 text-xs uppercase tracking-[0.14em] text-ink/70"><?= $person->department() ?></p>
+    <?php if ($affiliation->isNotEmpty()): ?>
+      <p class="mt-2 text-xs uppercase tracking-[0.14em] text-ink/70"><?= $affiliation ?></p>
     <?php endif ?>
   </div>
 </a>

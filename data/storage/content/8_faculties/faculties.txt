@@ -1,0 +1,13 @@
+Title: Faculties
+
+----
+
+Subtitle: Three faculties, one university.
+
+----
+
+Intro: Our faculties bring together departments across the sciences, humanities, and social sciences. Each faculty shapes its own research and teaching while sharing a commitment to small-group learning.
+
+----
+
+Uuid: d9xvympp8usx6inc

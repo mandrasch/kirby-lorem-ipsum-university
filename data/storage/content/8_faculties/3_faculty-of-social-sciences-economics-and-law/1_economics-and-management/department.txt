@@ -1,0 +1,9 @@
+Title: Department of Economics and Management
+
+----
+
+Intro: Markets, organisations, finance, and the management of firms and public institutions.
+
+----
+
+Uuid: nykapmtjp9lkg66s

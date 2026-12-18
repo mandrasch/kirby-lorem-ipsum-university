@@ -46,7 +46,10 @@ Applylink: /admissions
 
 ----
 
-Faculty: 
+Leaddepartments:
+
+- 'page://uk47j48upsse7o1f'
+- 'page://6ygprwdtr7vl6h9x'
 
 ----
 

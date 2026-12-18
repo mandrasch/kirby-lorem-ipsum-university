@@ -9,13 +9,13 @@
         <?php snippet('blocks', ['blocks' => $page->blocks()->toBlocks()]) ?>
       <?php endif ?>
 
-      <?php $faculty = $page->faculty()->toPages(); ?>
-      <?php if ($faculty->isNotEmpty()): ?>
+      <?php $teachingTeam = $page->teachingTeam()->toPages(); ?>
+      <?php if ($teachingTeam->isNotEmpty()): ?>
         <div class="mt-16">
           <p class="eyebrow">Teaching team</p>
           <h2 class="mt-3 font-serif text-3xl font-semibold text-ink">Who you will learn from</h2>
           <div class="mt-8 grid gap-6 sm:grid-cols-2">
-            <?php foreach ($faculty as $person): ?>
+            <?php foreach ($teachingTeam as $person): ?>
               <?php snippet('card-person', ['person' => $person]) ?>
             <?php endforeach ?>
           </div>
@@ -43,6 +43,23 @@
             <?php endif ?>
           <?php endforeach ?>
         </dl>
+
+        <?php $leadDepartments = $page->leadDepartments()->toPages(); ?>
+        <?php if ($leadDepartments->isNotEmpty()): ?>
+          <div class="mt-6 border-t border-line pt-5">
+            <p class="eyebrow">Led by</p>
+            <ul class="mt-3 space-y-3 text-sm">
+              <?php foreach ($leadDepartments as $department): ?>
+                <li>
+                  <a class="font-medium text-forest underline decoration-line underline-offset-4 hover:decoration-forest" href="<?= $department->url() ?>"><?= $department->title() ?></a>
+                  <?php if ($department->parent()?->template()->name() === 'faculty'): ?>
+                    <span class="mt-0.5 block text-xs text-ink/60"><?= $department->parent()->title() ?></span>
+                  <?php endif ?>
+                </li>
+              <?php endforeach ?>
+            </ul>
+          </div>
+        <?php endif ?>
 
         <?php if ($page->applyLink()->isNotEmpty()): ?>
           <a class="btn-primary mt-6 w-full" href="<?= $page->applyLink()->toUrl() ?>">Apply for this program</a>

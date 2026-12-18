@@ -1,0 +1,9 @@
+Title: Department of Physics and Astronomy
+
+----
+
+Intro: From fundamental particles to distant galaxies, taught through experiments, models, and observation.
+
+----
+
+Uuid: kqbq3jerwwbseper

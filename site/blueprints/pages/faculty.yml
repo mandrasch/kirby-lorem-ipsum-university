@@ -12,33 +12,21 @@ fields:
   files:
     extends: fields/files
 
-  drafts:
-    extends: fields/people
-    label: Drafts
-    status: draft
-  review:
-    extends: fields/people
-    label: In Review
-    status: unlisted
-  published:
-    extends: fields/people
-    label: Published
-    status: listed
+  departments:
+    type: pagelist
+    label: Departments
+    blueprints: department
+    create: department
+    sortBy: num asc
+    search: true
+    limit: 20
 
 tabs:
-  people:
-    label: People
-    icon: edit-line
-    columns:
-      sidebar:
-        width: 1/3
-        fields:
-          - drafts
-          - review
-      main:
-        width: 2/3
-        fields:
-          - published
+  departments:
+    label: Departments
+    icon: layers
+    fields:
+      - departments
   content:
     label: Content
     icon: paragraph
