@@ -1,0 +1,37 @@
+Title: Tomás Ferreira
+
+----
+
+Role: Lecturer in Design
+
+----
+
+Department: - 'page://6ryyqnwgbdovyamg'
+
+----
+
+Email: tomas.ferreira@loremipsum.university
+
+----
+
+Phone: +49 30 1234 5622
+
+----
+
+Officehours: Tuesdays, 10:00–12:00
+
+----
+
+Bio: <p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p><p>Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Nullam quis risus eget urna mollis ornare vel eu leo. Etiam porta sem malesuada magna mollis euismod.</p>
+
+----
+
+Blocks: [{"content":{"level":"h2","text":"Research & teaching","anchor":""},"id":"f50ca5a6-990d-43ab-82e7-6ae8cd0e1acd","isHidden":false,"type":"heading"},{"content":{"text":"<p>Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus.</p><p>Donec ullamcorper nulla non metus auctor fringilla. Maecenas faucibus mollis interdum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur.</p>"},"id":"a2e41b00-3f6e-4b19-844b-58905f81375b","isHidden":false,"type":"text"},{"content":{"title":"Current project","text":"<p>A study of how small teams make decisions under uncertainty, supported by the university research fund.</p>","tone":"paper","link":""},"id":"27aa2af4-cc2c-47aa-96e5-d290df77895d","isHidden":false,"type":"callout"}]
+
+----
+
+Portrait: - 'file://nvm3892vmy1ygyax'
+
+----
+
+Uuid: nrpjtktjfukju6tx

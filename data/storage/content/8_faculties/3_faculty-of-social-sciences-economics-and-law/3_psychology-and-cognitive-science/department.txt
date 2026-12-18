@@ -1,0 +1,9 @@
+Title: Department of Psychology and Cognitive Science
+
+----
+
+Intro: Mind, behaviour, learning, and the cognitive systems that connect people and machines.
+
+----
+
+Uuid: mii1agvgjkal0hsp

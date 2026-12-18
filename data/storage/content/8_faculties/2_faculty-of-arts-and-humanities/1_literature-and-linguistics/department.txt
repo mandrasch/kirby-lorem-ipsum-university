@@ -1,0 +1,9 @@
+Title: Department of Literature and Linguistics
+
+----
+
+Intro: Literary studies, comparative literature, and the science of language.
+
+----
+
+Uuid: 8sqjwx3zewq7yvoe

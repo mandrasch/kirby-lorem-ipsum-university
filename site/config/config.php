@@ -23,6 +23,32 @@ $isProduction = $environment === 'production';
 
 $config = [
 	'debug' => !$isProduction,
+	// /people is only a hidden container for profiles. Keep old /faculty URLs
+	// working: the directory goes home, individual profiles keep their slug.
+	'routes' => [
+		[
+			'pattern' => 'people',
+			'action'  => function () {
+				$home = page('home');
+				return \Kirby\Http\Response::redirect($home?->url() ?? '/', 302);
+			}
+		],
+		[
+			'pattern' => 'faculty',
+			'action'  => function () {
+				$home = page('home');
+				return \Kirby\Http\Response::redirect($home?->url() ?? '/', 301);
+			}
+		],
+		[
+			'pattern' => 'faculty/(:any)',
+			'action'  => function (string $slug) {
+				$person = page('people')?->find($slug);
+				$home = page('home');
+				return \Kirby\Http\Response::redirect($person?->url() ?? $home?->url() ?? '/', 301);
+			}
+		]
+	],
 	// Full static cache in production (getkirby/staticache).
 	// Keep this as the single `cache.pages` definition: a second one
 	// would replace this array and silently drop the root and ignore

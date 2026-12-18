@@ -1,0 +1,9 @@
+Title: Department of Mathematics and Statistics
+
+----
+
+Intro: Pure and applied mathematics, statistical reasoning, and the tools that turn evidence into decisions.
+
+----
+
+Uuid: jd0xnyd0yyykcsyg

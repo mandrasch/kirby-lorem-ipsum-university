@@ -1,15 +1,48 @@
 <?php snippet('head') ?>
 <?php snippet('breadcrumbs') ?>
-<?php snippet('page-hero', ['eyebrow' => 'People']) ?>
+<?php snippet('page-hero', ['eyebrow' => 'Faculty']) ?>
 
 <section class="container-page py-14 lg:py-16">
-  <?php $people = $page->children()->listed(); ?>
+  <?php $departments = $page->children()->listed(); ?>
 
-  <?php if ($people->isNotEmpty()): ?>
-    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-      <?php foreach ($people as $person): ?>
-        <?php snippet('card-person', ['person' => $person]) ?>
+  <?php if ($departments->isNotEmpty()): ?>
+    <div class="flex flex-wrap items-end justify-between gap-6">
+      <div>
+        <p class="eyebrow">Structure</p>
+        <h2 class="mt-3 font-serif text-4xl font-semibold leading-tight text-ink">Departments</h2>
+      </div>
+    </div>
+
+    <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <?php foreach ($departments as $department): ?>
+        <?php snippet('card-page', ['item' => $department]) ?>
       <?php endforeach ?>
+    </div>
+  <?php endif ?>
+
+  <?php
+  $programs = $site->find('study')?->children()->listed()->filter(
+    fn ($program) => $program->leadDepartments()->toPages()->filter(
+      fn ($department) => $department->parent()?->id() === $page->id()
+    )->isNotEmpty()
+  );
+  ?>
+
+  <?php if ($programs?->isNotEmpty()): ?>
+    <div class="mt-16">
+      <div class="flex flex-wrap items-end justify-between gap-6">
+        <div>
+          <p class="eyebrow">Study</p>
+          <h2 class="mt-3 font-serif text-4xl font-semibold leading-tight text-ink">Programs led in this faculty</h2>
+        </div>
+        <a class="link-arrow text-sm font-semibold text-forest" href="<?= $site->find('study')?->url() ?? $site->url() ?>">All study programs</a>
+      </div>
+
+      <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <?php foreach ($programs as $program): ?>
+          <?php snippet('card-program', ['program' => $program]) ?>
+        <?php endforeach ?>
+      </div>
     </div>
   <?php endif ?>
 

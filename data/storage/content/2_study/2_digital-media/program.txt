@@ -46,11 +46,18 @@ Applylink: /admissions
 
 ----
 
-Faculty:
+Leaddepartments:
 
-- faculty/jonas-feld
-- faculty/tomas-ferreira
-- faculty/clara-voss
+- 'page://ctg5m40fytolj93p'
+- 'page://ggzcap0j42ldudbg'
+
+----
+
+Teachingteam:
+
+- 'page://scve1oyxaaoclzjt'
+- 'page://nrpjtktjfukju6tx'
+- 'page://0mdc8o1q48osgnql'
 
 ----
 

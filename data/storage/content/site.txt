@@ -14,25 +14,24 @@ Tagline: A small university for large questions.
 
 ----
 
-Description: Lorem Ipsum University is a fictional, content-heavy demo site for Kirby CMS v6. It spans four study programs, a faculty directory, campus life, news, and admissions.
+Description: Lorem Ipsum University is a fictional, content-heavy demo site for Kirby CMS v6. It spans study programs, faculties and departments, people, campus life, news, and admissions.
 
 ----
 
 Navigation:
 
 - study
-- faculty
+- faculties
 - campus
 - news
 - admissions
-- contact
 
 ----
 
 Footernavigation:
 
 - study
-- faculty
+- faculties
 - news
 - contact
 

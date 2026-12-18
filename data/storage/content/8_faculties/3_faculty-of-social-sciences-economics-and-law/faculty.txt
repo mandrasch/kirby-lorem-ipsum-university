@@ -1,0 +1,13 @@
+Title: Faculty of Social Sciences, Economics and Law
+
+----
+
+Subtitle: How societies organise work, institutions, and public life.
+
+----
+
+Intro: Research and teaching on economies, governance, law, and social behaviour. Our programs connect theory with data, policy, and practice.
+
+----
+
+Uuid: fzhitpcou5rcnhaw

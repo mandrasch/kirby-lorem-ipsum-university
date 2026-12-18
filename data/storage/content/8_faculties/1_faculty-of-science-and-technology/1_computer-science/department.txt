@@ -1,0 +1,9 @@
+Title: Department of Computer Science
+
+----
+
+Intro: Software, systems, data, and the craft of making computers useful to people.
+
+----
+
+Uuid: ggzcap0j42ldudbg

@@ -1,0 +1,13 @@
+Title: Faculty of Science and Technology
+
+----
+
+Subtitle: Questions become experiments, models, and working systems.
+
+----
+
+Intro: Research and teaching across computing, mathematics, natural sciences, and engineering — with labs, studios, and projects that connect theory to practice.
+
+----
+
+Uuid: iblin0nvgu6hixvm

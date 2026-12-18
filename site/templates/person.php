@@ -15,7 +15,20 @@
       <?php endif ?>
     </div>
     <div class="max-w-2xl">
-      <p class="eyebrow"><?= $page->department()->or('Faculty') ?></p>
+      <?php
+      $department = $page->department()->toPages()->first();
+      $faculty = $department?->parent();
+      ?>
+      <?php if ($department): ?>
+        <p class="eyebrow">
+          <?php if ($faculty?->template()->name() === 'faculty'): ?>
+            <?= $faculty->title() ?> ·
+          <?php endif ?>
+          <a class="hover:text-forest" href="<?= $department->url() ?>"><?= $department->title() ?></a>
+        </p>
+      <?php elseif ($page->unit()->isNotEmpty()): ?>
+        <p class="eyebrow"><?= $page->unit() ?></p>
+      <?php endif ?>
       <h1 class="mt-3 font-serif text-5xl font-semibold leading-tight text-ink"><?= $page->title() ?></h1>
       <?php if ($page->role()->isNotEmpty()): ?>
         <p class="mt-3 font-serif text-2xl text-forest"><?= $page->role() ?></p>
@@ -49,7 +62,8 @@
 <?php endif ?>
 
 <section class="container-page pb-8">
-  <a class="link-arrow text-sm font-semibold text-forest" href="<?= $page->parent()?->url() ?? $site->url() ?>">Back to <?= $page->parent()?->title() ?? 'home' ?></a>
+  <?php $backPage = $department ?? $site->find('faculties'); ?>
+  <a class="link-arrow text-sm font-semibold text-forest" href="<?= $backPage?->url() ?? $site->url() ?>">Back to <?= $backPage?->title() ?? 'home' ?></a>
 </section>
 
 <?php snippet('footer') ?>

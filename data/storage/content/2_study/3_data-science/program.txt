@@ -46,10 +46,17 @@ Applylink: /admissions
 
 ----
 
-Faculty:
+Leaddepartments:
 
-- faculty/nadia-rahman
-- faculty/elias-weber
+- 'page://ggzcap0j42ldudbg'
+- 'page://jd0xnyd0yyykcsyg'
+
+----
+
+Teachingteam:
+
+- 'page://mevm0zdp1khfhsqh'
+- 'page://o2rldy15sjgyratg'
 
 ----
 

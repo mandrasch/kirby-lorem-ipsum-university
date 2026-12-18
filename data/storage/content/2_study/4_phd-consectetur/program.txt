@@ -46,11 +46,15 @@ Applylink: /admissions
 
 ----
 
-Faculty:
+Leaddepartments: - 'page://l4gopmmgqave7jpm'
 
-- faculty/clara-voss
-- faculty/jonas-feld
-- faculty/nadia-rahman
+----
+
+Teachingteam:
+
+- 'page://0mdc8o1q48osgnql'
+- 'page://scve1oyxaaoclzjt'
+- 'page://mevm0zdp1khfhsqh'
 
 ----
 

@@ -37,6 +37,30 @@ If the native binding error appears, restore the container packages:
 ddev exec rm -rf node_modules && ddev npm ci
 ```
 
+## Git worktrees with DDEV
+
+Use `git worktree` when working on multiple branches at the same time. Each
+worktree runs as its own DDEV project, named after its directory, with its own
+URL (for example `https://kirby-lorem-ipsum-university-feature.ddev.site`).
+
+- Do NOT add a fixed `name:` to `.ddev/config.yaml`; DDEV derives a unique
+  project name and hostname for each worktree from its directory name.
+- Install dependencies inside each worktree's DDEV project. Do NOT symlink
+  `vendor/`, `node_modules/` or `site/plugins/` between worktrees.
+
+  ```bash
+  git worktree add ../kirby-lorem-ipsum-university-feature -b feat/feature origin/main
+  cd ../kirby-lorem-ipsum-university-feature
+  ddev start
+  ddev composer install
+  ddev npm ci
+  ddev npm run build
+  ```
+
+- Each worktree serves its own `data/storage/content/`, so content changes in
+  one worktree do not affect another.
+- Stop a worktree's DDEV project with `ddev stop` from inside that worktree.
+
 ## Blueprints — required
 
 All Panel configuration MUST use the Kirby 6 blueprint model described in
