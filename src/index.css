@@ -135,6 +135,45 @@
   .field-input {
     @apply w-full rounded-xl border border-line bg-cream px-4 py-3 text-base text-ink placeholder:text-ink/60 focus:border-forest focus:outline-none focus:ring-2 focus:ring-gold/40;
   }
+
+  [data-mobile-nav-toggle][aria-expanded="true"] [data-mobile-nav-icon] {
+    transform: rotate(180deg);
+  }
+
+  [data-nav-toggle][aria-expanded="false"] [data-nav-icon-close],
+  [data-nav-toggle][aria-expanded="true"] [data-nav-icon-open] {
+    display: none;
+  }
+}
+
+/* Progressive enhancement for the mobile navigation: without JavaScript,
+   the panel and all nested levels stay visible and usable. */
+html:not(.js) [data-nav-toggle],
+html:not(.js) [data-mobile-nav-toggle] {
+  display: none;
+}
+
+@media (max-width: 63.999rem) {
+  html:not(.js) header {
+    position: static;
+  }
+
+  html:not(.js) [data-nav-panel] {
+    max-height: none;
+    overflow: visible;
+  }
+}
+
+.js [data-nav-panel]:not([data-nav-open]) {
+  display: none;
+}
+
+.js [data-mobile-nav-submenu] {
+  display: none;
+}
+
+.js [data-mobile-nav-submenu][data-mobile-nav-open] {
+  display: block;
 }
 
 @layer utilities {

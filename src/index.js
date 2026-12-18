@@ -4,63 +4,85 @@ const navToggle = document.querySelector('[data-nav-toggle]')
 const navPanel = document.querySelector('[data-nav-panel]')
 
 if (navToggle && navPanel) {
+  const toggleLabel = navToggle.querySelector('[data-nav-toggle-label]')
+  const desktopQuery = window.matchMedia('(min-width: 1024px)')
+  const submenuToggles = Array.from(navPanel.querySelectorAll('[data-mobile-nav-toggle]'))
+
   const setOpen = (open) => {
     navToggle.setAttribute('aria-expanded', String(open))
-    navPanel.classList.toggle('hidden', !open)
+    navPanel.toggleAttribute('data-nav-open', open)
     document.documentElement.classList.toggle('overflow-hidden', open)
+
+    if (toggleLabel) {
+      toggleLabel.textContent = open ? 'Close menu' : 'Open menu'
+    }
+  }
+
+  const setSubmenuOpen = (toggle, open) => {
+    const submenu = document.getElementById(toggle.getAttribute('aria-controls'))
+
+    if (!submenu) return
+
+    toggle.setAttribute('aria-expanded', String(open))
+    submenu.toggleAttribute('data-mobile-nav-open', open)
   }
 
   navToggle.addEventListener('click', () => {
     setOpen(navToggle.getAttribute('aria-expanded') !== 'true')
   })
 
-  navPanel.querySelectorAll('a').forEach((link) => {
-    link.addEventListener('click', () => setOpen(false))
+  submenuToggles.forEach((toggle) => {
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true'
+      setSubmenuOpen(toggle, !expanded)
+    })
+  })
+
+  desktopQuery.addEventListener('change', (event) => {
+    if (event.matches && navToggle.getAttribute('aria-expanded') === 'true') {
+      setOpen(false)
+    }
   })
 
   document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape') setOpen(false)
+    if (event.key !== 'Escape') return
+
+    const target = event.target instanceof Element ? event.target : null
+
+    if (target) {
+      const activeDisclosure = target.closest('[data-mobile-nav-toggle]')
+
+      if (activeDisclosure && activeDisclosure.getAttribute('aria-expanded') === 'true') {
+        setSubmenuOpen(activeDisclosure, false)
+        activeDisclosure.focus()
+        event.preventDefault()
+        return
+      }
+
+      const openSubmenu = target.closest('[data-mobile-nav-submenu]')
+
+      if (openSubmenu) {
+        const parentToggle = submenuToggles.find(
+          (toggle) => toggle.getAttribute('aria-controls') === openSubmenu.id
+        )
+
+        if (parentToggle && parentToggle.getAttribute('aria-expanded') === 'true') {
+          setSubmenuOpen(parentToggle, false)
+          parentToggle.focus()
+          event.preventDefault()
+          return
+        }
+      }
+    }
+
+    if (navToggle.getAttribute('aria-expanded') === 'true') {
+      setOpen(false)
+      navToggle.focus()
+      event.preventDefault()
+    }
   })
 }
 
 document.querySelectorAll('[data-year]').forEach((node) => {
   node.textContent = new Date().getFullYear()
 })
-
-const sectionNavList = document.querySelector('[data-section-nav-list]')
-const mainNav = document.querySelector('[data-main-nav]')
-const mainNavActive = document.querySelector('[data-main-nav] [data-main-nav-active]')
-
-const alignSectionNav = () => {
-  if (!sectionNavList) return
-
-  sectionNavList.style.transform = ''
-
-  if (!mainNav || !mainNavActive || window.innerWidth < 1024) return
-
-  const listRect = sectionNavList.getBoundingClientRect()
-  const activeRect = mainNavActive.getBoundingClientRect()
-  const container = sectionNavList.closest('nav')
-  const containerRect = container.getBoundingClientRect()
-  const containerStyle = getComputedStyle(container)
-  const paddingLeft = parseFloat(containerStyle.paddingLeft)
-  const paddingRight = parseFloat(containerStyle.paddingRight)
-  const minLeft = containerRect.left + paddingLeft
-  const maxLeft = containerRect.right - paddingRight - listRect.width
-
-  // Let the list scroll naturally if it cannot fit within the container.
-  if (listRect.width > maxLeft - minLeft) return
-
-  const activeCenter = activeRect.left + activeRect.width / 2
-  let delta = activeCenter - (listRect.left + listRect.width / 2)
-
-  delta = Math.max(delta, minLeft - listRect.left)
-  delta = Math.min(delta, maxLeft - listRect.left)
-
-  sectionNavList.style.transform = `translateX(${delta}px)`
-}
-
-alignSectionNav()
-window.addEventListener('resize', alignSectionNav)
-document.fonts?.ready.then(alignSectionNav)
-
