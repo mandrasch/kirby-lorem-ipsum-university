@@ -22,6 +22,11 @@ binaries, so dependencies MUST be installed for linux/arm64, not macOS.
 
 - Run npm only inside DDEV: `ddev npm install`, `ddev npm ci`,
   `ddev npm run dev`, `ddev npm run build`.
+- For frontend-related tasks, ALWAYS check whether the Vite dev server is
+  running (`ddev npm run dev`). If it is not running, start it before checking
+  the browser preview — otherwise the user does not see the latest styles and
+  markup in the browser preview. Do not rely on `ddev npm run build` alone for
+  the preview.
 - Never run `npm install`, `npm run dev`, `npm run build` or `npm run preview`
   on the host. It replaces the linux-arm64 native packages with darwin-arm64
   ones and breaks the container with "Cannot find native binding".
