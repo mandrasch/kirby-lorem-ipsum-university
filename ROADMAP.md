@@ -57,3 +57,4 @@ PageSpeed Insights (desktop) for <https://kirby-lorem-ipsum-university.mandrasch
 
 - [ ] Run critical reviews for this repo, check for best practice
 - [ ] Accessibility check — keyboard navigation, focus states, color contrast, ARIA labels, and Lighthouse across all templates.
+- [ ] Evaluate [Sa11y](https://sa11y.netlify.app/), a customizable open-source accessibility quality assurance tool that highlights content issues in the page with fix hints, for author-facing accessibility checks (found via the [Medienboard Berlin-Brandenburg](https://madewith.getkirby.com/cases/medienboard-berlin-brandenburg) Kirby case study).
