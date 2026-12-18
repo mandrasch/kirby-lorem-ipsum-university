@@ -3,26 +3,30 @@
 <?php snippet('page-hero', ['eyebrow' => t('news.eyebrow')]) ?>
 
 <section class="container-page py-14 lg:py-16">
-  <form role="search" method="get" action="<?= $page->url() ?>" class="mb-10 flex max-w-3xl flex-col gap-3 sm:flex-row sm:items-end">
-    <div class="flex-1">
-      <label for="news-search" class="field-label"><?= esc(t('news.search.label')) ?></label>
-      <input
-        id="news-search"
-        class="field-input"
-        type="search"
-        name="q"
-        value="<?= esc($query) ?>"
-        placeholder="<?= esc(t('news.search.placeholder')) ?>"
-        autocomplete="off"
-      >
-    </div>
-    <div class="flex flex-wrap gap-3">
-      <button class="btn-primary" type="submit"><?= esc(t('news.search.submit')) ?></button>
-      <?php if ($isSearch): ?>
-        <a class="btn-secondary" href="<?= $page->url() ?>"><?= esc(t('news.search.reset')) ?></a>
-      <?php endif ?>
-    </div>
-  </form>
+  <div class="mb-12">
+    <form role="search" method="get" action="<?= $page->url() ?>" class="rounded-2xl border border-line bg-cream p-5 sm:p-6">
+      <div class="flex flex-col gap-4 md:flex-row md:items-end">
+        <div class="min-w-0 flex-1">
+          <label for="news-search" class="field-label"><?= esc(t('news.search.label')) ?></label>
+          <input
+            id="news-search"
+            class="field-input"
+            type="search"
+            name="q"
+            value="<?= esc($query) ?>"
+            placeholder="<?= esc(t('news.search.placeholder')) ?>"
+            autocomplete="off"
+          >
+        </div>
+        <div class="flex flex-col gap-3 sm:flex-row">
+          <button class="btn-primary w-full sm:w-auto" type="submit"><?= esc(t('news.search.submit')) ?></button>
+          <?php if ($isSearch): ?>
+            <a class="btn-secondary w-full sm:w-auto" href="<?= $page->url() ?>"><?= esc(t('news.search.reset')) ?></a>
+          <?php endif ?>
+        </div>
+      </div>
+    </form>
+  </div>
 
   <?php if ($isSearch): ?>
     <?php if ($tooShort): ?>
