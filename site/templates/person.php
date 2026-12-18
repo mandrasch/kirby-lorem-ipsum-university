@@ -1,5 +1,4 @@
 <?php snippet('head') ?>
-<?php snippet('breadcrumbs') ?>
 
 <?php $portrait = $page->portrait()->toFiles()->first() ?? $page->images()->first(); ?>
 <section class="border-b border-line/70 bg-paper-deep/55">
@@ -52,6 +51,8 @@
     </div>
   </div>
 </section>
+
+<?php snippet('breadcrumbs') ?>
 
 <?php if ($page->blocks()->toBlocks()->isNotEmpty()): ?>
   <section class="container-page py-14">

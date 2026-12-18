@@ -1,5 +1,4 @@
 <?php snippet('head') ?>
-<?php snippet('breadcrumbs') ?>
 
 <article>
   <header class="border-b border-line/70 bg-paper-deep/55">
@@ -27,6 +26,8 @@
       </div>
     </div>
   </header>
+
+  <?php snippet('breadcrumbs') ?>
 
   <?php if ($cover = $page->cover()->toFiles()->first()): ?>
     <div class="container-page mt-10">

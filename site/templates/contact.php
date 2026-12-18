@@ -1,6 +1,6 @@
 <?php snippet('head') ?>
-<?php snippet('breadcrumbs') ?>
 <?php snippet('page-hero', ['eyebrow' => t('contact.eyebrow')]) ?>
+<?php snippet('breadcrumbs') ?>
 
 <section class="container-page py-14 lg:py-16">
   <div class="grid gap-12 lg:grid-cols-[20rem_minmax(0,1fr)] lg:gap-16">
