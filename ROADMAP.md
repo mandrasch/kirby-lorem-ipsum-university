@@ -9,6 +9,10 @@
 - [ ] Check out features added to https://github.com/mandrasch/kirby-ddev-vite-starter, see what we need to implement here (responsive images) size
 - [x] Internationalization with more than two languages (English, German and French)
 - [ ] Evaluate [Content Translator](https://kirby.tools/content-translator) ([plugin directory](https://plugins.getkirby.com/johannschopplich/content-translator)) for i18n: one-click page translation with DeepL or AI (Kirby Copilot), nested blocks included, translation coverage view and PHP API. An [AI provider](https://kirby.tools/docs/content-translator/providers/ai-translation) via Kirby Copilot is enough — no DeepL needed, if both plugins work together. Both are paid plugins with separate licenses.
+- [x] **Search for news (high priority):** server-rendered full-text search on `/news?q=...` (title, intro, category, author and plain text from visible blocks), localized, paginated and accessible. `/news` stays statically cached; `public/.htaccess` bypasses Staticache only for news requests with `q`, and Kirby does not cache search responses. Search result URLs are `noindex`, inputs are validated/bounded, and per-query result caching was intentionally left out to avoid cache flooding and invalidation complexity.
+- [ ] **Search and filter interface with multiple filters:** evaluate a search and filter interface with several filters, e.g. for a projects directory or an events calendar with different filters.
+- [ ] **2-click solution for videos and maps (low priority):** load embeds such as YouTube, Vimeo or Google Maps only after a user click.
+- [ ] **Cookie banner evaluation (medium priority):** evaluate whether a cookie banner is needed, e.g. for a tracking script, and which options fit the site and Staticache.
 
 ## Navigation
 
