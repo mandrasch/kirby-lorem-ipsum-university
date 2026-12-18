@@ -8,6 +8,7 @@
 
 - [ ] Check out features added to https://github.com/mandrasch/kirby-ddev-vite-starter, see what we need to implement here (responsive images) size
 - [ ] Internationalization --> test more than two languages
+- [ ] Evaluate [Content Translator](https://kirby.tools/content-translator) ([plugin directory](https://plugins.getkirby.com/johannschopplich/content-translator)) for i18n: one-click page translation with DeepL or AI (Kirby Copilot), nested blocks included, translation coverage view and PHP API. Paid plugin.
 
 ## Navigation
 
