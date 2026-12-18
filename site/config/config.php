@@ -89,7 +89,9 @@ $config = [
 	// `compression` writes .gz copies that Apache serves directly.
 	// The error page stays dynamic so 404 responses keep their status and
 	// the contact page stays dynamic because its form uses a per-session
-	// CSRF token. Kirby flushes the cache when content changes in the Panel.
+	// CSRF token. News search requests (?q=) bypass Staticache for /news in
+	// public/.htaccess; Kirby also skips caching requests with query data.
+	// Kirby flushes the cache when content changes in the Panel.
 	'cache' => [
 		'pages' => [
 			'active'      => $isProduction,

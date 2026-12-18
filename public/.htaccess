@@ -31,8 +31,18 @@ RewriteEngine on
 # serve staticache pages (see site/config/config.php) before Kirby boots.
 # Files live in public/__staticache and mirror the URL structure.
 # Skip preview requests (_token) and non-GET/HEAD requests. Query strings
-# other than the preview token are allowed: the cached page is the same.
+# other than the preview token are allowed: the cached page is the same,
+# except for news search requests, which are marked below to bypass the cache.
+# Mark news search requests (?q= on /news, including language prefixes) so
+# they reach Kirby and render query-specific results instead of the cached
+# news overview. All other pages keep using Staticache.
 RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteCond %{REQUEST_URI} ^/(?:[a-z]{2,3}(?:-[a-z0-9]+)?/)?news/?$ [NC]
+RewriteCond %{QUERY_STRING} (^|&)(q|%71)= [NC]
+RewriteRule ^ - [E=STATICCACHE_BYPASS:1]
+
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteCond %{ENV:STATICCACHE_BYPASS} !^1$
 RewriteCond %{QUERY_STRING} !(^|&)_token= [NC]
 RewriteCond %{HTTP:Accept-Encoding} (^|,)\s*gzip(\s*;\s*q=[0-9.]+)?\s*(,|$) [NC]
 RewriteCond %{HTTP:Accept-Encoding} !(^|,)\s*gzip\s*;\s*q=0(?:\.0+)?\s*(,|$) [NC]
@@ -40,12 +50,14 @@ RewriteCond %{DOCUMENT_ROOT}/__staticache%{REQUEST_URI}/index.html.gz -f
 RewriteRule ^ __staticache%{REQUEST_URI}/index.html.gz [END,E=no-gzip:1]
 
 RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteCond %{ENV:STATICCACHE_BYPASS} !^1$
 RewriteCond %{QUERY_STRING} !(^|&)_token= [NC]
 RewriteCond %{DOCUMENT_ROOT}/__staticache%{REQUEST_URI}/index.html -f
 RewriteRule ^ __staticache%{REQUEST_URI}/index.html [END]
 
 # serve cached content representations (json, xml, …)
 RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteCond %{ENV:STATICCACHE_BYPASS} !^1$
 RewriteCond %{QUERY_STRING} !(^|&)_token= [NC]
 RewriteCond %{HTTP:Accept-Encoding} (^|,)\s*gzip(\s*;\s*q=[0-9.]+)?\s*(,|$) [NC]
 RewriteCond %{HTTP:Accept-Encoding} !(^|,)\s*gzip\s*;\s*q=0(?:\.0+)?\s*(,|$) [NC]
@@ -53,6 +65,7 @@ RewriteCond %{DOCUMENT_ROOT}/__staticache%{REQUEST_URI}.gz -f
 RewriteRule ^ __staticache%{REQUEST_URI}.gz [END,E=no-gzip:1]
 
 RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteCond %{ENV:STATICCACHE_BYPASS} !^1$
 RewriteCond %{QUERY_STRING} !(^|&)_token= [NC]
 RewriteCond %{DOCUMENT_ROOT}/__staticache%{REQUEST_URI} -f
 RewriteRule ^ __staticache%{REQUEST_URI} [END]
