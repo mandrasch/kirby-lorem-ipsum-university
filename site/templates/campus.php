@@ -1,6 +1,6 @@
 <?php snippet('head') ?>
-<?php snippet('breadcrumbs') ?>
 <?php snippet('page-hero', ['eyebrow' => t('campus.eyebrow')]) ?>
+<?php snippet('breadcrumbs') ?>
 
 <section class="container-page py-14 lg:py-16">
   <?php $places = $page->children()->listed(); ?>
