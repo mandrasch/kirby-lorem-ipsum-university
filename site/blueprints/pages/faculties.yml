@@ -13,13 +13,8 @@ fields:
     extends: fields/files
 
   faculties:
-    type: pagelist
-    label: Faculties
-    blueprints: faculty
-    create: faculty
-    sortBy: num asc
-    search: true
-    limit: 20
+    extends: fields/faculties
+    parent: page("faculties")
 
 tabs:
   faculties:

@@ -92,6 +92,11 @@ fields:
         - forms
     search: true
 
+  contentTypesHeading:
+    type: headline
+    label: Content Types
+    numbered: false
+
   people:
     extends: fields/people
     label: People
@@ -102,6 +107,11 @@ fields:
     extends: fields/programs
     label: Study Programs
     parent: page("study")
+    status: all
+
+  faculties:
+    extends: fields/faculties
+    parent: page("faculties")
     status: all
 
   news:
@@ -115,16 +125,18 @@ tabs:
     label: Pages
     icon: layers
     columns:
-      sidebar:
-        width: 1/3
-        fields:
-          - people
-          - studyPrograms
-          - news
       main:
         width: 2/3
         fields:
           - pages
+          - contentTypesHeading
+          - people
+          - studyPrograms
+          - faculties
+      sidebar:
+        width: 1/3
+        fields:
+          - news
   global-settings:
     label: Global settings
     fields:
