@@ -82,6 +82,8 @@ Installed via Composer, matching a typical Kirby v6 setup:
 - [DreamForm](https://github.com/tobimori/kirby-dreamform) — contact form ($)
 - [PHP Dotenv](https://github.com/vlucas/phpdotenv) — production environment values
 
+> **Free alternatives:** for DreamForm, [Uniform](https://github.com/mzur/kirby-uniform) amongst others; for Kirby SEO, [bnomei/kirby-seo](https://github.com/bnomei/kirby-seo) (v6 compatible) or [fabianmichael/kirby-meta](https://github.com/fabianmichael/kirby-meta) (v6 WIP) amongst others.
+
 ## Structure
 
 ```text
