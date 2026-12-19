@@ -1,5 +1,10 @@
 # Roadmap
 
+## Next (high priority)
+
+- [ ] **Form with captcha:** add a captcha to the contact form to prevent spam submissions.
+- [ ] **llms.txt solution:** evaluate and implement an `llms.txt` solution for the site.
+
 ## Challenges
 
 - [ ] Try out tricky things, like using content items in two or more places?

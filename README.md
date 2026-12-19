@@ -16,6 +16,11 @@ A fictional university site built to show what a content-heavy Kirby project can
 
 Frontend demo: https://kirby-lorem-ipsum-university.mandrasch.eu/
 
+## Additional resources
+
+- [From Craft CMS to Kirby: philosophical differences (Part 1)](https://matthias-andrasch.eu/blog/2026/from-craft-co-to-kirby-philosophical-differences-part-1/)
+- [kirby-ddev-vite-starter](https://github.com/mandrasch/kirby-ddev-vite-starter) — DDEV + Vite starter for Kirby
+
 ## The challenge
 
 Build a deeply nested university demo page with Kirby CMS v6.
@@ -54,7 +59,7 @@ A few glimpses of the Panel.
 
 ### Site dashboard
 
-![Site dashboard with page, faculty, study program, and news lists](docs/screenshots/panel-dashboard.png)
+![Site dashboard with Pages and News side by side and content type lists for People, Study Programs, and Faculties](docs/screenshots/panel-dashboard.png)
 
 ### News workflow
 
@@ -67,6 +72,10 @@ A few glimpses of the Panel.
 ### Study program editor
 
 ![Study program editor with content fields, facts, cover image, and teaching faculty](docs/screenshots/panel-program.png)
+
+### Multi-language handling
+
+![German translation of the Data Science study program editor with the English, German, and French language switcher](docs/screenshots/panel-multilanguage.png)
 
 ## Plugins
 
